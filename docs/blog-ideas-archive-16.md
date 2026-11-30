@@ -1,0 +1,58 @@
+# Blog article ideas, archive (part 16)
+
+Older "Done" entries moved out of `docs/blog-ideas.md` (via
+`docs/blog-ideas-archive-15.md`) to keep files under the house-lint 400-line
+cap. This continues straight on from `docs/blog-ideas-archive-15.md`
+(which hit its own cap at 372 lines), oldest entries first.
+
+## Done (archived)
+- **Food Friday, 2026-11-20: Osaka Namba bar-hopping tour, Klook,
+  researched.** Owner feedback after yesterday's Round1 post (don't
+  force a hard-to-find real-visit angle when there's a huge Klook
+  backlog to fall back on instead): did a bounded AL_Vault sweep this
+  time rather than an exhaustive one (restaurant/ramen/dessert text
+  searches, ~4 queries), everything that came up traced to an already-
+  published post (the budget-vs-splurge Osaka dinner post covers both
+  the pizza night and the Sakai teppanyaki birthday already), so
+  pivoted to a researched Klook pick instead of digging further.
+  Picked "Osaka Bar Hopping Night Tour in Namba," activity id 87969,
+  not in the Drive priority export, found via web search instead
+  (4.8 stars consistent across every snapshot, price genuinely
+  variable 15,800-17,500 yen / ~$105-120 depending on snapshot, noted
+  honestly as a moving number rather than picking one). Klook's own
+  activity page 403'd on both direct `curl` and a fresh WebFetch
+  attempt, and a Bash/Task attempt to route around it through
+  r.jina.ai was blocked by the environment's own auto-mode classifier
+  as unauthorized, not retried. Worked from aggregated, cross-checked
+  search results instead, consistent with house practice when a
+  primary source is blocked. Real added value: a structural comparison
+  against a same-city, much cheaper-looking Klook listing (Shinsaibashi
+  bar hopping) that turned out to be a guide-fee-only product, not a
+  bundled price, an honest reason the two aren't comparable on sticker
+  price alone; a real detail about the tour's own meeting point
+  (Hozenji Temple's moss-covered Mizukake Fudo statue); and a cross-
+  link to the existing Golden Gai DIY-vs-guided comparison. One
+  citation caught and fixed before publishing: a Wikimedia Commons
+  cover photo credit was drafted from an unverified guess (Wikimedia's
+  API and image servers were rate-limited again, same recurring issue
+  from 2026-11-17 and 2026-11-18) and would have been a fabricated
+  attribution if published, caught before committing and swapped for
+  a real AL_Vault family photo (`Glico Man Selfie on a Dotonbori
+  Night`, general nighttime Dotonbori atmosphere, not depicting the
+  tour itself since the activity is 20+ and the family wasn't on it),
+  `mark_photo_used` called. Rolled length tier 5 (1,300-1,600 words);
+  the real material honestly supported 979 words after three genuine
+  added sections, landed short rather than padding further, per the
+  same length-tier honesty guidance and the owner's own "don't force
+  it" steer from the day before. Zero "real"/"really" and zero
+  "actually"/"genuinely" in the published body (5 and 4 respectively
+  caught and cut across drafts). `pnpm build`, `pnpm check`,
+  `pnpm lint:house` all clean. Slug:
+  `osaka-namba-bar-hopping-tour-klook-cost`. Topic `en/osaka`.
+  **Update, same day:** owner uploaded 5 real photos of their own, Adam
+  and Lindsay on a real bar-hopping-style night out (location unstated,
+  owner said not to say where/when/what it is), and asked for the
+  Glico Man family cover to be swapped for one of these instead,
+  specifically because it showed the kids on an adults-only-post cover.
+  Swapped in a plain, unlabeled toast shot, no AL_Vault `mark_photo_used`
+  call applies since these are direct chat uploads, not AL_Vault-tracked.

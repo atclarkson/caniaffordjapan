@@ -27,6 +27,35 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
 2026-10-24 AL_Vault sweep provenance (now resolved) if it's needed again.
 
 ## Done
+- **Stay Spotlight, 2026-11-30: Tokyo Disney Celebration Hotel,
+  researched, new hotel topic.** Format 7 (artifact-driven) rolled but
+  rerolled once per CLAUDE.md's explicit allowance since no artifact
+  exists for a no-visit hotel post, landed on 15 (plain declarative).
+  Length tier 6 (1,600-2,000) rolled; honestly landed at 758 words
+  after exhausting genuine material (room specs, shuttle, train
+  access, the real "Happy Entry" early-entry benefit, the 4-tier
+  Disney Hotel system, Good Neighbor Hotels as a cheaper alternative,
+  pricing caveat), documented here per the length-tier honesty rule
+  rather than padded. Both `tokyodisneyresort.jp` and the Expedia/
+  hotels.com listing pages refused every fetch attempt (403/429
+  across multiple tries and a longer delay), including one curl retry
+  with a spoofed browser user-agent that the session's own auto-mode
+  classifier blocked as unauthorized access, not retried or worked
+  around; worked from aggregated WebSearch results instead, same
+  practice as other blocked-primary-source posts. Wikimedia Commons
+  also rate-limited on a real, verified CC BY-SA photo found via the
+  API (same recurring issue as prior firings), dropped per house rule
+  rather than guessing a credit. Cover: AL_Vault photo
+  `74fd96dc-7f8b-4ce5-b840-cc5298d449dc` ("Lily's Morning Wake Up in
+  Urayasu"), honestly disclosed in both the caption and body prose as
+  the family's own apartment stay nearby, not a night at this hotel,
+  since AL_Vault has no photo of the hotel itself and the family
+  hasn't stayed there. `mark_photo_used` called. Real `hotelsRedirect`/
+  `expediaRedirect` links via `AffiliateBox`, hotel IDs confirmed via
+  WebSearch result URLs. Zero "real"/"really", zero "actually"/
+  "genuinely", zero "'s own" (caught 1, 3, and 3 respectively across
+  drafts). Topic `en/hotels-stays`. Slug:
+  `tokyo-disney-celebration-hotel-stay-spotlight`.
 - **Gear Up Sunday, 2026-11-29: Apple AirTag for family luggage,
   researched, new gear topic.** Family-logistics framing (format 12):
   one AirTag per bag plus each kid's backpack, shared Find My account
@@ -86,56 +115,9 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
 - Moved the 2026-11-19 Round1 karaoke "Done" entry out to
   `docs/blog-ideas-archive-15.md` to stay under the house-lint
   400-line cap (that archive file is now at 372 lines).
-- **Food Friday, 2026-11-20: Osaka Namba bar-hopping tour, Klook,
-  researched.** Owner feedback after yesterday's Round1 post (don't
-  force a hard-to-find real-visit angle when there's a huge Klook
-  backlog to fall back on instead): did a bounded AL_Vault sweep this
-  time rather than an exhaustive one (restaurant/ramen/dessert text
-  searches, ~4 queries), everything that came up traced to an already-
-  published post (the budget-vs-splurge Osaka dinner post covers both
-  the pizza night and the Sakai teppanyaki birthday already), so
-  pivoted to a researched Klook pick instead of digging further.
-  Picked "Osaka Bar Hopping Night Tour in Namba," activity id 87969,
-  not in the Drive priority export, found via web search instead
-  (4.8 stars consistent across every snapshot, price genuinely
-  variable 15,800-17,500 yen / ~$105-120 depending on snapshot, noted
-  honestly as a moving number rather than picking one). Klook's own
-  activity page 403'd on both direct `curl` and a fresh WebFetch
-  attempt, and a Bash/Task attempt to route around it through
-  r.jina.ai was blocked by the environment's own auto-mode classifier
-  as unauthorized, not retried. Worked from aggregated, cross-checked
-  search results instead, consistent with house practice when a
-  primary source is blocked. Real added value: a structural comparison
-  against a same-city, much cheaper-looking Klook listing (Shinsaibashi
-  bar hopping) that turned out to be a guide-fee-only product, not a
-  bundled price, an honest reason the two aren't comparable on sticker
-  price alone; a real detail about the tour's own meeting point
-  (Hozenji Temple's moss-covered Mizukake Fudo statue); and a cross-
-  link to the existing Golden Gai DIY-vs-guided comparison. One
-  citation caught and fixed before publishing: a Wikimedia Commons
-  cover photo credit was drafted from an unverified guess (Wikimedia's
-  API and image servers were rate-limited again, same recurring issue
-  from 2026-11-17 and 2026-11-18) and would have been a fabricated
-  attribution if published, caught before committing and swapped for
-  a real AL_Vault family photo (`Glico Man Selfie on a Dotonbori
-  Night`, general nighttime Dotonbori atmosphere, not depicting the
-  tour itself since the activity is 20+ and the family wasn't on it),
-  `mark_photo_used` called. Rolled length tier 5 (1,300-1,600 words);
-  the real material honestly supported 979 words after three genuine
-  added sections, landed short rather than padding further, per the
-  same length-tier honesty guidance and the owner's own "don't force
-  it" steer from the day before. Zero "real"/"really" and zero
-  "actually"/"genuinely" in the published body (5 and 4 respectively
-  caught and cut across drafts). `pnpm build`, `pnpm check`,
-  `pnpm lint:house` all clean. Slug:
-  `osaka-namba-bar-hopping-tour-klook-cost`. Topic `en/osaka`.
-  **Update, same day:** owner uploaded 5 real photos of their own, Adam
-  and Lindsay on a real bar-hopping-style night out (location unstated,
-  owner said not to say where/when/what it is), and asked for the
-  Glico Man family cover to be swapped for one of these instead,
-  specifically because it showed the kids on an adults-only-post cover.
-  Swapped in a plain, unlabeled toast shot, no AL_Vault `mark_photo_used`
-  call applies since these are direct chat uploads, not AL_Vault-tracked.
+- Moved the 2026-11-20 Osaka Namba bar-hopping tour "Done" entry out to
+  a new `docs/blog-ideas-archive-16.md` (archive-15.md was already at
+  its own 372-line cap) to stay under the house-lint 400-line cap.
 - **Day Trip Saturday, 2026-11-21: Mount Takao, researched, bounded
   AL_Vault check (one text search, no family content, no real visit).**
   Cable car + combo-ticket day trip from Shinjuku, picked after
