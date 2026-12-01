@@ -56,3 +56,32 @@ cap. This continues straight on from `docs/blog-ideas-archive-15.md`
   specifically because it showed the kids on an adults-only-post cover.
   Swapped in a plain, unlabeled toast shot, no AL_Vault `mark_photo_used`
   call applies since these are direct chat uploads, not AL_Vault-tracked.
+- **Day Trip Saturday, 2026-11-28: Himeji Castle, researched, new topic
+  for this column.** Hook is the real 2026-03-01 entrance-fee change
+  (non-resident adults 1,000 -> 2,500 yen, Himeji residents still
+  1,000, confirmed via multiple news sources and the castle's own
+  posted fee schedule), not just a generic "visit Himeji" post.
+  AL_Vault has no Himeji photos (checked, zero results), consistent
+  with no family visit to draw on, so written in the honest
+  no-visit-required register per the weekly-calendar honesty rule.
+  Train fares/times from Osaka and Kyoto (Shinkansen vs. JR Special
+  Rapid) cited with source-reported ranges rather than one invented
+  number, since sources disagree. Guided-tour section links a real
+  Klook search result (several real day tours pairing the castle with
+  Arima Onsen/Mt. Rokko or Kobe exist) rather than a specific activity
+  page, since the one specific Klook activity page found
+  (`94348-himeji-castle-arima-onse-mt-rokko-day-tour-osaka`) 403'd on
+  fetch, so its price/rating couldn't be verified and wasn't guessed.
+  Cover: Wikimedia Commons "Himeji Castle The Keep Towers.jpg" (public
+  domain, author Reggaeman via ja.wikipedia), confirmed via the API
+  after two earlier attempts were rate-limited. Topic `en/day-trips`.
+  **2026-11-28 follow-up, site owner's request:** retitled to "...
+  Here's a Full-Day Cost Breakdown" and replaced the single "What a
+  DIY day totals" paragraph with explicit per-route itemized tables
+  (train + entrance + a casual-lunch estimate, labeled as an estimate
+  rather than a specific receipt, since no family visit exists to
+  cite one from), earning the jump from length tier 3 to tier 4
+  (1,014 words) legitimately per CLAUDE.md's "second real cost angle"
+  allowance, not padding. Format 14 still fits (title still speaks
+  direct to the reader's situation).
+  Slug: `himeji-castle-day-trip-osaka-kyoto-cost`.

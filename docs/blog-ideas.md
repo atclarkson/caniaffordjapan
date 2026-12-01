@@ -27,6 +27,38 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
 2026-10-24 AL_Vault sweep provenance (now resolved) if it's needed again.
 
 ## Done
+- **Quick Tip Tuesday, 2026-12-01: medication rules for bringing
+  prescriptions to Japan, researched, new safety topic.** Format 3
+  (question title) fit naturally. Length tier 6 (1,600-2,000) rolled;
+  landed at 955 words and stopped deliberately rather than padding a
+  legal/safety topic with unverified specifics (e.g. the psychotropics
+  quantity table lives in a separate PDF never read, so exact mg
+  thresholds per drug were correctly left unstated rather than
+  guessed), documented here per the length-tier honesty rule. Primary
+  source fetched and quoted directly via a web-fetch agent:
+  `ncd.mhlw.go.jp/en/application2.html` (Japan's Ministry of Health,
+  Labour and Welfare Narcotics Control Department FAQ), not secondhand
+  summaries, specifically because initial WebSearch results showed
+  real, unresolved disagreement across third-party sources on
+  Vyvanse's status; the primary source resolved it cleanly
+  (importable with an advance permit, not banned) and that's what got
+  published, with Adderall's flat ban kept to the ministry's own exact
+  wording. Deliberately did not claim a direct-source quote for
+  customs-enforcement consequences (arrest/confiscation), since that
+  came from secondary sources only, not the fetched primary page,
+  kept vague rather than overclaiming. Cross-linked to the existing
+  travel-insurance post (genuine, relevant, not forced). No affiliate
+  link: nothing in the Quick Tip Tuesday lineup (telecom, Amazon)
+  genuinely fits a legal/safety topic with no product to sell, per
+  CLAUDE.md's explicit "don't force one in" allowance. Cover: AL_Vault
+  photo `b7ec073a-77e8-420d-bb5b-65fabcc3917d` ("Lily's Carry-On Crew
+  Leaving Tokyo", Haneda, a flight departure not an arrival/customs
+  moment, honestly captioned as general pre-flight packing context
+  rather than implying it depicts entry into Japan). `mark_photo_used`
+  called. Zero "real"/"really", zero "actually"/"genuinely", zero
+  "'s own" (caught 1, 1, and 3 respectively across drafts). Topic
+  `en/travel-prep`. Slug:
+  `medication-rules-bringing-prescriptions-japan`.
 - **Stay Spotlight, 2026-11-30: Tokyo Disney Celebration Hotel,
   researched, new hotel topic.** Format 7 (artifact-driven) rolled but
   rerolled once per CLAUDE.md's explicit allowance since no artifact
@@ -80,35 +112,9 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
   drafts, all cut before publishing). Length tier 3 (824 words), format
   12 (family-logistics framing). Topic `en/travel-prep`. Slug:
   `apple-airtag-luggage-tracker-family-japan-trip`.
-- **Day Trip Saturday, 2026-11-28: Himeji Castle, researched, new topic
-  for this column.** Hook is the real 2026-03-01 entrance-fee change
-  (non-resident adults 1,000 -> 2,500 yen, Himeji residents still
-  1,000, confirmed via multiple news sources and the castle's own
-  posted fee schedule), not just a generic "visit Himeji" post.
-  AL_Vault has no Himeji photos (checked, zero results), consistent
-  with no family visit to draw on, so written in the honest
-  no-visit-required register per the weekly-calendar honesty rule.
-  Train fares/times from Osaka and Kyoto (Shinkansen vs. JR Special
-  Rapid) cited with source-reported ranges rather than one invented
-  number, since sources disagree. Guided-tour section links a real
-  Klook search result (several real day tours pairing the castle with
-  Arima Onsen/Mt. Rokko or Kobe exist) rather than a specific activity
-  page, since the one specific Klook activity page found
-  (`94348-himeji-castle-arima-onse-mt-rokko-day-tour-osaka`) 403'd on
-  fetch, so its price/rating couldn't be verified and wasn't guessed.
-  Cover: Wikimedia Commons "Himeji Castle The Keep Towers.jpg" (public
-  domain, author Reggaeman via ja.wikipedia), confirmed via the API
-  after two earlier attempts were rate-limited. Topic `en/day-trips`.
-  **2026-11-28 follow-up, site owner's request:** retitled to "...
-  Here's a Full-Day Cost Breakdown" and replaced the single "What a
-  DIY day totals" paragraph with explicit per-route itemized tables
-  (train + entrance + a casual-lunch estimate, labeled as an estimate
-  rather than a specific receipt, since no family visit exists to
-  cite one from), earning the jump from length tier 3 to tier 4
-  (1,014 words) legitimately per CLAUDE.md's "second real cost angle"
-  allowance, not padding. Format 14 still fits (title still speaks
-  direct to the reader's situation).
-  Slug: `himeji-castle-day-trip-osaka-kyoto-cost`.
+- Moved the 2026-11-28 Himeji Castle "Done" entry out to
+  `docs/blog-ideas-archive-16.md` to stay under the house-lint
+  400-line cap (that archive file is now at 87 lines).
 - Moved the 2026-11-14 through 2026-11-18 "Done"/meta-entries out to
   `docs/blog-ideas-archive-15.md` (now 336 lines) to stay under the
   house-lint cap; also cut a leftover "own" in the moved text.
