@@ -179,3 +179,48 @@ cap. This continues straight on from `docs/blog-ideas-archive-15.md`
   body (2 and 2 respectively caught and cut across drafts). `pnpm build`,
   `pnpm check`, `pnpm lint:house` all clean. Slug:
   `mount-takao-cable-car-day-trip-tokyo-cost`. Topic `en/day-trips`.
+- **Gear Up Sunday, 2026-11-22: Jackery Explorer 100D power bank,
+  researched.** Picked after confirming the existing gear posts (GB
+  Pockit stroller, car seat law, plug adapter, packing cubes, travel
+  insurance, Travel Spend, Wayb Pico, Zenni glasses, Greenlight debit
+  card) don't overlap, and that Jackery (Tech category,
+  `docs/affiliates-reference.md`) had never been used. Jackery's newest
+  power bank, the Explorer 100D, launched November 2, 2026, and ties
+  directly into the already-published power bank flight-rules post
+  (cross-linked): 96Wh, under the 100Wh airline carry-on threshold with
+  4Wh to spare. Pulled every spec from Jackery's own Shopify product
+  JSON endpoint (`/products/jackery-explorer-100d-portable-power-
+  station.json`), not a retailer summary: 96Wh LiFePO4, 3,000-cycle/
+  8-year rating, 140W primary USB-C port, 158W total across both USB-C
+  ports and the USB-A port, up to 100W solar/140W wall/100W car
+  charging input, 4.67x3.25x3.37in, and Jackery's own charge-count
+  claims (about four iPhone 17 charges or one 14-inch MacBook Pro
+  charge). Caught one real discrepancy worth flagging honestly:
+  Jackery's own site currently prices it at $119 standalone/$229 for a
+  two-pack, while tech press from the November 2 launch (androidguys,
+  newsshooter, cross-checked against each other) reported a $99
+  standalone/$179.99 two-pack launch price through Walmart, a genuine
+  price move in under three weeks, reported as such rather than picking
+  one number. Also caught: both variants show zero inventory on
+  Jackery's own site right now (`inventory_policy: "deny"`), an honest,
+  timely buy-it-elsewhere caveat. Weight isn't in Jackery's own product
+  data (a placeholder 0.0), so the ~1.9lb/850g figure in the post is
+  sourced to press coverage and labeled as such, not presented as an
+  official spec. Cover photo: one of Jackery's own 9 official product
+  images (Shopify CDN, confirmed first-party), downloaded and visually
+  checked before use, no `photoCredits` entry per the established
+  non-Commons-fallback pattern (same as the Keio photo precedent).
+  Rolled length tier 5 (1,300-1,600 words) and format 3 (question
+  title, build to a verdict); the verified material honestly supported
+  1,075 words after two genuine added sections (Jackery's own charge-
+  count numbers, a family-of-five usage note), landed short of tier 5
+  rather than padding further, per the same length-tier honesty
+  guidance used on recent Friday/Saturday posts. Verdict itself stayed
+  honest rather than promotional: a cheap 20,000mAh bank covers a
+  standard family trip for a third of the price, the Jackery earns its
+  premium only for laptop charging, solar/car input, or LiFePO4
+  longevity. Zero "real"/"really" and zero "actually"/"genuinely" in
+  the published body (1 and 0 respectively caught and cut across
+  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
+  clean. Slug: `jackery-explorer-100d-power-bank-flight-friendly-cost`.
+  Topic `en/travel-prep`.

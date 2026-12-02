@@ -1,15 +1,10 @@
 # caniaffordjapan.com
 
-A family travel blog on the Reef Astro theme (English only), answering "what does this actually cost in Japan?" with priced-out posts. Most come from the
-Clarksons' trips; the rest (hotels, activities, day trips, gear) are honestly researched rather than invented, see "Weekly calendar" below. Hosted on
-Cloudflare Workers, auto deploys on push to `main`, fully autonomous, no review step.
+A family travel blog on the Reef Astro theme (English only), answering "what does this cost in Japan?" with priced-out posts. Most come from the Clarksons' trips; the rest (hotels, activities, day trips, gear) are honestly researched rather than invented, see "Weekly calendar" below. Hosted on Cloudflare Workers, auto deploys on push to `main`, fully autonomous, no review step.
 
-Stack: Astro 7, Tailwind 4, MDX, pnpm (pinned via `packageManager` in
-package.json, use pnpm, not npm). Node >= 22.18.
+Stack: Astro 7, Tailwind 4, MDX, pnpm (pinned via `packageManager` in package.json, use pnpm, not npm). Node >= 22.18.
 
-`public/og/*.png` (share cards for iMessage/Slack links) come from `pnpm og`,
-checked in, do NOT regenerate on `pnpm build`. Edit `scripts/og.mjs`'s
-`PAGES` array/domain text if those change, run `pnpm og`, commit, and open one PNG to confirm ("N images generated" prints stale text too).
+`public/og/*.png` (share cards for iMessage/Slack links) come from `pnpm og`, checked in, do NOT regenerate on `pnpm build`. Edit `scripts/og.mjs`'s `PAGES` array/domain text if those change, run `pnpm og`, commit, and open one PNG to confirm ("N images generated" prints stale text too).
 
 ## Daily article routine
 
@@ -22,10 +17,9 @@ fires once; that firing writes one complete post start to finish.
    `<system-reminder>` states the current date, or run `date -u`). That
    decides which column runs today, see "Weekly calendar" below. The
    columns rotate Monday through Sunday and don't shift for holidays or
-   skipped days, if a day gets missed just resume on the correct column
-   for whatever day it actually is when the next firing runs, don't try to
-   make up a missed day by doubling up. Then check `git log` or
-   `src/data/posts/en/` for a post with today's date already published
+   skipped days, if a day gets missed just resume on the correct column for
+   whatever day it actually is, don't double up to make up a missed day.
+   Then check `git log` or `src/data/posts/en/` for a post with today's date already published
    (`pubDate` matching today, or a same-day commit on `main`), the trigger
    can fire more than once on a day a post already went out manually or
    via an earlier run; if today's post already exists, stop, done.
@@ -62,11 +56,7 @@ fires once; that firing writes one complete post start to finish.
 10. Commit straight to `main` (message: `Add post: <title>`) and push. No
     PR, no review step. Cloudflare auto deploys on push.
 
-If you hit something you can't resolve (the build broken by something
-else, or an honest look turning up nothing worth writing after checking
-both AL_Vault and web research for today's column), stop and leave a
-clear note rather than push something broken or duplicate a covered
-topic. Last resort, not the default outcome of a normal firing.
+If you hit something you can't resolve (the build broken by something else, or an honest look turning up nothing worth writing after checking both AL_Vault and web research for today's column), stop and leave a clear note rather than push something broken or duplicate a covered topic. Last resort, not the default outcome of a normal firing.
 
 ## Weekly calendar
 
@@ -351,12 +341,22 @@ partner IDs there without the site owner's say so.
 
 ## Images
 
-- **Second photo source (2026-11-14):** Drive's "Japan Photos" folder (id
-  `1mZj9xudkm5ixBq668t7QlZf_YK3VX3DR`), alongside AL_Vault. Subfolders:
-  `<City>, <Month> <Day>, <Year>`, searchable by `title contains`, no
-  download needed. PNGs carry an `eXIf` chunk (GPS/timestamp/device); PIL
-  is broken here, hand-parse the TIFF bytes with `struct`. No
-  `mark_photo_used`, note the file in blog-ideas.md instead.
+- **Second photo source, now cataloged (2026-11-14, indexed 2026-12-02):**
+  Drive's "Japan Photos" folder (id `1mZj9xudkm5ixBq668t7QlZf_YK3VX3DR`),
+  alongside AL_Vault, 341 real visits/moments, most not in AL_Vault at
+  all (check both before saying a topic has no photo). A daily scheduled
+  task keeps `Japan Photos Index.csv` (in that same folder) current with
+  one row per file: real EXIF-derived title/description, GPS, datetime,
+  `caption_status`. Search that CSV by folder/title instead of
+  re-deriving EXIF by hand. To use one: `download_file_content` the
+  file, `convert <src> -quality 90 <dest>.jpg` (PIL is broken here, use
+  ImageMagick), cover goes in `src/assets/covers/`, body goes in
+  `public/reference/<name>.jpg` referenced as `/reference/<name>.jpg`
+  (Drive view links aren't public-hotlinkable). No `photoCredits` needed,
+  it's a family photo same as AL_Vault; no `mark_photo_used` either,
+  just note the filename/file_id used in blog-ideas.md so a later post
+  doesn't reuse it. Also a real source of untapped story ideas: scan the
+  index's folder names against existing post topics for genuine gaps.
 - Cover (required, must be a local file for Astro's image optimizer):
   ```
   curl -sS -o src/assets/covers/<slug>.jpg "<vault large_url>"

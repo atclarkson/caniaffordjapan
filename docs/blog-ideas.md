@@ -23,8 +23,23 @@ need provenance on a post published before 2026-10-07 (02:00 UTC).
 
 ## Ideas
 
-Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
-2026-10-24 AL_Vault sweep provenance (now resolved) if it's needed again.
+From a 2026-12-02 brainstorm pass against the "Japan Photos" Drive
+catalog (`CLAUDE.md` "Images", 341 real visits indexed, most not in
+AL_Vault), cross-checked against `src/data/posts/en/` to confirm each is
+a genuine gap, not already covered:
+- **Hep Five, Osaka, April 13, 2026** (13 photos): the Umeda shopping
+  complex famous for its rooftop Ferris wheel. Real photos cover the
+  Daiso elephant mascot, a mapo tofu menu with prices, an indigo-fabric
+  shop, a frog mascot outside Big Echo karaoke, and a Sumikko Gurashi
+  flower display, but none of the Ferris wheel itself, check whether the
+  family actually rode it before writing that angle in, don't assume.
+- **Grand Front Osaka, November 15, 2022** (40 photos): zero existing
+  posts despite real material. Confirm what the visit actually covered
+  (shopping, dining, a specific attraction) before drafting.
+Both still need their photos read individually for what's actually in
+them (titles above are folder-level, not per-photo) before a real draft.
+See `docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
+provenance (resolved) if it's needed again.
 
 ## Done
 - **Off-cycle, 2026-12-02, prompted directly by the site owner: the
@@ -154,51 +169,6 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
 - Moved the 2026-11-20 Osaka Namba bar-hopping tour "Done" entry out to
   a new `docs/blog-ideas-archive-16.md` (archive-15.md was already at
   its own 372-line cap) to stay under the house-lint 400-line cap.
-- **Gear Up Sunday, 2026-11-22: Jackery Explorer 100D power bank,
-  researched.** Picked after confirming the existing gear posts (GB
-  Pockit stroller, car seat law, plug adapter, packing cubes, travel
-  insurance, Travel Spend, Wayb Pico, Zenni glasses, Greenlight debit
-  card) don't overlap, and that Jackery (Tech category,
-  `docs/affiliates-reference.md`) had never been used. Jackery's newest
-  power bank, the Explorer 100D, launched November 2, 2026, and ties
-  directly into the already-published power bank flight-rules post
-  (cross-linked): 96Wh, under the 100Wh airline carry-on threshold with
-  4Wh to spare. Pulled every spec from Jackery's own Shopify product
-  JSON endpoint (`/products/jackery-explorer-100d-portable-power-
-  station.json`), not a retailer summary: 96Wh LiFePO4, 3,000-cycle/
-  8-year rating, 140W primary USB-C port, 158W total across both USB-C
-  ports and the USB-A port, up to 100W solar/140W wall/100W car
-  charging input, 4.67x3.25x3.37in, and Jackery's own charge-count
-  claims (about four iPhone 17 charges or one 14-inch MacBook Pro
-  charge). Caught one real discrepancy worth flagging honestly:
-  Jackery's own site currently prices it at $119 standalone/$229 for a
-  two-pack, while tech press from the November 2 launch (androidguys,
-  newsshooter, cross-checked against each other) reported a $99
-  standalone/$179.99 two-pack launch price through Walmart, a genuine
-  price move in under three weeks, reported as such rather than picking
-  one number. Also caught: both variants show zero inventory on
-  Jackery's own site right now (`inventory_policy: "deny"`), an honest,
-  timely buy-it-elsewhere caveat. Weight isn't in Jackery's own product
-  data (a placeholder 0.0), so the ~1.9lb/850g figure in the post is
-  sourced to press coverage and labeled as such, not presented as an
-  official spec. Cover photo: one of Jackery's own 9 official product
-  images (Shopify CDN, confirmed first-party), downloaded and visually
-  checked before use, no `photoCredits` entry per the established
-  non-Commons-fallback pattern (same as the Keio photo precedent).
-  Rolled length tier 5 (1,300-1,600 words) and format 3 (question
-  title, build to a verdict); the verified material honestly supported
-  1,075 words after two genuine added sections (Jackery's own charge-
-  count numbers, a family-of-five usage note), landed short of tier 5
-  rather than padding further, per the same length-tier honesty
-  guidance used on recent Friday/Saturday posts. Verdict itself stayed
-  honest rather than promotional: a cheap 20,000mAh bank covers a
-  standard family trip for a third of the price, the Jackery earns its
-  premium only for laptop charging, solar/car input, or LiFePO4
-  longevity. Zero "real"/"really" and zero "actually"/"genuinely" in
-  the published body (1 and 0 respectively caught and cut across
-  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
-  clean. Slug: `jackery-explorer-100d-power-bank-flight-friendly-cost`.
-  Topic `en/travel-prep`.
 - **Stay Spotlight, 2026-11-23: Hotel Granvia Kyoto, researched.**
   Checked the "already posted today" guard first (none existed). Did a
   bounded AL_Vault check before researching (3 photo-text searches:
@@ -371,3 +341,34 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
   `pnpm build`, `pnpm check`, `node scripts/house.mjs` all clean.
   Slug: `goose-island-ipa-asakusa-pizza-spot-japan`. Topic
   `en/budget-food`.
+- **Off-cycle, 2026-12-02, prompted directly by the site owner: Tokyo
+  Dome Giants baseball game, real visit, first post sourced from the
+  Drive "Japan Photos" catalog rather than AL_Vault.** AL_Vault returned
+  zero results for "Tokyo Dome baseball," confirming this is new
+  material the Drive catalog unlocks. Two real visits found in the
+  index: 2024-05-22 (Giants vs. Chunichi Dragons, confirmed via the
+  photographed scoreboard) and 2025-09-11. Used both: the 2024 visit for
+  the cover (family selfie), a stadium-beer figure, and a scoreboard
+  figure; the 2025 visit folded into a short "we went back" section
+  (mascots, Dippin' Dots, the train ride home) rather than a second
+  post, since neither visit alone fully filled the rolled length tier.
+  Three Drive files downloaded (`download_file_content`, converted
+  PNG-to-JPG with ImageMagick since PIL is broken in this environment):
+  `137kdJmtYVl0DD3n6o_LgrVU4I1p42q1N` (cover), `1tkhbNBvJSLtQh1UP_X7CpSy1G1zJectW`
+  and `1GF8WSqcREKN1sC_ckxeZz9_zU9Fjy58T` (body figures), noted here so a
+  later post doesn't reuse them, no `mark_photo_used` equivalent exists
+  for this source. Current 2026 Tokyo Dome Giants ticket pricing (three
+  date categories, I/II/S) pulled via a direct fetch of the official
+  ticket page, not just search snippets; stadium beer/hot dog prices
+  cited from an aggregated 2025 report and dated as such rather than
+  presented as current. Real Klook product found and added
+  (`22618-yomiuri-giants-baseball-match-ticket-tokyo`, ~4.9 stars/131
+  reviews), `<KlookCodeBox>` included. Rolled length tier 4 (1,000-1,300
+  words), landed 820 after exhausting genuine material from both visits;
+  documented short rather than padded. Format 5 (narrative-first, cost
+  as payoff), used with first-person "we" since this is a real visit,
+  not the no-visit-required register the format's usual pairing implies.
+  Zero "real"/"really", one "actually" (title only, under the soft cap),
+  zero "'s own". `pnpm build`, `pnpm check`, `node scripts/house.mjs`
+  all clean. Slug: `tokyo-dome-giants-baseball-game-cost`. Topic
+  `en/tokyo`.
