@@ -27,6 +27,38 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
 2026-10-24 AL_Vault sweep provenance (now resolved) if it's needed again.
 
 ## Done
+- **Off-cycle, 2026-12-02, prompted directly by the site owner: the
+  Dotonbori Glico sign going dark.** Real, timely news the owner
+  flagged from memory (lights off, a 7th version coming); confirmed
+  independently via web research rather than taken on their word
+  alone: the sixth-generation sign's lights did go dark at midnight
+  2026-11-30, a planned renovation (not a malfunction), 7th-generation
+  sign expected spring 2027, running pose confirmed staying. Owner
+  also specifically recalled Takuma Sato's Indy 500 win being
+  celebrated on the sign; verified rather than assumed correct,
+  via a Japanese-language search turning up two confirmed, dated
+  tributes (a 60-second video June 1-7, 2017 after his first win; his
+  actual finish-line pose aired on the sign every 15 minutes from
+  sunset to 10pm, September 4-17, 2020, after his second), both
+  sourced to Japanese automotive media (car.watch.impress.co.jp).
+  Owner also asked for Wikimedia Commons images of older sign
+  generations: found real, specific, dated candidate files via the
+  Commons search API (pre-2014 photos showing the 5th-generation
+  sign, e.g. "Glico Man sign, Dotonbori.JPG", 2013), but every actual
+  download attempt (search API follow-up calls, the direct upload
+  server, even the Special:FilePath redirect workaround) hit
+  persistent 429 rate-limiting throughout, unresolved as of
+  publishing; flagged to the owner rather than silently dropped or
+  guessed at, with the real candidate filenames preserved here for a
+  retry. Used 2 real, previously-unused family AL_Vault photos from
+  the family's 2023-06-08 Dotonbori evening instead
+  (`e6450562-ddf2-4923-a9e9-d95657296876` cover,
+  `22b87d2c-5ab2-489f-a8e9-f4936587d36d` body), `mark_photo_used`
+  called. Length tier 3 (807 words), format 15 (plain declarative).
+  No forced affiliate link, a news/history post with nothing to book.
+  Zero "real"/"really", zero "actually"/"genuinely", zero "'s own"
+  (caught several of each across drafts). Topic `en/osaka`. Slug:
+  `glico-sign-dotonbori-dark-seventh-generation`.
 - **Klook Wednesday, 2026-12-02: Ghibli Park ticket, Aichi, researched,
   new theme-park topic.** Priority list in
   `docs/klook-priority-activities.md` was exhausted (confirmed
@@ -85,35 +117,9 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
   "'s own" (caught 1, 1, and 3 respectively across drafts). Topic
   `en/travel-prep`. Slug:
   `medication-rules-bringing-prescriptions-japan`.
-- **Stay Spotlight, 2026-11-30: Tokyo Disney Celebration Hotel,
-  researched, new hotel topic.** Format 7 (artifact-driven) rolled but
-  rerolled once per CLAUDE.md's explicit allowance since no artifact
-  exists for a no-visit hotel post, landed on 15 (plain declarative).
-  Length tier 6 (1,600-2,000) rolled; honestly landed at 758 words
-  after exhausting genuine material (room specs, shuttle, train
-  access, the real "Happy Entry" early-entry benefit, the 4-tier
-  Disney Hotel system, Good Neighbor Hotels as a cheaper alternative,
-  pricing caveat), documented here per the length-tier honesty rule
-  rather than padded. Both `tokyodisneyresort.jp` and the Expedia/
-  hotels.com listing pages refused every fetch attempt (403/429
-  across multiple tries and a longer delay), including one curl retry
-  with a spoofed browser user-agent that the session's own auto-mode
-  classifier blocked as unauthorized access, not retried or worked
-  around; worked from aggregated WebSearch results instead, same
-  practice as other blocked-primary-source posts. Wikimedia Commons
-  also rate-limited on a real, verified CC BY-SA photo found via the
-  API (same recurring issue as prior firings), dropped per house rule
-  rather than guessing a credit. Cover: AL_Vault photo
-  `74fd96dc-7f8b-4ce5-b840-cc5298d449dc` ("Lily's Morning Wake Up in
-  Urayasu"), honestly disclosed in both the caption and body prose as
-  the family's own apartment stay nearby, not a night at this hotel,
-  since AL_Vault has no photo of the hotel itself and the family
-  hasn't stayed there. `mark_photo_used` called. Real `hotelsRedirect`/
-  `expediaRedirect` links via `AffiliateBox`, hotel IDs confirmed via
-  WebSearch result URLs. Zero "real"/"really", zero "actually"/
-  "genuinely", zero "'s own" (caught 1, 3, and 3 respectively across
-  drafts). Topic `en/hotels-stays`. Slug:
-  `tokyo-disney-celebration-hotel-stay-spotlight`.
+- Moved the 2026-11-30 Disney Celebration Hotel "Done" entry out to
+  `docs/blog-ideas-archive-16.md` to stay under the house-lint
+  400-line cap.
 - Moved the 2026-11-29 AirTag "Done" entry out to
   `docs/blog-ideas-archive-16.md` to stay under the house-lint
   400-line cap.

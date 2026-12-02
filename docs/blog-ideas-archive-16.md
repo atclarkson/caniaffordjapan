@@ -109,3 +109,32 @@ cap. This continues straight on from `docs/blog-ideas-archive-15.md`
   drafts, all cut before publishing). Length tier 3 (824 words), format
   12 (family-logistics framing). Topic `en/travel-prep`. Slug:
   `apple-airtag-luggage-tracker-family-japan-trip`.
+- **Stay Spotlight, 2026-11-30: Tokyo Disney Celebration Hotel,
+  researched, new hotel topic.** Format 7 (artifact-driven) rolled but
+  rerolled once per CLAUDE.md's explicit allowance since no artifact
+  exists for a no-visit hotel post, landed on 15 (plain declarative).
+  Length tier 6 (1,600-2,000) rolled; honestly landed at 758 words
+  after exhausting genuine material (room specs, shuttle, train
+  access, the real "Happy Entry" early-entry benefit, the 4-tier
+  Disney Hotel system, Good Neighbor Hotels as a cheaper alternative,
+  pricing caveat), documented here per the length-tier honesty rule
+  rather than padded. Both `tokyodisneyresort.jp` and the Expedia/
+  hotels.com listing pages refused every fetch attempt (403/429
+  across multiple tries and a longer delay), including one curl retry
+  with a spoofed browser user-agent that the session's own auto-mode
+  classifier blocked as unauthorized access, not retried or worked
+  around; worked from aggregated WebSearch results instead, same
+  practice as other blocked-primary-source posts. Wikimedia Commons
+  also rate-limited on a real, verified CC BY-SA photo found via the
+  API (same recurring issue as prior firings), dropped per house rule
+  rather than guessing a credit. Cover: AL_Vault photo
+  `74fd96dc-7f8b-4ce5-b840-cc5298d449dc` ("Lily's Morning Wake Up in
+  Urayasu"), honestly disclosed in both the caption and body prose as
+  the family's apartment stay nearby, not a night at this hotel,
+  since AL_Vault has no photo of the hotel itself and the family
+  hasn't stayed there. `mark_photo_used` called. Real `hotelsRedirect`/
+  `expediaRedirect` links via `AffiliateBox`, hotel IDs confirmed via
+  WebSearch result URLs. Zero "real"/"really", zero "actually"/
+  "genuinely", zero "'s own" (caught 1, 3, and 3 respectively across
+  drafts). Topic `en/hotels-stays`. Slug:
+  `tokyo-disney-celebration-hotel-stay-spotlight`.
