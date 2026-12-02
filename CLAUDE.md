@@ -14,9 +14,9 @@ checked in, do NOT regenerate on `pnpm build`. Edit `scripts/og.mjs`'s
 ## Daily article routine
 
 One new post per day (changed 2026-10-26 from the earlier 4x/day cadence,
-the site owner's own call: fewer, better-researched posts, each day a
-different column so the site doesn't repeat the same template). The daily
-trigger fires once; that firing writes one complete post start to finish.
+the owner's call: fewer, better-researched posts, each day a different
+column so the site doesn't repeat the same template). The daily trigger
+fires once; that firing writes one complete post start to finish.
 
 1. **Figure out which day of the week it is** (the trigger's own
    `<system-reminder>` states the current date, or run `date -u`). That
@@ -28,8 +28,7 @@ trigger fires once; that firing writes one complete post start to finish.
    `src/data/posts/en/` for a post with today's date already published
    (`pubDate` matching today, or a same-day commit on `main`), the trigger
    can fire more than once on a day a post already went out manually or
-   via an earlier run. If today's post already exists, stop, nothing more
-   to do.
+   via an earlier run; if today's post already exists, stop, done.
 2. Check `src/data/posts/en/` for existing slugs and topics so today's
    post is genuinely new, not a repeat (including anything published
    earlier today). For Throwback Thursday or Food Friday, also check
@@ -40,29 +39,26 @@ trigger fires once; that firing writes one complete post start to finish.
    lead are now fair game for Klook Wednesday specifically, see that
    doc's 2026-10-26 note.
 3. Pull material appropriate to today's column (see "Weekly calendar"):
-   real AL_Vault material for anything from the family's own trips,
-   genuine web research plus the real Klook/Expedia/Hotels.com/telecom
-   affiliate accounts for anything researched. Never invent a detail,
-   a price, or a personal anecdote either way.
+   AL_Vault for anything from the family's trips, genuine web research
+   plus the real Klook/Expedia/Hotels.com/telecom accounts for anything
+   researched. Never invent a detail, price, or personal anecdote.
 4. Pick or create a topic (see "Topics" below) and confirm the author stays
    `en/the-clarksons` unless the site owner has added someone else.
 5. Write the post (see "Post format" and "Length" below).
 6. Check whether a real affiliate link applies (see "Affiliate links"
-   below) rather than skipping it by default, Klook/GYG/Expedia/Hotels.com/
-   telecom, `<KlookCodeBox>` on every Klook link, no exceptions. This is
-   how the site makes money. The cross-promo link-back to
-   adamandlinds.com/YouTube/Instagram/TikTok is automatic, author bio in
-   `src/data/authors/en/the-clarksons.json`, rendered by `PostFooter.astro`
-   on every post, nothing to add per post.
-7. Download the cover photo locally (see "Images" below, required). A
-   real AL_Vault photo if one exists, otherwise a licensed Wikimedia
-   Commons image or, when Commons has nothing, a credited booking-site
-   listing photo.
-8. Run `pnpm install` if needed, then `pnpm build` and `pnpm check`. Both
-   must be clean before you commit.
-9. Call `mark_photo_used` on every vault photo uuid you used (cover and any
-   in body photos), with `post_slug` set to the new post's slug. Skip this
-   step entirely for a researched post with no AL_Vault photo.
+   below) rather than skipping by default: Klook/GYG/Expedia/Hotels.com/
+   telecom, `<KlookCodeBox>` on every Klook link, no exceptions, this is
+   how the site makes money. The cross-promo link-back and author bio
+   are automatic (`src/data/authors/en/the-clarksons.json` via
+   `PostFooter.astro`), nothing to add per post.
+7. Download the cover photo locally (see "Images" below, required): an
+   AL_Vault photo if one exists, otherwise a licensed Wikimedia Commons
+   image or, when Commons has nothing, a credited booking-site photo.
+8. Run `pnpm install` if needed, then `pnpm build` and `pnpm check`,
+   both clean before you commit.
+9. Call `mark_photo_used` on every vault photo uuid used (cover and any
+   body photos), `post_slug` set to the new post's slug. Skip for a
+   researched post with no AL_Vault photo.
 10. Commit straight to `main` (message: `Add post: <title>`) and push. No
     PR, no review step. Cloudflare auto deploys on push.
 
@@ -76,8 +72,7 @@ topic. Last resort, not the default outcome of a normal firing.
 
 Each day runs a different column, full detail (the exact source to pull
 from, the real affiliate links per column, the framework-not-script note)
-lives in `docs/weekly-calendar.md`, read it before writing today's post.
-Quick reference:
+lives in `docs/weekly-calendar.md`, read it before writing today's post. Quick reference:
 
 | Day | Column | Visit required? |
 |---|---|---|
@@ -97,8 +92,8 @@ anecdote, that's a lie, not a style choice. Write in the honest
 researched-recommendation register instead, same "never invent a fact"
 standard the site has always held, just without the first-person visit. A
 real family visit always beats a researched one, check `src/data/posts/en/`
-and AL_Vault first and use the real account when it's genuinely there. Full
-rule and examples in `docs/weekly-calendar.md`.
+and AL_Vault first and use it when genuinely there. Full rule and examples
+in `docs/weekly-calendar.md`.
 
 ## Saturday site audit
 
@@ -136,13 +131,12 @@ with one real photo and no second cost angle belongs at tier 1 or 2, not
 stretched to tier 5. If the roll lands somewhere the real material can't
 reach without inventing detail, restating the same fact, or adding filler
 transitions, say so in the blog-ideas.md entry and land short instead.
-Good ways to genuinely earn a longer tier when the material supports it,
-not just stretch it: a real "getting there" section with transit times/
-fares if there isn't one yet, a second real cost angle (what the whole
-day cost, not just one ticket), more of the real story if AL_Vault has
-journal entries or extra photos that didn't make the draft, or a closing
-"was it worth it" section if there isn't one. A shorter post that's
-fully honest beats a longer one that pads.
+Good ways to earn a longer tier when the material supports it, not just
+stretch it: a "getting there" section with transit times/fares if there
+isn't one yet, a second cost angle (what the whole day cost, not just
+one ticket), more of the story if AL_Vault has journal entries or extra
+photos that didn't make the draft, or a closing "was it worth it"
+section if there isn't one. A shorter, fully honest post beats a longer one that pads.
 
 ## Post format
 
@@ -255,16 +249,15 @@ One topic per post, chosen from `src/data/topics/en/`: `tokyo`, `osaka`,
 day-cost format, see "Weekly calendar" below).
 
 Don't default to whichever broad geography topic (`tokyo`, `osaka`) is
-closest just because it's familiar. Pick whatever topic describes the post
-best, the same way `teamlab` and `towers-observation-decks` exist instead
-of every teamLab or tower post sitting under `tokyo`. A specific
-attraction type or a place outside Tokyo/Osaka that will plausibly get
-more posts gets a new topic JSON file, the same way `kyoto` exists for
-`nintendo-museum-uji` rather than folding into `day-trips`. Only reuse
-`tokyo`/`osaka` for posts genuinely just "a thing in that city" with no
-more specific theme to attach to. Fields: `name`, `description`, `accent`
-(`coral`/`reef`/`ink`), `order` (fits its rough position, not always
-appended last).
+closest just because it's familiar; pick whatever topic describes the
+post best, the way `teamlab` and `towers-observation-decks` exist
+instead of folding every teamLab or tower post under `tokyo`. A specific
+attraction type, or a place outside Tokyo/Osaka likely to get more
+posts, gets a new topic JSON file (`kyoto` exists for
+`nintendo-museum-uji` rather than folding into `day-trips`). Reuse
+`tokyo`/`osaka` only for posts that are genuinely just "a thing in that
+city." Fields: `name`, `description`, `accent` (`coral`/`reef`/`ink`),
+`order` (fits its rough position, not always appended last).
 
 ## Affiliate links
 
@@ -375,11 +368,18 @@ partner IDs there without the site owner's say so.
 - For a researched no-visit-required post with no AL_Vault photo (see
   "Weekly calendar"), prefer Wikimedia Commons first, same process as
   `ds-lite-mod-workshop-pixel-lab-akihabara.mdx` (Special:FilePath works
-  when `action=query` rate-limits). A hotel's, operator's, or booking
-  site's own marketing photo (a Klook listing's `Image URL` column, see
-  "Affiliate links") is a fine fallback when Commons has nothing; download
-  it the same way as any other cover. Commons photos go in `photoCredits`
-  (see above); a booking-site photo gets a short honest caption.
+  when `action=query` rate-limits; if both 429, retry on a real delay
+  loop for several minutes rather than giving up after one or two
+  tries). A hotel's, operator's, or booking site's own marketing photo
+  (a Klook listing's `Image URL` column, see "Affiliate links") is a
+  fine fallback when Commons has nothing; download it the same way as
+  any other cover. Commons photos go in `photoCredits` (see above); a
+  booking-site photo gets a short honest caption.
+- **2026-12-02, owner feedback:** too many posts run cover-plus-one (44
+  of 181 had zero body figures, 55 exactly one). Pull every relevant
+  real photo available before calling a post done: more than one
+  AL_Vault shot per visit, both a Klook row's `Image URL 1` and `2`.
+  Two-plus body images is the new floor when material supports it.
 
 ## Style
 

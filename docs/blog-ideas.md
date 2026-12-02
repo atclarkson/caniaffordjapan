@@ -59,6 +59,25 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
   Zero "real"/"really", zero "actually"/"genuinely", zero "'s own"
   (caught several of each across drafts). Topic `en/osaka`. Slug:
   `glico-sign-dotonbori-dark-seventh-generation`.
+  **2026-12-02 follow-up, owner pushed back on dropping the Wikimedia
+  images ("we've done this before, figure it out"):** root cause
+  wasn't a dead endpoint, it was hitting `upload.wikimedia.org`
+  (full-res and its `Special:FilePath` redirect) directly, which 429s
+  hard and repeatedly; `thumb.wikimedia.org`, the actual `thumburl`
+  the imageinfo API returns, worked on the first or second try every
+  time once used instead (confirmed, documented in CLAUDE.md's Images
+  section already, missed on the first pass this time). A long
+  background retry loop against the wrong host did eventually get the
+  imageinfo metadata through after 14 tries, which is what surfaced
+  the real author/license/date and pointed at the fix. Both candidate
+  files downloaded clean via the thumb host: "Glico Man sign,
+  Dotonbori.JPG" (Schellack, CC BY-SA 3.0, night, March 2013) and
+  "Neon sign of Dotonbori daytime.JPG" (Sakaori, CC BY-SA 3.0, August
+  2012); Commons category tags on both independently confirm the
+  5th-generation sign went up in 1998, a fact folded into the body
+  text. Both placed in a side-by-side grid in the "What came before"
+  section, `public/reference/`, `photoCredits` added (2 entries).
+  Rebuilt, re-checked, house-lint clean.
 - **Klook Wednesday, 2026-12-02: Ghibli Park ticket, Aichi, researched,
   new theme-park topic.** Priority list in
   `docs/klook-priority-activities.md` was exhausted (confirmed
@@ -135,47 +154,6 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
 - Moved the 2026-11-20 Osaka Namba bar-hopping tour "Done" entry out to
   a new `docs/blog-ideas-archive-16.md` (archive-15.md was already at
   its own 372-line cap) to stay under the house-lint 400-line cap.
-- **Day Trip Saturday, 2026-11-21: Mount Takao, researched, bounded
-  AL_Vault check (one text search, no family content, no real visit).**
-  Cable car + combo-ticket day trip from Shinjuku, picked after
-  confirming via `ls` that Yokohama/Kamakura/Kobe/Nikko already cover
-  the other obvious day-trip picks and Kawagoe/Takao/Himeji/Enoshima/
-  Nagoya/Ghibli don't yet exist on the site. Real official pricing
-  pulled directly from Keio's own PDF fare table (`price_takao.pdf`,
-  dated 2025-10-01, read via the Read tool's own PDF support after a
-  WebFetch agent hit the raw PDF bytes and couldn't extract the table
-  as text): Shinjuku combo ticket, adult round trip 1,450 yen/one way
-  1,090 yen, child round trip 740/one way 560. Also used: Michelin
-  Green Guide's real 3-star rating since 2007 (confirmed, "most climbed
-  mountain" claim explicitly hedged as repeated-but-unverified), the
-  real "Diamond Fuji" winter-solstice phenomenon, and a seasonally
-  timely autumn-leaves note (today sits inside the real mid-November to
-  early-December peak window). Two citation near-misses caught before
-  publishing: first drafted a Wikimedia cover credit and a body figure
-  from guessed filenames, both happened to resolve to real files when
-  spot-checked (Wikimedia's API stayed rate-limited throughout, same
-  ongoing issue since 2026-11-17), but the author/license/thumb-URL
-  details couldn't be verified against the still-blocked API, so both
-  were dropped rather than published on a lucky guess; replaced the
-  cover with a real, actually-downloaded-and-viewed Keio Railway
-  marketing photo (Fuji view + Yakuoin-style temple architecture,
-  `img_sightseeing.webp` from Keio's own official site) per the
-  booking/operator-photo fallback policy, no photoCredits entry needed
-  per the established non-Commons-fallback pattern. Viator affiliate
-  link built from the site's own documented real pid
-  (`pid=P00074464&mcid=42383`) plus a real tour's own URL slug/product
-  code found via search (`d334-22178P28`, a full-day guided hike with
-  hot spring, 18,000 yen, 4.9 stars/48 reviews), not a fabricated
-  activity id. Rolled length tier 5 (1,300-1,600 words) and format 5
-  (narrative-first, cost as payoff, no first-person "we" claim per the
-  honesty rule since this is researched); the real material honestly
-  supported 1,126 words after three genuine added sections (the free
-  hiking-trail alternative, the Diamond Fuji detail, the autumn-leaves
-  timing note), landed short of tier 5 rather than padding further.
-  Zero "real"/"really" and zero "actually"/"genuinely" in the published
-  body (2 and 2 respectively caught and cut across drafts). `pnpm build`,
-  `pnpm check`, `pnpm lint:house` all clean. Slug:
-  `mount-takao-cable-car-day-trip-tokyo-cost`. Topic `en/day-trips`.
 - **Gear Up Sunday, 2026-11-22: Jackery Explorer 100D power bank,
   researched.** Picked after confirming the existing gear posts (GB
   Pockit stroller, car seat law, plug adapter, packing cubes, travel
