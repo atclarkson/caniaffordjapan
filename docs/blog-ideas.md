@@ -27,6 +27,32 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
 2026-10-24 AL_Vault sweep provenance (now resolved) if it's needed again.
 
 ## Done
+- **Klook Wednesday, 2026-12-02: Ghibli Park ticket, Aichi, researched,
+  new theme-park topic.** Priority list in
+  `docs/klook-priority-activities.md` was exhausted (confirmed
+  2026-11-25), so found this one fresh via web research, then
+  confirmed it was in the Drive export after all (`grep -i ghibli` on
+  the full CSV, 12 rows, matched activity id 132673 exactly: $26.35
+  USD, 4.5 stars, 1,190 reviews). Format 13 (history-led) fit
+  naturally: opened with the real, verified fact that Dondoko Forest's
+  Satsuki and Mei's House was built for the 2005 Aichi Expo, 17 years
+  before Ghibli Park itself opened on the same grounds. Image sourcing
+  was unusually hard this run: Wikimedia Commons rate-limited on every
+  attempt (multiple retries, same recurring issue), the live Klook
+  activity page 403'd, the official ghibli-park.jp page had no usable
+  photo, and the Aichi tourism board page 503'd, all before the Drive
+  export's own `Image URL 1`/`Image URL 2` columns (real Klook-hosted
+  photos, confirmed genuine via EXIF) solved cover + one body image.
+  Real affiliate link via the Drive export's exact aid=42202/
+  aff_adid=1184628 pattern (same account used for the teamLab/sumo
+  Klook Wednesday posts), `KlookCodeBox` included. Length tier 3
+  (800-1,000) rolled; landed at 711 words after exhausting genuine
+  material (two-tier ticket system, timed entry, each area's real
+  contents, the Ghibli Museum Mitaka distinction, getting there from
+  Nagoya), documented here per the length-tier honesty rule rather
+  than padded. Zero "real"/"really", zero "actually"/"genuinely",
+  zero "'s own" (caught 1, 2, and 1 respectively across drafts).
+  Topic `en/theme-parks`. Slug: `ghibli-park-ticket-klook-price`.
 - **Quick Tip Tuesday, 2026-12-01: medication rules for bringing
   prescriptions to Japan, researched, new safety topic.** Format 3
   (question title) fit naturally. Length tier 6 (1,600-2,000) rolled;
@@ -88,30 +114,9 @@ Nothing standing right now. See `docs/blog-ideas-archive-15.md` for the
   "genuinely", zero "'s own" (caught 1, 3, and 3 respectively across
   drafts). Topic `en/hotels-stays`. Slug:
   `tokyo-disney-celebration-hotel-stay-spotlight`.
-- **Gear Up Sunday, 2026-11-29: Apple AirTag for family luggage,
-  researched, new gear topic.** Family-logistics framing (format 12):
-  one AirTag per bag plus each kid's backpack, shared Find My account
-  so either parent can check any bag. Pricing, battery life (550/790
-  days per a retailer spec sheet), and the FAA's 0.3g lithium-metal
-  checked-baggage threshold all cited with sources, including the
-  2022 Lufthansa ban-then-reversal as a real precedent rather than a
-  hypothetical. Could not confirm ANA/JAL's specific AirTag policy
-  (no source found either way), said so honestly rather than guessing
-  at either airline's stance. Added two genuine sections to honestly
-  reach the rolled length tier 3 rather than pad existing ones: a
-  setup-before-you-fly walkthrough and a "what it won't do" section
-  (Bluetooth-range limits, no built-in GPS, plus the real anti-
-  stalking "unfamiliar AirTag" alert feature). Cover: AL_Vault photo
-  `e38655ef-3c2b-44fd-9219-372b023d27f3` ("Everything We Own Fits in
-  This Corner", Riga, not Japan, honestly captioned as such, used
-  since AL_Vault had no unused Japan-specific luggage photo, all
-  three Japan+luggage results already used elsewhere). `mark_photo_used`
-  called. Amazon affiliate link (real `adamandlinds00-20` tag) via
-  `AffiliateButton`. Zero "real"/"really", zero "actually"/"genuinely",
-  zero "'s own" (caught 1 "real" and 3 "actually"/"genuinely" across
-  drafts, all cut before publishing). Length tier 3 (824 words), format
-  12 (family-logistics framing). Topic `en/travel-prep`. Slug:
-  `apple-airtag-luggage-tracker-family-japan-trip`.
+- Moved the 2026-11-29 AirTag "Done" entry out to
+  `docs/blog-ideas-archive-16.md` to stay under the house-lint
+  400-line cap.
 - Moved the 2026-11-28 Himeji Castle "Done" entry out to
   `docs/blog-ideas-archive-16.md` to stay under the house-lint
   400-line cap (that archive file is now at 87 lines).

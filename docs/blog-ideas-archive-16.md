@@ -85,3 +85,27 @@ cap. This continues straight on from `docs/blog-ideas-archive-15.md`
   allowance, not padding. Format 14 still fits (title still speaks
   direct to the reader's situation).
   Slug: `himeji-castle-day-trip-osaka-kyoto-cost`.
+- **Gear Up Sunday, 2026-11-29: Apple AirTag for family luggage,
+  researched, new gear topic.** Family-logistics framing (format 12):
+  one AirTag per bag plus each kid's backpack, shared Find My account
+  so either parent can check any bag. Pricing, battery life (550/790
+  days per a retailer spec sheet), and the FAA's 0.3g lithium-metal
+  checked-baggage threshold all cited with sources, including the
+  2022 Lufthansa ban-then-reversal as a real precedent rather than a
+  hypothetical. Could not confirm ANA/JAL's specific AirTag policy
+  (no source found either way), said so honestly rather than guessing
+  at either airline's stance. Added two genuine sections to honestly
+  reach the rolled length tier 3 rather than pad existing ones: a
+  setup-before-you-fly walkthrough and a "what it won't do" section
+  (Bluetooth-range limits, no built-in GPS, plus the real anti-
+  stalking "unfamiliar AirTag" alert feature). Cover: AL_Vault photo
+  `e38655ef-3c2b-44fd-9219-372b023d27f3` ("Everything We Own Fits in
+  This Corner", Riga, not Japan, honestly captioned as such, used
+  since AL_Vault had no unused Japan-specific luggage photo, all
+  three Japan+luggage results already used elsewhere). `mark_photo_used`
+  called. Amazon affiliate link (real `adamandlinds00-20` tag) via
+  `AffiliateButton`. Zero "real"/"really", zero "actually"/"genuinely",
+  zero "'s own" (caught 1 "real" and 3 "actually"/"genuinely" across
+  drafts, all cut before publishing). Length tier 3 (824 words), format
+  12 (family-logistics framing). Topic `en/travel-prep`. Slug:
+  `apple-airtag-luggage-tracker-family-japan-trip`.

@@ -242,6 +242,19 @@ from a 2026-01-03 export and will have moved.
 Nothing remaining in this list as of 2026-11-25, see the Sumo Morning
 Practice entry above for the last one used.
 
+**2026-12-02, Klook Wednesday, same pattern as the Sumo/Namba entries
+(found fresh, not from this doc's priority list):** Ghibli Park Ticket
+in Aichi, activity id 132673, found via web research first (the
+official park site, which confirmed the Standard/Premium tier system
+and area details), then confirmed to exist in the Drive export after
+all with `grep -i ghibli` on the full CSV (12 Ghibli-related rows,
+this one matching exactly: $26.35 USD, 4.5 stars, 1,190 reviews,
+real `Image URL 1`/`Image URL 2` used for cover + body). Wikimedia,
+the live Klook activity page, the official ghibli-park.jp photo
+assets, and the Aichi tourism board page all failed or were
+rate-limited/blocked on separate fetch attempts before the Drive
+export's own image columns solved it. Slug: `ghibli-park-ticket-klook-price`.
+
 ## Done, outside this list's original scope
 
 - Klook Pass Greater Tokyo, activity id 74574. Published 2026-09-17 as
