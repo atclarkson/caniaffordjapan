@@ -32,16 +32,45 @@ a genuine gap, not already covered:
   Daiso elephant mascot, a mapo tofu menu with prices, an indigo-fabric
   shop, a frog mascot outside Big Echo karaoke, and a Sumikko Gurashi
   flower display, but none of the Ferris wheel itself, check whether the
-  family actually rode it before writing that angle in, don't assume.
-- **Grand Front Osaka, November 15, 2022** (40 photos): zero existing
-  posts despite real material. Confirm what the visit actually covered
-  (shopping, dining, a specific attraction) before drafting.
-Both still need their photos read individually for what's actually in
-them (titles above are folder-level, not per-photo) before a real draft.
+  family rode it before writing that angle in, don't assume. Still needs
+  its photos read individually (title above is folder-level, not
+  per-photo) before a draft.
+Grand Front Osaka (the other 2026-12-02 find) is done, see below.
 See `docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Throwback Thursday, 2026-12-03: Grand Front Osaka's Harry Potter
+  Christmas illumination, real visit, second post sourced from the
+  Drive "Japan Photos" catalog.** One of the two gaps found in the
+  2026-12-02 brainstorm pass. AL_Vault returned zero results for "Grand
+  Front Osaka Harry Potter illumination," confirming new material. Real
+  visit: 2022-11-15, the "Grand Wish Christmas 2022" Harry Potter
+  collaboration (confirmed via signage visible in the photo itself:
+  house banners, a 13m tree built from Hogwarts windows/staircase, a
+  "GRAND WISH CHRISTMAS 2022" sign at its base), then into Umekita
+  Plaza for an illuminated bicycle sculpture and lit gingko trees.
+  Researched the current season independently rather than assuming it
+  repeats: 2026's "Grand Wish Christmas" runs November 4-December 25,
+  an "Evergreen Forest Tree" theme (not a Harry Potter repeat), ~510,000
+  bulbs, free, confirmed via multiple sources including the event's own
+  press material. Cover + 2 body figures, all three Drive files
+  downloaded and converted PNG-to-JPG with ImageMagick:
+  `12Az5lSKgHpMYDDhrZdDGu1vhbDEMc_8-` (cover),
+  `1p6dLQ65zlE8M9xJkOXn2-qKKwybsuiCB` and
+  `1x-MrBPrAv1XgR4JbAsx0bcbqUyhWsVZf` (body), noted here against reuse,
+  no `mark_photo_used` equivalent for this source. Format 4
+  (myth-correction) rolled but rerolled once per CLAUDE.md's allowance,
+  no genuine myth to correct here, landed on 13 (history-led: opens with
+  the real fact that the theme changes nearly every year). Rolled length
+  tier 1 (450-600 words), landed 457. Real Klook product found for a
+  nearby paid add-on (Umeda Sky Building observatory, activity 35861,
+  genuinely walking distance) rather than forcing one onto the free
+  illumination itself. Zero "real"/"really", zero "actually"/
+  "genuinely", zero "'s own". `pnpm build`, `pnpm check`,
+  `node scripts/house.mjs` all clean. Slug:
+  `grand-front-osaka-harry-potter-christmas-illumination`. Topic
+  `en/osaka`.
 - **Off-cycle, 2026-12-02, prompted directly by the site owner: the
   Dotonbori Glico sign going dark.** Real, timely news the owner
   flagged from memory (lights off, a 7th version coming); confirmed
@@ -169,60 +198,6 @@ provenance (resolved) if it's needed again.
 - Moved the 2026-11-20 Osaka Namba bar-hopping tour "Done" entry out to
   a new `docs/blog-ideas-archive-16.md` (archive-15.md was already at
   its own 372-line cap) to stay under the house-lint 400-line cap.
-- **Stay Spotlight, 2026-11-23: Hotel Granvia Kyoto, researched.**
-  Checked the "already posted today" guard first (none existed). Did a
-  bounded AL_Vault check before researching (3 photo-text searches:
-  "hotel room," "apartment," "Urayasu," plus a Japan-scoped journal
-  search for "hotel"): the one Japan-specific unused hotel-room photo
-  found (a Urayasu bedroom, no property name, no exterior, no journal
-  entry) wasn't enough to identify or honestly write about a specific
-  property, so pivoted to research rather than force an unidentifiable
-  stay, consistent with the owner's "don't force it" steer. Confirmed
-  via `ls` that the existing Stay Spotlight posts (Hakone ryokan,
-  Kimpton Shinjuku, Minn Kappabashi, Park Front Hotel, Oriental Hotel
-  Universal City) leave Kyoto uncovered. First researched Hotel Granvia
-  Kyoto station-building hotel; abandoned it once the hotel's own
-  official site surfaced a booking-widget phrase ("小学生受け入れなし")
-  that genuinely could not be resolved as hotel-wide vs. plan-specific
-  after a dedicated search, and room-capacity numbers conflicted across
-  country-variant Hotels.com pages (sleeps 4 vs 5), a second
-  "don't force it" pivot, this time to the Sheraton Grand Hiroshima
-  instead (confirmed clean: real capacity, real child-fee policy, real
-  upcoming accommodation tax, no conflicting claims). That pick then hit
-  a real, different wall: no usable image source anywhere (Wikimedia
-  Commons rate-limited again, Marriott's gallery is entirely lazy-loaded
-  placeholders, Hotels.com 503'd, Expedia 429'd). Rather than force that
-  one either, returned to Hotel Granvia Kyoto a third time, this time
-  writing around the ambiguous phrase honestly instead of asserting a
-  child policy either way (stated only the hotel's own confirmed room
-  specs plus a standard "confirm booking conditions before reserving"
-  caveat, the same hedge already used in other researched Stay Spotlight
-  posts). Family room specs (Granvia Family: 62m²/~667 sq ft, 4 beds at
-  1,150x2,100mm, capacity 5 with extra bed; Triple: 41m², capacity 4)
-  pulled directly from the hotel's own official JR West Hotels site
-  (Japanese-language pages, paraphrased), cross-checked against Hotels.
-  com's independently-listed 667 sq ft figure for the same room, which
-  matched exactly. Real Hotels.com (`ho160944`) and Expedia (`h444770`)
-  property ids via `hotelsRedirect()`/`expediaRedirect()`. Price snapshots
-  ($121-$266 across sources) reported honestly as a spread, not a quote,
-  since none were family-room-specific. Cover: Wikimedia Commons search
-  worked but the follow-up imageinfo call (needed to confirm author/
-  license) hit the same rate limit as 2026-11-17/18/20/21, so dropped
-  the guessed-citation risk again per house policy; found the hotel's
-  own real exterior hero photo by guessing its JR West Hotels CDN path
-  from a web-fetch report of relative image paths, downloaded and
-  visually confirmed (shows "HOTEL GRANVIA KYOTO" signage over Kyoto
-  Station's glass-roofed platform structure) before using, no
-  `photoCredits` entry per the established non-Commons-fallback pattern.
-  Rolled length tier 3 (800-1,000 words) and format 15 (plain
-  declarative title, no hook). Landed at 770 words after two genuine
-  added sections (the five in-house restaurants, an honest "trade-off"
-  paragraph on trading Kyoto's older neighborhoods for station
-  convenience), short of the floor by 30 words rather than padded
-  further. Zero "real"/"really" and zero "actually"/"genuinely" in the
-  published body (1 and 2 respectively caught and cut across drafts).
-  `pnpm build`, `pnpm check`, `node scripts/house.mjs` all clean. Slug:
-  `hotel-granvia-kyoto-station-stay-spotlight`. Topic `en/hotels-stays`.
 - **Quick Tip Tuesday, 2026-11-24: shipping luggage to the airport
   (takkyubin), researched.** Checked the "already posted today" guard
   first (none existed). A bounded AL_Vault journal search for "luggage
