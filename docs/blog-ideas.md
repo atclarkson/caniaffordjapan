@@ -23,23 +23,42 @@ need provenance on a post published before 2026-10-07 (02:00 UTC).
 
 ## Ideas
 
-From a 2026-12-02 brainstorm pass against the "Japan Photos" Drive
-catalog (`CLAUDE.md` "Images", 341 real visits indexed, most not in
-AL_Vault), cross-checked against `src/data/posts/en/` to confirm each is
-a genuine gap, not already covered:
-- **Hep Five, Osaka, April 13, 2026** (13 photos): the Umeda shopping
-  complex famous for its rooftop Ferris wheel. Real photos cover the
-  Daiso elephant mascot, a mapo tofu menu with prices, an indigo-fabric
-  shop, a frog mascot outside Big Echo karaoke, and a Sumikko Gurashi
-  flower display, but none of the Ferris wheel itself, check whether the
-  family rode it before writing that angle in, don't assume. Still needs
-  its photos read individually (title above is folder-level, not
-  per-photo) before a draft.
-Grand Front Osaka (the other 2026-12-02 find) is done, see below.
-See `docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
+Nothing standing right now. Both finds from the 2026-12-02 Drive-catalog
+brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
+`docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Food Friday, 2026-12-04: Hep Five, Osaka, real visit, third post
+  sourced from the Drive "Japan Photos" catalog, closing out the
+  2026-12-02 brainstorm list.** Read all 13 photos individually before
+  drafting, per the note left on this entry. No restaurant name
+  confirmed for the mapo tofu menu (web search for the exact dish/price
+  combo found nothing matching), described honestly as "an izakaya-style
+  spot" rather than guessed; also honest that the menu photo doesn't
+  prove what was ordered, just what was priced. Real find while
+  resolving the open "did they ride the Ferris wheel" question: Klook's
+  own listing for the ride shows it closed for maintenance 2025-10-14
+  through late April 2026, which fully covers the 2026-04-13 visit date,
+  so the absence of a Ferris wheel photo is explained rather than
+  assumed. Real cost angle from the same listing: ~1,000 yen on-site vs.
+  ~800 yen via Klook. Building history (HEP = "Hankyu Entertainment
+  Park," site traces to a 1971 mall, rebuilt/rebranded November 1998)
+  verified via web search, used to round out length honestly rather than
+  pad. Format 6 (head-to-head) rolled but rerolled, the two real menus
+  found aren't substitutable choices for the same meal, no genuine
+  comparison to make; landed on 15 (plain declarative). Rolled length
+  tier 3 (800-1,000 words), landed 604 after exhausting verified
+  material, documented short rather than padded. Real Klook affiliate
+  link (activity 15996, confirmed via its own listing). Cover + 2 body
+  figures, all three Drive files downloaded and converted PNG-to-JPG
+  with ImageMagick: `1X6xEajIrvKLBMpQEjf7XwLJr9wateHVH` (cover),
+  `1U6ndbZ_1vEwhtscbw31TNYnln1bsCtUR` and
+  `1d-JgM1Ys8Dk6Mijv_7pkjtQdQDfOE93a` (body), noted here against reuse.
+  Zero "real"/"really", zero "actually"/"genuinely", zero "'s own"
+  (caught several across drafts). `pnpm build`, `pnpm check`,
+  `node scripts/house.mjs` all clean. Slug:
+  `hep-five-osaka-mascots-ferris-wheel-cost`. Topic `en/osaka`.
 - **Throwback Thursday, 2026-12-03: Grand Front Osaka's Harry Potter
   Christmas illumination, real visit, second post sourced from the
   Drive "Japan Photos" catalog.** One of the two gaps found in the
