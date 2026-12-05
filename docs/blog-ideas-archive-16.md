@@ -278,3 +278,50 @@ cap. This continues straight on from `docs/blog-ideas-archive-15.md`
   published body (1 and 2 respectively caught and cut across drafts).
   `pnpm build`, `pnpm check`, `node scripts/house.mjs` all clean. Slug:
   `hotel-granvia-kyoto-station-stay-spotlight`. Topic `en/hotels-stays`.
+- **Quick Tip Tuesday, 2026-11-24: shipping luggage to the airport
+  (takkyubin), researched.** Checked the "already posted today" guard
+  first (none existed). A bounded AL_Vault journal search for "luggage
+  forward" and "Yamato" turned up nothing, consistent with the honesty
+  rule's allowance to research on a non-Thursday. Confirmed via `grep`
+  that the only existing mention of luggage forwarding on the site is
+  one paragraph in the day-zero Tokyo cost post (a real family receipt,
+  6,926 yen, arrival direction only), so picked the uncovered angle:
+  the departure-direction service, hotel-to-airport, with a size-based
+  price table nobody on the site had done yet. Pulled every number
+  directly from Yamato Transport's own official English pages (not
+  blended from disagreeing third-party blogs, several of which were
+  checked first and visibly disagreed with each other): the 8-tier
+  same-prefecture rate table (781 to 3,685 yen), the flat 660 yen fee
+  added to any airport-bound parcel, the 30kg/300,000 yen insurance
+  ceiling, and the discount structure (100 yen drop-off, 60 yen digital,
+  200 yen round trip, 10-15% membership). Cross-checked the math
+  honestly: Size 160 (2,409 yen) plus the 660 yen airport fee comes to
+  3,069 yen, which lines up closely with an independently-sourced
+  third-party figure of ~3,070 yen for the same size class, a genuine
+  confirmation rather than a coincidence stated as one. Flagged the
+  real limit of the primary source honestly: the confirmed rate table
+  is same-prefecture only (covers Tokyo-hotel-to-Haneda cleanly, since
+  Haneda sits inside Tokyo), and Narita sits in a different prefecture
+  (Chiba), so that route's actual total isn't covered by this table,
+  said so rather than guessing an inter-prefecture number. Cross-linked
+  to the day-zero post's real receipt for the arrival-direction number.
+  Caught a mistake before publishing: first drafted a placeholder
+  Wikimedia photo credit with a guessed filename and author, caught it
+  immediately as exactly the fabricated-citation pattern the house rule
+  forbids, and replaced it with a real, previously-unused AL_Vault photo
+  instead (`All Our Bags in One Hotel Lobby`, a real family hotel-lobby
+  luggage-cart scene with no location data, used the same way the
+  existing packing-cubes post already uses a non-Japan-location real
+  family photo for a generic logistics tip), `mark_photo_used` called.
+  No affiliate link: nothing on the page is genuinely bookable or a
+  physical product, Yamato isn't an affiliate partner, a forced Amazon
+  link for an unrelated product was considered and rejected as not
+  genuinely fitting. Rolled length tier 3 (800-1,000 words) and format 1
+  (price-first title, one-line answer up front, no scene-setting); the
+  verified material honestly supported 778 words after two genuine
+  added sections (the discount/insurance fine print, the English
+  phone line), landed just short of the floor rather than padded
+  further. Zero "real"/"really" and zero "actually"/"genuinely" in the
+  published body (2 and 1 respectively caught and cut across drafts).
+  `pnpm build`, `pnpm check`, `node scripts/house.mjs` all clean. Slug:
+  `takkyubin-luggage-airport-japan-cost`. Topic `en/travel-prep`.
