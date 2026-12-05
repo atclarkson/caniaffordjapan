@@ -361,3 +361,36 @@ firing" that resolved them were moved to `docs/site-audit-archive-1.md`
   actually resolves). `pnpm build` (235 pages), `pnpm check` (0
   errors), and `node scripts/house.mjs` ("Aucune violation") all clean
   before this commit.
+- **Weekly audit, 2026-12-05.** Saved the owner's 2026-12-02 Search
+  Console upload into `docs/search-console/2026-12-02/` (CSVs + a
+  written `analysis.md` in the established format) rather than leaving
+  it analyzed only in chat: 21 clicks/2,360 impressions/0.89% CTR over
+  the week, the `otter-cafe-harajuku-shibuya-tokyo-cost` post now at
+  370 impressions (~16% of site-wide impressions from one page,
+  position 11.4, up from 103 impressions three weeks prior at a similar
+  position), and two pages flagged "worth watching" on 2026-11-16
+  (tsutenkaku tower, the optician post) have moved up several ranking
+  positions since without yet converting to clicks. Nothing acted on
+  off this export, consistent with the standing "one week isn't enough
+  signal" caution; carried forward for the next export to compare
+  against. Checked `src/js/schema.ts`'s `faqPage()` builder (flagged in
+  this routine's own brief as underused): only 5 of ~185 posts set
+  frontmatter `faq`, and a scan for genuine question-phrased `##`
+  headings elsewhere (a safe signal of real, already-on-page Q&A
+  content, not a reason to invent new Q&A) found only 3 posts with
+  exactly one such heading each, too thin to justify adding the schema
+  anywhere this week; nothing changed here, revisit once a post
+  actually accumulates multiple real questions. **Bigger finding, caught
+  while checking that faq scan's results:** one of the 3 thin-heading
+  posts (`tokyo-dome-giants-baseball-game-cost.mdx`, published
+  2026-12-04) turned out to be a near-duplicate of three already-
+  published, better, more specific posts about the exact same real
+  2024-05-22 Tokyo Dome visit (same ticket-price table, same Klook
+  link, same vendor-beer detail), caused by a `grep ... | head -3`
+  during that day's research silently dropping the actual match it was
+  checking for. Retired the duplicate (full detail and the Drive
+  file_ids freed back up for reuse logged in `docs/blog-ideas.md`'s
+  entry for that slug, not repeated here) rather than leave four
+  competing posts on one topic. `pnpm build` (now one fewer page),
+  `pnpm check`, and `node scripts/house.mjs` all clean before this
+  commit.

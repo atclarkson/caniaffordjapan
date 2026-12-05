@@ -352,3 +352,28 @@ provenance (resolved) if it's needed again.
   zero "'s own". `pnpm build`, `pnpm check`, `node scripts/house.mjs`
   all clean. Slug: `tokyo-dome-giants-baseball-game-cost`. Topic
   `en/tokyo`.
+  **Retired, 2026-12-05 weekly audit:** an untruncated `grep` (the
+  original check piped through `head -3`, which silently dropped the
+  match) turned up three pre-existing posts already covering this exact
+  2024-05-22 visit in real depth: `yomiuri-giants-tokyo-dome-baseball-
+  game-cost.mdx` (the identical seat-price table and Klook link),
+  `tokyo-dome-chunichi-dragons-giants-family-evening-game.mdx` (the same
+  Dragons game, same 4-2 score, far more specific: NPB/Dragons history, a
+  fan's actual jersey name verified against the Dragons roster, oendan
+  cheering culture, the Lucky 7 towel tradition, stadium construction
+  history), and `tokyo-dome-stadium-beer-price-worth-it.mdx` (the same
+  vendor-beer detail). All three already cross-link each other as "our
+  other Tokyo Dome posts," a clean trio; this post was an uninvited
+  fourth that re-covered the same ground with less depth, and the one
+  piece that was new (a short 2025-09-11 return visit) wasn't enough on
+  its own to justify a separate post. Deleted the post and its 3 local
+  images (not used elsewhere, confirmed via `grep` first); nothing
+  else on the site linked to it. The 3 Drive file_ids
+  (`137kdJmtYVl0DD3n6o_LgrVU4I1p42q1N`,
+  `1tkhbNBvJSLtQh1UP_X7CpSy1G1zJectW`,
+  `1GF8WSqcREKN1sC_ckxeZz9_zU9Fjy58T`) are unused again, the "noted here
+  against reuse" line above no longer applies. Lesson for future
+  research: `grep -l ... | head -N` is a correctness bug when used as a
+  duplicate-topic check, not just an output-length convenience, it can
+  silently hide the exact match being searched for; a topic check needs
+  the full, unclipped list.
