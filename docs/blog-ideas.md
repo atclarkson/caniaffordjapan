@@ -29,6 +29,32 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Gear Up Sunday, 2026-12-06: BOYA Mini 2 wireless microphone,
+  researched.** Checked `docs/affiliates-reference.md`'s full brand
+  list against every existing post to find a genuinely unused one:
+  Boya (Tech section, 10% off, `boya.pxf.io/raNyEG`) had never been
+  used, confirmed via an untruncated `grep` this time (direct lesson
+  from yesterday's Tokyo Dome duplicate). AL_Vault returned zero
+  results for camera/mic gear, no personal-use photo exists, written
+  in the honest researched register. Boya's own site (by-boya.com)
+  isn't reachable from this environment (DNS/network-policy block, not
+  a dead site), so pulled real specs and an honest, balanced verdict
+  (including real weaknesses: signal dropout past ~20 feet without
+  line of sight, an ineffective stock windshield, thin-sounding voice
+  on the strongest noise-cancellation setting) from a published
+  Digital Camera World review instead, cited as such. Format 13
+  (history-led) rolled but rerolled, no genuine historical hook for a
+  microphone; landed on 10 (budget-tier: phone mic free, $30 Boya
+  Mini 2, $250-350 pro systems), a natural fit for the material. Rolled
+  length tier 2 (600-800 words), landed 626. Cover: Wikimedia Commons,
+  found on the first search this time (`intitle:wireless
+  intitle:microphone`, no rate-limiting this run), a genuine Boya
+  product photo. `photoCredits` added (ROCKY, CC BY-SA 4.0). Zero
+  "real"/"really", zero "actually"/"genuinely", zero "'s own" (several
+  of each caught and cut across drafts). `pnpm build`, `pnpm check`,
+  `node scripts/house.mjs` all clean. Slug:
+  `boya-mini-2-wireless-microphone-travel-vlogging-cost`. Topic
+  `en/travel-prep`.
 - **Day Trip Saturday, 2026-12-05: Kawagoe, Saitama, researched, new
   topic for this column.** AL_Vault and the Drive "Japan Photos" catalog
   both returned zero results, no family visit exists, written in the
@@ -250,19 +276,6 @@ provenance (resolved) if it's needed again.
 - Moved the 2026-11-20 Osaka Namba bar-hopping tour "Done" entry out to
   a new `docs/blog-ideas-archive-16.md` (archive-15.md was already at
   its own 372-line cap) to stay under the house-lint 400-line cap.
-- **Klook Wednesday, 2026-11-25: Tokyo Sumo Morning Practice with
-  Expert Reporter, id 93976, researched.** Last remaining entry in
-  `docs/klook-priority-activities.md`'s fallback list, full provenance
-  there. Price was stale in that doc ($91.79), Klook's current listing
-  runs $121.15. Rolled format 4 first, a WebSearch on stable-visit
-  rules turned up a genuinely mixed picture rather than a clean myth to
-  correct, rerolled to format 15 per CLAUDE.md's allowance. Rolled
-  length tier 3; landed at 799 words. Cover: Wikimedia rate-limited
-  again, used a real Headout listing photo instead. Zero "real"/
-  "really", "actually"/"genuinely", or source-citation "own" in the
-  published body. `pnpm build`, `pnpm check`, `node scripts/house.mjs`
-  all clean. Slug: `sumo-morning-practice-tour-ryogoku-klook-cost`.
-  Topic `en/tokyo`.
 - **Throwback Thursday, 2026-11-26: Osaka Castle moat at dusk, a real
   visit, June 2023.** The Drive photo batch job hit the account's
   spend limit mid-run this morning (resets 2026-11-28), so instead of
