@@ -29,6 +29,37 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Quick Tip Tuesday, 2026-12-08: coin lockers at Japanese train
+  stations, real visit, new topic for this column.** AL_Vault text
+  search for "coin locker" surfaced a real, previously unused photo
+  (family + grandparents + stroller at Hakone-Yumoto station coin
+  lockers, 2023-11-20, already used once as a cover on the unrelated
+  `hakone-free-pass-worth-it-cost-breakdown` post, reuse is fine per
+  AL_Vault's own rule). Checked `get_trip` for that date/location before
+  drafting rather than inventing a storyline: a `notes_for_ai` field on
+  a same-day photo ("Standing Room Only on the Hakone Night Bus")
+  documented an actual mishap, having to ride a packed bus back to
+  retrieve the stored bags, used as the post's real "heads-up" angle
+  rather than a generic locker explainer. Format 9 (heads-up/warning)
+  fit directly, no reroll needed. General locker pricing/size figures
+  sourced via WebSearch (JR East, Kintetsu, Japan Experience, aggregated
+  since no single operator publishes one 2026 table); the Hakone-Yumoto
+  staffed baggage-counter alternative (oversized bags, same-day hotel
+  delivery, ~10am cutoff) confirmed via the official hakonenavi.jp
+  station guide, not just a blog aggregator. No AffiliateBox: nothing
+  Klook/GYG/Expedia-bookable about a station locker itself (the
+  transit-explainer carve-out in CLAUDE.md's Affiliate links section),
+  cross-linked to the existing Hakone Free Pass post instead of forcing
+  one in for the same trip. Rolled length tier 3 (800-1,000 words),
+  landed 864 after one genuine addition (electronic-vs-key-locker
+  tradeoff, the lost-key angle). Cover and one body photo from
+  AL_Vault, `mark_photo_used` called for both. Zero "real"/"really",
+  zero "actually"/"genuinely" (several caught and cut, including from
+  two section headers), zero "'s own". `pnpm build`, `pnpm check`,
+  `node scripts/house.mjs` all clean (only the pre-existing, unrelated
+  power-bank-post violations reported, see 2026-12-07's entry below and
+  the owner flag already raised separately). Slug:
+  `coin-lockers-japan-train-station-quick-tip`. Topic `en/transit`.
 - **Stay Spotlight, 2026-12-07: Nine Hours capsule hotel, researched, new
   topic for this column.** Surveyed the 7 existing Stay Spotlight posts
   via an untruncated `grep` (no capsule hotel coverage anywhere on the
