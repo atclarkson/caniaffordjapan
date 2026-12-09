@@ -255,6 +255,29 @@ assets, and the Aichi tourism board page all failed or were
 rate-limited/blocked on separate fetch attempts before the Drive
 export's own image columns solved it. Slug: `ghibli-park-ticket-klook-price`.
 
+- Warner Bros. Studio Tour Tokyo: The Making of Harry Potter, activity
+  id 84374. Published 2026-12-09 as `warner-bros-studio-tour-tokyo-
+  ticket-price.mdx`, Klook Wednesday, honestly researched (the family
+  hasn't been). Found fresh from the Drive export rather than this
+  doc's priority list (which was empty since the Ghibli Park entry
+  resolved it on 2026-12-02): filtered the CSV's 813 Japan rows by
+  review count, skipped the top two candidates as already covered
+  (Shibuya Sky has its own post, the Nankai Rapi:t ticket's topic is
+  already fully covered by the Haruka vs. Rapi:t post). This
+  attraction only had a passing mention elsewhere (as a premium
+  add-on example in `klook-pass-greater-tokyo-worth-it.mdx`), no
+  dedicated post. The export's $39.50/14,060-review figures (dated
+  2026-01-03) were stale; current research found a real July 1, 2026
+  official price change (standard adult now ¥6,600-7,300, not flat)
+  and Klook's own listing now at 4.9 stars/~16,600 reviews. Cover:
+  Wikimedia Commons CC0 entrance photo (Asanagi, 2023-08-17), found
+  via a web-fetch agent's direct Commons search rather than risking
+  another rate-limit on a direct API call. Rolled length tier 1
+  (450-600 words), format 1 (price-first); landed 458. Affiliate link
+  built with `klookRedirect` from the activity's own URL, not the
+  export's hand-rolled aid/aff_adid cell. Not on the code's 1%
+  named-activity list, general 10%/3% tiers apply.
+
 ## Done, outside this list's original scope
 
 - Klook Pass Greater Tokyo, activity id 74574. Published 2026-09-17 as
