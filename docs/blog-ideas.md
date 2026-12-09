@@ -29,6 +29,52 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Klook Wednesday, 2026-12-09: Warner Bros. Studio Tour Tokyo, activity
+  id 84374, researched, new topic for this column.** This doc's
+  "not yet covered" priority list was empty (last entry, Ghibli Park,
+  resolved 2026-12-02), so picked fresh from the Google Drive "Brand
+  Assets" High-earning activity CSV export instead: filtered 813 Japan
+  rows by review count, cross-checked activity IDs against every post
+  already linking a Klook activity (grep across `src/data/posts/en/`)
+  to rule out duplicates. Shibuya Sky, the first high-review candidate,
+  turned out already covered (`shibuya-sky-tokyo-observation-deck-
+  cost.mdx`) and the Nankai Rapi:t ticket's topic is already fully
+  covered by `haruka-vs-rapit-kansai-airport-train-cost.mdx`, both
+  skipped. Warner Bros. Studio Tour Tokyo had only a passing mention
+  (as a premium add-on example) in `klook-pass-greater-tokyo-worth-it
+  .mdx`, no dedicated post. AL_Vault returned zero results, the family
+  hasn't been. The CSV's stale $39.50/14,060-review figures (dated
+  2026-01-03) were replaced with current research via a web-fetch
+  agent reading the official wbstudiotour.jp pricing notice directly:
+  prices changed July 1, 2026, standard adult now ¥6,600-7,300 (not a
+  flat number, confirmed in the page's own wording), with Package and
+  Afternoon Tea tiers above that; a WebSearch cross-check found Klook's
+  own listing now at 4.9 stars/~16,600 reviews, up from the stale
+  export figure, no confirmable current USD price found so none was
+  asserted, pointed to the live `<AffiliateBox>` link instead of
+  guessing. Format 1 (price-first) fit the material directly given the
+  real angle (the July price change), no reroll needed. Rolled length
+  tier 1 (450-600 words), landed 458, a single-ticket-price post with
+  one real photo and no second cost angle, right where CLAUDE.md says
+  tier 1-2 material belongs rather than stretched. Cover: a web-fetch
+  agent searched Wikimedia Commons directly (own `action=query` call
+  risked another rate-limit, delegated instead) and found a real CC0
+  entrance photo (Asanagi, 2023-08-17), downloaded via its `thumburl`.
+  Topic `en/tokyo` (a standalone city attraction, no existing niche
+  category fits, matching how `pokemon-cafe-tokyo-reservation-worth-
+  it.mdx` was filed rather than forcing it into `museums` or
+  `theme-parks`). Zero "real"/"really" and zero "'s own" in the
+  published body (one of each caught and cut across drafts, "'s own"
+  getting the same hard-fail treatment as "real"/"really" now, no
+  exceptions). `pnpm build`, `pnpm check`, `node scripts/house.mjs`
+  all clean (only the pre-existing, unrelated power-bank-post
+  violations reported). Not on the ADAMANDLINDSKLOOK code's 1%
+  named-activity list, general 10%/3% tiers apply, noted honestly.
+  Affiliate link built with `klookRedirect` from the activity's own
+  Klook URL (not the Drive export's hand-rolled aid/aff_adid pattern,
+  since this pick came from fresh research, not that export's listed
+  Affiliate link cell). Slug: `warner-bros-studio-tour-tokyo-ticket-
+  price`.
 - **Quick Tip Tuesday, 2026-12-08: coin lockers at Japanese train
   stations, real visit, new topic for this column.** AL_Vault text
   search for "coin locker" surfaced a real, previously unused photo
@@ -338,38 +384,8 @@ provenance (resolved) if it's needed again.
 - Moved the 2026-11-20 Osaka Namba bar-hopping tour "Done" entry out to
   a new `docs/blog-ideas-archive-16.md` (archive-15.md was already at
   its own 372-line cap) to stay under the house-lint 400-line cap.
-- **Throwback Thursday, 2026-11-26: Osaka Castle moat at dusk, a real
-  visit, June 2023.** The Drive photo batch job hit the account's
-  spend limit mid-run this morning (resets 2026-11-28), so instead of
-  waiting idle, checked AL_Vault directly for today's real-visit post.
-  Bounded search (Osaka/Kobe/Nara/Kyoto city filters, an "Osaka Castle"
-  text search) found 4 unused real photos (dusk moat views, a heron)
-  from a June 2023 Osaka stay, distinct from the 2 already used in the
-  existing `osaka-castle-vs-tsutenkaku-tower-osaka.mdx` (which turned
-  out to be from a different, more recent March 2026 visit, not the
-  same trip as first assumed). Picked a narrower angle than that
-  existing post to avoid duplicating its ticket-price comparison: the
-  free moat walk itself, explicitly cross-linked to the existing post
-  for the paid-tower numbers rather than repeating them. Real detail
-  used from the photos' own AI captions: a specific "17-minute walk
-  from where we were staying, and we kept coming back to it" line,
-  and the heron sighting. Rolled format 4 (myth-correction); fit
-  because the real material supports an actual correction (the
-  tower felt like the implied point, the free moat turned out to be
-  what the family kept returning for across visits years apart).
-  Reused the existing post's already-verified castle history rather
-  than re-researching it, credited with a cross-link. Added one
-  researched "getting there" section (3 real station options and
-  walk times, cross-checked across multiple sources) per CLAUDE.md's
-  own suggestion for genuinely earning length. Rolled length tier 5
-  (1,300-1,600 words); the real material, narrower than that tier
-  needs, honestly supported 949 words after two genuine additions
-  (getting-there, the cross-trip note), landed well short rather than
-  padded or invented further. Zero "real"/"really", "actually"/
-  "genuinely", or source-citation "own" in the published body. Cover
-  and 3 in-body photos from AL_Vault, `mark_photo_used` called.
-  `pnpm build`, `pnpm check`, `node scripts/house.mjs` all clean.
-  Slug: `osaka-castle-moat-sunset-free-view-worth-it`. Topic `en/osaka`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
-duplicate-content retraction) provenance, moved out to stay under cap.
+duplicate-content retraction) provenance, and `docs/blog-ideas-archive-18.md`
+for the 2026-11-26 Osaka Castle moat post provenance, both moved out to
+stay under cap.
