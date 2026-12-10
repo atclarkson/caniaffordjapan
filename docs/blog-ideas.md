@@ -29,6 +29,44 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Throwback Thursday, 2026-12-10: Osaka's Little Mermaid statue,
+  Tempozan, a real visit, April 2026.** AL_Vault sweep of the April
+  2026 Osaka trip (newest-first, country filter) found most of that
+  visit already published (Tennoji Zoo, Kaiyukan, USJ, Round1,
+  Capt Line ferry, Sōemon/Dotonbori nightlife, the Bubba Gump and
+  Popcorn Papa stops), but one photo, a never-used bronze Little
+  Mermaid statue find on the Tempozan waterfront, had zero prior
+  use anywhere. Before writing, tried to verify a donation story that
+  shows up repeatedly across travel blogs (Carlsberg donated it to
+  Osaka in June 1995 as a port-to-port cultural exchange with
+  Copenhagen): a web-fetch agent read the English Wikipedia statue
+  page (no Osaka entry in its replica list), the Japanese Wikipedia
+  equivalent (confirms a copy exists at Osaka Port, but cites only a
+  2015 JTB guidebook, no donor or date), and Osaka Bay's own site
+  (404). Couldn't confirm the Carlsberg/1995 claim from any source
+  that would count as credible, so the post states plainly what's
+  confirmed (the statue exists, that's it) rather than repeating the
+  unsourced version, a direct application of the site's own honesty
+  standard to a travel-blog myth rather than to the family's own
+  claims. Real, verified supporting history used instead: the
+  Copenhagen original's actual 1909 commission/1913 unveiling, its
+  multiple real acts of vandalism, and two other Japanese replicas
+  (Oita 1970, Sapporo 1991) that do have a documented reason for
+  existing, unlike Osaka's. Format 13 (history-led) fit once reframed
+  around the confirmed Copenhagen history rather than the unconfirmed
+  Osaka one, no reroll needed. Rolled length tier 2 (600-800 words),
+  landed 622 after two genuine additions (the vandalism/other-replicas
+  section, the Ferris Wheel sightline detail) rather than padded.
+  Cross-linked to the existing `osaka-aquarium-kaiyukan-tempozan-
+  harbor-village-cost.mdx` for both the free/paid framing and its
+  Klook affiliate link, genuinely relevant given the statue sits two
+  minutes from that same aquarium entrance, not forced in. Zero
+  "real"/"really", zero "actually"/"genuinely", zero "'s own" in the
+  published body (caught and cut across drafts). Cover photo from
+  AL_Vault, `mark_photo_used` called. `pnpm build`, `pnpm check`,
+  `node scripts/house.mjs` all clean (only the pre-existing, unrelated
+  power-bank-post violations reported). Slug: `osaka-little-mermaid-
+  statue-tempozan-free`. Topic `en/free-attractions`.
 - **Klook Wednesday, 2026-12-09: Warner Bros. Studio Tour Tokyo, activity
   id 84374, researched, new topic for this column.** This doc's
   "not yet covered" priority list was empty (last entry, Ghibli Park,
@@ -334,58 +372,10 @@ provenance (resolved) if it's needed again.
   than padded. Zero "real"/"really", zero "actually"/"genuinely",
   zero "'s own" (caught 1, 2, and 1 respectively across drafts).
   Topic `en/theme-parks`. Slug: `ghibli-park-ticket-klook-price`.
-- **Quick Tip Tuesday, 2026-12-01: medication rules for bringing
-  prescriptions to Japan, researched, new safety topic.** Format 3
-  (question title) fit naturally. Length tier 6 (1,600-2,000) rolled;
-  landed at 955 words and stopped deliberately rather than padding a
-  legal/safety topic with unverified specifics (e.g. the psychotropics
-  quantity table lives in a separate PDF never read, so exact mg
-  thresholds per drug were correctly left unstated rather than
-  guessed), documented here per the length-tier honesty rule. Primary
-  source fetched and quoted directly via a web-fetch agent:
-  `ncd.mhlw.go.jp/en/application2.html` (Japan's Ministry of Health,
-  Labour and Welfare Narcotics Control Department FAQ), not secondhand
-  summaries, specifically because initial WebSearch results showed
-  real, unresolved disagreement across third-party sources on
-  Vyvanse's status; the primary source resolved it cleanly
-  (importable with an advance permit, not banned) and that's what got
-  published, with Adderall's flat ban kept to the ministry's own exact
-  wording. Deliberately did not claim a direct-source quote for
-  customs-enforcement consequences (arrest/confiscation), since that
-  came from secondary sources only, not the fetched primary page,
-  kept vague rather than overclaiming. Cross-linked to the existing
-  travel-insurance post (genuine, relevant, not forced). No affiliate
-  link: nothing in the Quick Tip Tuesday lineup (telecom, Amazon)
-  genuinely fits a legal/safety topic with no product to sell, per
-  CLAUDE.md's explicit "don't force one in" allowance. Cover: AL_Vault
-  photo `b7ec073a-77e8-420d-bb5b-65fabcc3917d` ("Lily's Carry-On Crew
-  Leaving Tokyo", Haneda, a flight departure not an arrival/customs
-  moment, honestly captioned as general pre-flight packing context
-  rather than implying it depicts entry into Japan). `mark_photo_used`
-  called. Zero "real"/"really", zero "actually"/"genuinely", zero
-  "'s own" (caught 1, 1, and 3 respectively across drafts). Topic
-  `en/travel-prep`. Slug:
-  `medication-rules-bringing-prescriptions-japan`.
-- Moved the 2026-11-30 Disney Celebration Hotel "Done" entry out to
-  `docs/blog-ideas-archive-16.md` to stay under the house-lint
-  400-line cap.
-- Moved the 2026-11-29 AirTag "Done" entry out to
-  `docs/blog-ideas-archive-16.md` to stay under the house-lint
-  400-line cap.
-- Moved the 2026-11-28 Himeji Castle "Done" entry out to
-  `docs/blog-ideas-archive-16.md` to stay under the house-lint
-  400-line cap (that archive file is now at 87 lines).
-- Moved the 2026-11-14 through 2026-11-18 "Done"/meta-entries out to
-  `docs/blog-ideas-archive-15.md` (now 336 lines) to stay under the
-  house-lint cap; also cut a leftover "own" in the moved text.
-- Moved the 2026-11-19 Round1 karaoke "Done" entry out to
-  `docs/blog-ideas-archive-15.md` to stay under the house-lint
-  400-line cap (that archive file is now at 372 lines).
-- Moved the 2026-11-20 Osaka Namba bar-hopping tour "Done" entry out to
-  a new `docs/blog-ideas-archive-16.md` (archive-15.md was already at
-  its own 372-line cap) to stay under the house-lint 400-line cap.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
-duplicate-content retraction) provenance, and `docs/blog-ideas-archive-18.md`
-for the 2026-11-26 Osaka Castle moat post provenance, both moved out to
-stay under cap.
+duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
+for the 2026-11-26 Osaka Castle moat post provenance, and
+`docs/blog-ideas-archive-19.md` for the 2026-12-01 medication-rules post
+provenance (plus a note on six stale bookkeeping bullets dropped from
+here), all moved out to stay under cap.
