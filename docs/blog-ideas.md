@@ -29,6 +29,49 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Food Friday, 2026-12-11: Yoshinoya vs. Sukiya vs. Matsuya regular
+  gyudon prices, researched, swung to no-visit register, new topic.**
+  Extensive AL_Vault search (restaurant/dinner-out/yakiniku/wagyu tags,
+  kakigori, ice cream) turned up only photos already used in existing
+  posts or near-duplicates of already-published meals (the Asakusa
+  grill-it-yourself wagyu night, the Kawasaki worldschool-hub lunch,
+  the Ogimachi kakigori outing), nothing fresh enough to anchor a new
+  post honestly, so swung Food Friday to the researched register per
+  CLAUDE.md's explicit allowance rather than force a near-duplicate.
+  Checked AL_Vault for Yoshinoya/Saizeriya/gyudon directly too, zero
+  results, confirming no family visit exists for this topic either.
+  Picked the three major gyudon chains, genuinely uncovered (CoCo
+  Ichibanya and kaiten-zushi mechanics already published, these three
+  weren't). A web-fetch agent read each chain's own menu page directly
+  rather than trust secondhand aggregation, which initially showed
+  conflicting dates/figures: Yoshinoya's page states 453 yen before
+  tax, 498 with it (fully confirmed); Sukiya and Matsuya both show
+  480 yen but neither official page states tax status, flagged
+  honestly as not fully apples-to-apples rather than presented as
+  directly comparable. Checked a "Matsuya calls it gyumeshi not
+  gyudon, trademark reasons" claim found during research; no source
+  confirmed a trademark motive, so the naming difference is stated as
+  fact and the unconfirmed "why" was left out rather than printed as
+  explanation. Format 12 (family-logistics, "doing X with three kids")
+  rolled first, didn't fit: that framing implies first-person family
+  experience, which this no-visit post can't honestly claim, rerolled
+  per CLAUDE.md's allowance to format 8 (itemized breakdown), a
+  natural fit for a three-way line-by-line price table. No affiliate
+  link: a fast-food beef bowl isn't genuinely bookable through Klook,
+  GYG, Expedia, or a telecom partner, the explicit no-affiliate
+  carve-out in CLAUDE.md's Affiliate links section. Rolled length tier
+  2 (600-800 words), landed 667 after two genuine additions (the
+  small/large size spread, the family-of-five cost math) rather than
+  padded. Cover: Wikimedia Commons, a CC0 Yoshinoya bowl photo found
+  via a web-fetch agent's Commons search, on the first search attempt.
+  Exactly one "actually" (soft cap respected), zero "real"/"really",
+  zero "'s own" in the published body (several of each caught and cut
+  across drafts, including a second "actually" and an "own" added
+  during a length-expanding edit pass, both cut at final review).
+  `pnpm build`, `pnpm check`, `node scripts/house.mjs` all clean (only
+  the pre-existing, unrelated power-bank-post violations reported).
+  Slug: `yoshinoya-sukiya-matsuya-gyudon-price-comparison`. Topic
+  `en/budget-food`.
 - **Throwback Thursday, 2026-12-10: Osaka's Little Mermaid statue,
   Tempozan, a real visit, April 2026.** AL_Vault sweep of the April
   2026 Osaka trip (newest-first, country filter) found most of that
@@ -346,36 +389,11 @@ provenance (resolved) if it's needed again.
   text. Both placed in a side-by-side grid in the "What came before"
   section, `public/reference/`, `photoCredits` added (2 entries).
   Rebuilt, re-checked, house-lint clean.
-- **Klook Wednesday, 2026-12-02: Ghibli Park ticket, Aichi, researched,
-  new theme-park topic.** Priority list in
-  `docs/klook-priority-activities.md` was exhausted (confirmed
-  2026-11-25), so found this one fresh via web research, then
-  confirmed it was in the Drive export after all (`grep -i ghibli` on
-  the full CSV, 12 rows, matched activity id 132673 exactly: $26.35
-  USD, 4.5 stars, 1,190 reviews). Format 13 (history-led) fit
-  naturally: opened with the real, verified fact that Dondoko Forest's
-  Satsuki and Mei's House was built for the 2005 Aichi Expo, 17 years
-  before Ghibli Park itself opened on the same grounds. Image sourcing
-  was unusually hard this run: Wikimedia Commons rate-limited on every
-  attempt (multiple retries, same recurring issue), the live Klook
-  activity page 403'd, the official ghibli-park.jp page had no usable
-  photo, and the Aichi tourism board page 503'd, all before the Drive
-  export's own `Image URL 1`/`Image URL 2` columns (real Klook-hosted
-  photos, confirmed genuine via EXIF) solved cover + one body image.
-  Real affiliate link via the Drive export's exact aid=42202/
-  aff_adid=1184628 pattern (same account used for the teamLab/sumo
-  Klook Wednesday posts), `KlookCodeBox` included. Length tier 3
-  (800-1,000) rolled; landed at 711 words after exhausting genuine
-  material (two-tier ticket system, timed entry, each area's real
-  contents, the Ghibli Museum Mitaka distinction, getting there from
-  Nagoya), documented here per the length-tier honesty rule rather
-  than padded. Zero "real"/"really", zero "actually"/"genuinely",
-  zero "'s own" (caught 1, 2, and 1 respectively across drafts).
-  Topic `en/theme-parks`. Slug: `ghibli-park-ticket-klook-price`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
-for the 2026-11-26 Osaka Castle moat post provenance, and
+for the 2026-11-26 Osaka Castle moat post provenance,
 `docs/blog-ideas-archive-19.md` for the 2026-12-01 medication-rules post
 provenance (plus a note on six stale bookkeeping bullets dropped from
-here), all moved out to stay under cap.
+here), and `docs/blog-ideas-archive-20.md` for the 2026-12-02 Ghibli Park
+post provenance, all moved out to stay under cap.
