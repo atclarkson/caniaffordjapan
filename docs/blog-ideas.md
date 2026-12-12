@@ -29,6 +29,51 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Day Trip Saturday, 2026-12-12: Enoshima Island, researched, new
+  topic for this column.** AL_Vault returned zero results for
+  Enoshima/Kawaguchiko/Yokosuka (a false-positive "Ise" text match
+  was substring noise, not a real hit), no family visit exists.
+  Enoshima previously existed only as a brief "extension" section
+  inside `kamakura-day-trip-great-buddha-cost.mdx`; checked that post
+  first to avoid a duplicate and confirmed it treats Enoshima as an
+  add-on, not its own subject, leaving room for a standalone post
+  that goes deeper (the Escar, Sea Candle, Iwaya Cave, the three-shrine
+  split) and cross-links back rather than repeats. Sourced core
+  pricing directly from the Sea Candle's own official ticket page via
+  a web-fetch agent rather than secondhand guides: Sea Candle 800/400
+  yen, Escar 500/250 yen, Cocking Garden free by day, confirmed
+  cleanly. The bundle-ticket section of that same official page was
+  genuinely confusing (overlapping named bundles, an unlabeled
+  "annual passport" line), stated honestly as a real finding rather
+  than smoothed into one clean number. Noted that several third-party
+  guides quote a standalone 500 yen Iwaya Cave price no longer present
+  on the official page, flagged as a possible discrepancy rather than
+  asserted as current. Real history used for the shrine section: the
+  three-way split (Hetsunomiya/Nakatsunomiya/Okutsunomiya) traces to
+  the original shrine site inside Iwaya Cave becoming unreachable when
+  the sea got rough, sourced across multiple guides; the Hoanden fee
+  conflicts between sources (150 vs 200 yen), stated as a range rather
+  than picked arbitrarily. Added a genuine seasonal detail: raw
+  shirasu (whitebait) is unavailable roughly January 1 to March 10
+  each year during the Shonan fishing closure, relevant since
+  publication lands close to that window. Found a real, directly
+  relevant Klook product after the initial draft (Enoshima Island
+  All-Access Pass, activity 213109, bundling Escar/Sea
+  Candle/Aquarium/Iwaya Cave), added via `<AffiliateBox>` and
+  `<KlookCodeBox>`, a genuine fit rather than a forced general search
+  link. Format 1 (price-first) fit directly, no reroll needed. Rolled
+  length tier 3 (800-1,000 words), landed 902 after two genuine
+  additions (the Escar-is-optional section, the shirasu-don food
+  section) past the affiliate addition. Cover: Wikimedia Commons, a
+  CC0 photo of Enoshima's shopping-street torii gate (Syced), found
+  and visually verified (not just trusted from metadata) via a
+  web-fetch agent's Commons search on the first attempt. Zero
+  "real"/"really", one "genuinely" (soft cap respected), zero "'s own"
+  in the published body (several of each caught and cut across
+  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
+  clean (only the pre-existing, unrelated power-bank-post violations
+  reported). Slug: `enoshima-island-day-trip-cost`. Topic
+  `en/day-trips`.
 - **Food Friday, 2026-12-11: Yoshinoya vs. Sukiya vs. Matsuya regular
   gyudon prices, researched, swung to no-visit register, new topic.**
   Extensive AL_Vault search (restaurant/dinner-out/yakiniku/wagyu tags,
@@ -338,62 +383,12 @@ provenance (resolved) if it's needed again.
   `node scripts/house.mjs` all clean. Slug:
   `grand-front-osaka-harry-potter-christmas-illumination`. Topic
   `en/osaka`.
-- **Off-cycle, 2026-12-02, prompted directly by the site owner: the
-  Dotonbori Glico sign going dark.** Real, timely news the owner
-  flagged from memory (lights off, a 7th version coming); confirmed
-  independently via web research rather than taken on their word
-  alone: the sixth-generation sign's lights did go dark at midnight
-  2026-11-30, a planned renovation (not a malfunction), 7th-generation
-  sign expected spring 2027, running pose confirmed staying. Owner
-  also specifically recalled Takuma Sato's Indy 500 win being
-  celebrated on the sign; verified rather than assumed correct,
-  via a Japanese-language search turning up two confirmed, dated
-  tributes (a 60-second video June 1-7, 2017 after his first win; his
-  actual finish-line pose aired on the sign every 15 minutes from
-  sunset to 10pm, September 4-17, 2020, after his second), both
-  sourced to Japanese automotive media (car.watch.impress.co.jp).
-  Owner also asked for Wikimedia Commons images of older sign
-  generations: found real, specific, dated candidate files via the
-  Commons search API (pre-2014 photos showing the 5th-generation
-  sign, e.g. "Glico Man sign, Dotonbori.JPG", 2013), but every actual
-  download attempt (search API follow-up calls, the direct upload
-  server, even the Special:FilePath redirect workaround) hit
-  persistent 429 rate-limiting throughout, unresolved as of
-  publishing; flagged to the owner rather than silently dropped or
-  guessed at, with the real candidate filenames preserved here for a
-  retry. Used 2 real, previously-unused family AL_Vault photos from
-  the family's 2023-06-08 Dotonbori evening instead
-  (`e6450562-ddf2-4923-a9e9-d95657296876` cover,
-  `22b87d2c-5ab2-489f-a8e9-f4936587d36d` body), `mark_photo_used`
-  called. Length tier 3 (807 words), format 15 (plain declarative).
-  No forced affiliate link, a news/history post with nothing to book.
-  Zero "real"/"really", zero "actually"/"genuinely", zero "'s own"
-  (caught several of each across drafts). Topic `en/osaka`. Slug:
-  `glico-sign-dotonbori-dark-seventh-generation`.
-  **2026-12-02 follow-up, owner pushed back on dropping the Wikimedia
-  images ("we've done this before, figure it out"):** root cause
-  wasn't a dead endpoint, it was hitting `upload.wikimedia.org`
-  (full-res and its `Special:FilePath` redirect) directly, which 429s
-  hard and repeatedly; `thumb.wikimedia.org`, the actual `thumburl`
-  the imageinfo API returns, worked on the first or second try every
-  time once used instead (confirmed, documented in CLAUDE.md's Images
-  section already, missed on the first pass this time). A long
-  background retry loop against the wrong host did eventually get the
-  imageinfo metadata through after 14 tries, which is what surfaced
-  the real author/license/date and pointed at the fix. Both candidate
-  files downloaded clean via the thumb host: "Glico Man sign,
-  Dotonbori.JPG" (Schellack, CC BY-SA 3.0, night, March 2013) and
-  "Neon sign of Dotonbori daytime.JPG" (Sakaori, CC BY-SA 3.0, August
-  2012); Commons category tags on both independently confirm the
-  5th-generation sign went up in 1998, a fact folded into the body
-  text. Both placed in a side-by-side grid in the "What came before"
-  section, `public/reference/`, `photoCredits` added (2 entries).
-  Rebuilt, re-checked, house-lint clean.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
 for the 2026-11-26 Osaka Castle moat post provenance,
 `docs/blog-ideas-archive-19.md` for the 2026-12-01 medication-rules post
 provenance (plus a note on six stale bookkeeping bullets dropped from
-here), and `docs/blog-ideas-archive-20.md` for the 2026-12-02 Ghibli Park
-post provenance, all moved out to stay under cap.
+here), `docs/blog-ideas-archive-20.md` for the 2026-12-02 Ghibli Park post
+provenance, and `docs/blog-ideas-archive-21.md` for the 2026-12-02 Glico
+sign post provenance, all moved out to stay under cap.
