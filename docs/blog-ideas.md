@@ -29,6 +29,52 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Gear Up Sunday, 2026-12-13: Backblaze cloud backup, researched, new
+  brand for this column.** Checked `docs/affiliates-reference.md`
+  against every existing post to find a genuinely unused brand
+  (Trafalgar, G Adventures, Backblaze, NordPass, Outschool, Reading
+  Eggs, and Coursera all came back unused; Backblaze picked as the
+  only one that's genuinely "gear" for a family that shoots travel
+  content daily, not a stretch fit). AL_Vault returned zero results,
+  no family-specific backup photo exists, written in the honest
+  researched register. Format 13 (history-led) rolled and fit without
+  a reroll: Backblaze's own Drive Stats page states its hard-drive
+  failure-rate dataset began in 2013 (annual) with quarterly uploads
+  starting 2016, a real, citable fact that resolved a real conflict
+  found in secondary sources (one WebSearch aggregation vaguely cited
+  "Q1 2015" for quarterly reporting; the company's own page doesn't
+  support that date, so the official wording was used and the
+  secondary claim dropped rather than split the difference). Pricing
+  ($99/year, unlimited, per computer) confirmed directly from
+  Backblaze's own pricing page via a web-fetch agent; the commonly
+  cited $9/month and $189/2-year figures could not be confirmed on
+  that same page (JS-rendered toggle) and are flagged as uncertain in
+  the post rather than stated as fact. Added a genuine restore-options
+  section (free ZIP download capped at 500GB/7 days, a mailed 8TB USB
+  drive for $279, refundable within 30 days) found via follow-up
+  research, directly relevant to the post's own "stranded abroad"
+  argument. Rolled length tier 6 (1,600-2,000 words); the material
+  honestly supports a single-product gear post with one real
+  historical hook, not a deep-dive, landed at 647 words after two
+  genuine additions (the restore-options section, the spare-hard-
+  drive-isn't-enough argument) rather than invented to hit the tier,
+  documented here per the length-tier honesty rule same as several
+  prior posts. Cover: no AL_Vault or Wikimedia photo of Backblaze
+  itself exists (checked both, confirmed by a web-fetch agent),
+  used a real, properly licensed Wikimedia Commons photo of a generic
+  external-drive-to-laptop backup setup instead, honestly captioned as
+  illustrative of local backup rather than implied to be Backblaze's
+  own product, consistent with CLAUDE.md's "illustrate rather than
+  narrate" allowance. Affiliate link: Backblaze's real tracked link
+  from `docs/affiliates-reference.md` via `<AffiliateButton>`, no
+  separate disclosure line per the established house pattern (the
+  component handles `rel="sponsored"`, `/legal/` covers disclosure).
+  Zero "real"/"really", one "actually" (soft cap respected), zero
+  "'s own" in the published body (one of each caught and cut across
+  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
+  clean (only the pre-existing, unrelated power-bank-post violations
+  reported). Slug: `backblaze-cloud-backup-travel-photos-video`. Topic
+  `en/travel-prep`.
 - **Day Trip Saturday, 2026-12-12: Enoshima Island, researched, new
   topic for this column.** AL_Vault returned zero results for
   Enoshima/Kawaguchiko/Yokosuka (a false-positive "Ise" text match
@@ -322,67 +368,6 @@ provenance (resolved) if it's needed again.
   drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
   clean. Slug: `kawagoe-little-edo-day-trip-tokyo-cost`. Topic
   `en/day-trips`.
-- **Food Friday, 2026-12-04: Hep Five, Osaka, real visit, third post
-  sourced from the Drive "Japan Photos" catalog, closing out the
-  2026-12-02 brainstorm list.** Read all 13 photos individually before
-  drafting, per the note left on this entry. No restaurant name
-  confirmed for the mapo tofu menu (web search for the exact dish/price
-  combo found nothing matching), described honestly as "an izakaya-style
-  spot" rather than guessed; also honest that the menu photo doesn't
-  prove what was ordered, just what was priced. Real find while
-  resolving the open "did they ride the Ferris wheel" question: Klook's
-  own listing for the ride shows it closed for maintenance 2025-10-14
-  through late April 2026, which fully covers the 2026-04-13 visit date,
-  so the absence of a Ferris wheel photo is explained rather than
-  assumed. Real cost angle from the same listing: ~1,000 yen on-site vs.
-  ~800 yen via Klook. Building history (HEP = "Hankyu Entertainment
-  Park," site traces to a 1971 mall, rebuilt/rebranded November 1998)
-  verified via web search, used to round out length honestly rather than
-  pad. Format 6 (head-to-head) rolled but rerolled, the two real menus
-  found aren't substitutable choices for the same meal, no genuine
-  comparison to make; landed on 15 (plain declarative). Rolled length
-  tier 3 (800-1,000 words), landed 604 after exhausting verified
-  material, documented short rather than padded. Real Klook affiliate
-  link (activity 15996, confirmed via its own listing). Cover + 2 body
-  figures, all three Drive files downloaded and converted PNG-to-JPG
-  with ImageMagick: `1X6xEajIrvKLBMpQEjf7XwLJr9wateHVH` (cover),
-  `1U6ndbZ_1vEwhtscbw31TNYnln1bsCtUR` and
-  `1d-JgM1Ys8Dk6Mijv_7pkjtQdQDfOE93a` (body), noted here against reuse.
-  Zero "real"/"really", zero "actually"/"genuinely", zero "'s own"
-  (caught several across drafts). `pnpm build`, `pnpm check`,
-  `node scripts/house.mjs` all clean. Slug:
-  `hep-five-osaka-mascots-ferris-wheel-cost`. Topic `en/osaka`.
-- **Throwback Thursday, 2026-12-03: Grand Front Osaka's Harry Potter
-  Christmas illumination, real visit, second post sourced from the
-  Drive "Japan Photos" catalog.** One of the two gaps found in the
-  2026-12-02 brainstorm pass. AL_Vault returned zero results for "Grand
-  Front Osaka Harry Potter illumination," confirming new material. Real
-  visit: 2022-11-15, the "Grand Wish Christmas 2022" Harry Potter
-  collaboration (confirmed via signage visible in the photo itself:
-  house banners, a 13m tree built from Hogwarts windows/staircase, a
-  "GRAND WISH CHRISTMAS 2022" sign at its base), then into Umekita
-  Plaza for an illuminated bicycle sculpture and lit gingko trees.
-  Researched the current season independently rather than assuming it
-  repeats: 2026's "Grand Wish Christmas" runs November 4-December 25,
-  an "Evergreen Forest Tree" theme (not a Harry Potter repeat), ~510,000
-  bulbs, free, confirmed via multiple sources including the event's own
-  press material. Cover + 2 body figures, all three Drive files
-  downloaded and converted PNG-to-JPG with ImageMagick:
-  `12Az5lSKgHpMYDDhrZdDGu1vhbDEMc_8-` (cover),
-  `1p6dLQ65zlE8M9xJkOXn2-qKKwybsuiCB` and
-  `1x-MrBPrAv1XgR4JbAsx0bcbqUyhWsVZf` (body), noted here against reuse,
-  no `mark_photo_used` equivalent for this source. Format 4
-  (myth-correction) rolled but rerolled once per CLAUDE.md's allowance,
-  no genuine myth to correct here, landed on 13 (history-led: opens with
-  the real fact that the theme changes nearly every year). Rolled length
-  tier 1 (450-600 words), landed 457. Real Klook product found for a
-  nearby paid add-on (Umeda Sky Building observatory, activity 35861,
-  genuinely walking distance) rather than forcing one onto the free
-  illumination itself. Zero "real"/"really", zero "actually"/
-  "genuinely", zero "'s own". `pnpm build`, `pnpm check`,
-  `node scripts/house.mjs` all clean. Slug:
-  `grand-front-osaka-harry-potter-christmas-illumination`. Topic
-  `en/osaka`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -390,5 +375,7 @@ for the 2026-11-26 Osaka Castle moat post provenance,
 `docs/blog-ideas-archive-19.md` for the 2026-12-01 medication-rules post
 provenance (plus a note on six stale bookkeeping bullets dropped from
 here), `docs/blog-ideas-archive-20.md` for the 2026-12-02 Ghibli Park post
-provenance, and `docs/blog-ideas-archive-21.md` for the 2026-12-02 Glico
-sign post provenance, all moved out to stay under cap.
+provenance, `docs/blog-ideas-archive-21.md` for the 2026-12-02 Glico
+sign post provenance, and `docs/blog-ideas-archive-22.md` for the
+2026-12-03 Grand Front Osaka illumination and 2026-12-04 Hep Five post
+provenance, all moved out to stay under cap.
