@@ -67,3 +67,36 @@ oldest entries first.
   (caught several across drafts). `pnpm build`, `pnpm check`,
   `node scripts/house.mjs` all clean. Slug:
   `hep-five-osaka-mascots-ferris-wheel-cost`. Topic `en/osaka`.
+- **Day Trip Saturday, 2026-12-05: Kawagoe, Saitama, researched, new
+  topic for this column.** AL_Vault and the Drive "Japan Photos" catalog
+  both returned zero results, no family visit exists, written in the
+  honest no-visit-required register. Picked after confirming via `ls`
+  that Kawagoe was the one still-uncovered destination from an older
+  "obvious day-trip picks" list (Kawagoe/Takao/Himeji/Enoshima, the
+  other three now all published). Hook: the merchant quarter's Edo-era
+  look is accidental, not preserved on purpose, rebuilt in fire-resistant
+  kurazukuri style after an 1893 fire and never torn down since. Format
+  13 (history-led) fits that directly, no reroll needed. Transport/
+  admission figures (Tobu Tojo Line ~490 yen, Tobu Kawagoe Discount Pass
+  ~710 yen round trip, Kitain Temple 400 yen, City Museum combo tiers
+  200-600 yen) sourced via a web-fetch agent from Japan Guide's Kawagoe
+  pages, dated April 2025 per that site's own "last updated" line,
+  flagged in the post as not brand-new rather than presented as current.
+  Klook's own Seibu Kawagoe Pass listing 403'd on a direct fetch attempt
+  (secondhand pricing from a dated source wasn't confident enough to
+  print), used a general `<AffiliateBox query="Kawagoe day trip Tokyo">`
+  instead of asserting an unverified number. Added a real Kawagoe
+  Matsuri paragraph (360+ year history, 29 dashi floats, UNESCO
+  Intangible Cultural Heritage listing) to genuinely reach length rather
+  than pad. Cover: Wikimedia Commons, found only after an initial
+  generic "Kawagoe" search surfaced a same-named but wrong town (Mie
+  prefecture, not Saitama) and had to be re-run with `intitle:Kurazukuri`
+  to land on the right one; `action=query` rate-limited several times
+  (background retry loop, same pattern as prior Wikimedia blockers),
+  `thumburl` download worked immediately once the search itself cleared.
+  `photoCredits` added (Dandy1022, CC BY-SA 4.0). Rolled length tier 1
+  (450-600 words), landed 515. Zero "real"/"really", zero "actually"/
+  "genuinely", zero "'s own" (several of each caught and cut across
+  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
+  clean. Slug: `kawagoe-little-edo-day-trip-tokyo-cost`. Topic
+  `en/day-trips`.

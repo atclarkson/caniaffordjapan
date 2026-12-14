@@ -29,6 +29,46 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Stay Spotlight, 2026-12-14: Toyoko Inn vs. Dormy Inn, researched,
+  new topic for this column.** AL_Vault returned zero results for both
+  chains, no family stay exists, written in the honest no-visit
+  register. Checked the 8 existing Stay Spotlight posts first, no
+  budget business-hotel chain covered yet (all prior posts were either
+  boutique/themed hotels or a single ryokan). Format 11 (time/season
+  anchored, implies a specific first-person day) rolled first, didn't
+  fit a no-visit post, rerolled per CLAUDE.md's allowance to format 10
+  (budget-tier framing), a direct fit for comparing two chains.
+  Pricing turned out too unreliable to use as the comparison's spine:
+  WebSearch results for both chains came back in mixed currencies
+  (USD, GBP, SGD) from secondhand booking-site snapshots, no clean
+  yen figure for either confirmed directly from an official source, so
+  the post leans on verified amenity facts instead (Dormy Inn's onsen
+  bath and free "Yonaki Soba" late-night ramen, Toyoko Inn's free
+  breakfast and club-card program: 5% member discount, stay-10-get-1-
+  free) rather than assert a shaky price delta. Checked a secondary
+  claim that some Dormy Inn branches skip the onsen entirely before
+  using it; WebSearch only confirmed that individual room types and
+  bath-mineral-content vary property to property, not that whole
+  branches lack a bath, so the post's wording was scoped to match
+  exactly what was confirmed rather than the broader original claim.
+  Cover and two body photos: no AL_Vault or booking-site photo needed,
+  found three real, on-topic Wikimedia Commons photos on the first
+  search (a Toyoko Inn Kamata storefront, a Dormy Inn Ikebukuro
+  storefront, and an actual photo of Dormy Inn's Yonaki Soba dish),
+  all visually verified before use, not just trusted from metadata.
+  No specific-property affiliate link since this compares two whole
+  chains, not one bookable property; used a general `<AffiliateBox>`
+  query covering both names instead of forcing a single-property link.
+  Rolled length tier 2 (600-800 words), landed 633 after one genuine
+  addition (the bath-variation caveat) past the initial draft. Zero
+  "real"/"really", one "actually" (soft cap respected), zero "'s own"
+  in the published body (several of each caught and cut across
+  drafts, including two "'s own" instances added during the same
+  length-expanding edit that introduced the bath-variation caveat,
+  both cut at final review). `pnpm build`, `pnpm check`, `node
+  scripts/house.mjs` all clean (only the pre-existing, unrelated
+  power-bank-post violations reported). Slug: `toyoko-inn-vs-dormy-
+  inn-budget-hotel-chains`. Topic `en/hotels-stays`.
 - **Gear Up Sunday, 2026-12-13: Backblaze cloud backup, researched, new
   brand for this column.** Checked `docs/affiliates-reference.md`
   against every existing post to find a genuinely unused brand
@@ -335,39 +375,6 @@ provenance (resolved) if it's needed again.
   `node scripts/house.mjs` all clean. Slug:
   `boya-mini-2-wireless-microphone-travel-vlogging-cost`. Topic
   `en/travel-prep`.
-- **Day Trip Saturday, 2026-12-05: Kawagoe, Saitama, researched, new
-  topic for this column.** AL_Vault and the Drive "Japan Photos" catalog
-  both returned zero results, no family visit exists, written in the
-  honest no-visit-required register. Picked after confirming via `ls`
-  that Kawagoe was the one still-uncovered destination from an older
-  "obvious day-trip picks" list (Kawagoe/Takao/Himeji/Enoshima, the
-  other three now all published). Hook: the merchant quarter's Edo-era
-  look is accidental, not preserved on purpose, rebuilt in fire-resistant
-  kurazukuri style after an 1893 fire and never torn down since. Format
-  13 (history-led) fits that directly, no reroll needed. Transport/
-  admission figures (Tobu Tojo Line ~490 yen, Tobu Kawagoe Discount Pass
-  ~710 yen round trip, Kitain Temple 400 yen, City Museum combo tiers
-  200-600 yen) sourced via a web-fetch agent from Japan Guide's Kawagoe
-  pages, dated April 2025 per that site's own "last updated" line,
-  flagged in the post as not brand-new rather than presented as current.
-  Klook's own Seibu Kawagoe Pass listing 403'd on a direct fetch attempt
-  (secondhand pricing from a dated source wasn't confident enough to
-  print), used a general `<AffiliateBox query="Kawagoe day trip Tokyo">`
-  instead of asserting an unverified number. Added a real Kawagoe
-  Matsuri paragraph (360+ year history, 29 dashi floats, UNESCO
-  Intangible Cultural Heritage listing) to genuinely reach length rather
-  than pad. Cover: Wikimedia Commons, found only after an initial
-  generic "Kawagoe" search surfaced a same-named but wrong town (Mie
-  prefecture, not Saitama) and had to be re-run with `intitle:Kurazukuri`
-  to land on the right one; `action=query` rate-limited several times
-  (background retry loop, same pattern as prior Wikimedia blockers),
-  `thumburl` download worked immediately once the search itself cleared.
-  `photoCredits` added (Dandy1022, CC BY-SA 4.0). Rolled length tier 1
-  (450-600 words), landed 515. Zero "real"/"really", zero "actually"/
-  "genuinely", zero "'s own" (several of each caught and cut across
-  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
-  clean. Slug: `kawagoe-little-edo-day-trip-tokyo-cost`. Topic
-  `en/day-trips`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -377,5 +384,5 @@ provenance (plus a note on six stale bookkeeping bullets dropped from
 here), `docs/blog-ideas-archive-20.md` for the 2026-12-02 Ghibli Park post
 provenance, `docs/blog-ideas-archive-21.md` for the 2026-12-02 Glico
 sign post provenance, and `docs/blog-ideas-archive-22.md` for the
-2026-12-03 Grand Front Osaka illumination and 2026-12-04 Hep Five post
-provenance, all moved out to stay under cap.
+2026-12-03 Grand Front Osaka illumination, 2026-12-04 Hep Five, and
+2026-12-05 Kawagoe post provenance, all moved out to stay under cap.
