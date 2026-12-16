@@ -29,6 +29,45 @@ brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Klook Wednesday, 2026-12-16: Art Aquarium Museum GINZA, goldfish-as-
+  living-art installation inside Ginza Mitsukoshi, head-to-head against
+  the already-published Kaiyukan post.** AL_Vault returned zero results,
+  no family visit, written in the honest no-visit register. Checked the
+  museum's own official site (artaquarium.jp) directly for pricing (2,500
+  yen web / 2,700 yen same-day adult, 2,200 yen student, two under-
+  elementary children free per paying adult) and hours (10:00-19:00, last
+  entry 18:00). Verified a significant finding while fact-checking: the
+  Ginza location is entering its finale, with a closing exhibition
+  ("Ginza no Kingyo Hyakka-ten") running 2026-10-02 through 2027-01-06 and
+  no confirmed continuation announced anywhere official, put this as the
+  post's opening paragraph rather than burying it, since anyone booking
+  needs to know. Real history included: SKY AQUARIUM I debuted at
+  Roppongi Hills in 2007, first permanent Nihonbashi museum opened 2020,
+  moved to Ginza Mitsukoshi May 2022. Added a genuinely researched Edo-
+  period goldfish section sourced from the National Diet Library (1502
+  arrival via Sakai, the 1748 breeding manual "Kingyo Sodategusa," the
+  1804-1830 ownership boom, and the historical "uwami" top-down bowl-
+  viewing custom that directly explains the museum's bowl-shaped tank
+  design) to responsibly reach toward the rolled tier. Format 6 rolled, no
+  reroll needed, fit the head-to-head-comparison structure directly.
+  Rolled length tier 6 (1,600-2,000 words); landed at 922 after exhausting
+  the honestly available material, documented short rather than padded.
+  Two real photos sourced via the Drive "High-earning activity" CSV export
+  for Klook activity 73977 (Klook's own activity page 403-blocked as
+  usual, same as every prior Klook post); both downloaded and visually
+  confirmed via the Read tool (not just trusted from EXIF metadata) to
+  genuinely show Art Aquarium installations: a neon-backdrop illuminated
+  spherical tank (cover) and a bowl-shaped tank with ornamental goldfish
+  (one body figure). No `photoCredits` frontmatter block, since these are
+  promotional photos with no CC license/source URL to satisfy that
+  schema's required fields (checked `src/content.config.ts`, matched the
+  no-photoCredits precedent already used for Klook/Headout-hosted images
+  elsewhere, e.g. the Ghibli Park and teamLab Fukuoka posts); captioned
+  inline "Photo via Klook's listing" instead. Zero crutch words (real/
+  really, actually/genuinely, 's own all at zero). `house.mjs`, `pnpm
+  check` (0 errors, 2 pre-existing hints), and `pnpm build` (258 pages)
+  all clean. Cross-links to `osaka-aquarium-kaiyukan-tempozan-harbor-
+  village-cost`. Slug: `art-aquarium-museum-ginza-goldfish-closing`.
 - **Quick Tip Tuesday, 2026-12-15: where to find a trash can in Japan,
   researched, new topic for this column.** Checked the 7 existing
   Quick Tip Tuesday posts first (ATM/cash, plug adapters, medication,
@@ -282,83 +321,6 @@ provenance (resolved) if it's needed again.
   `node scripts/house.mjs` all clean (only the pre-existing, unrelated
   power-bank-post violations reported). Slug: `osaka-little-mermaid-
   statue-tempozan-free`. Topic `en/free-attractions`.
-- **Klook Wednesday, 2026-12-09: Warner Bros. Studio Tour Tokyo, activity
-  id 84374, researched, new topic for this column.** This doc's
-  "not yet covered" priority list was empty (last entry, Ghibli Park,
-  resolved 2026-12-02), so picked fresh from the Google Drive "Brand
-  Assets" High-earning activity CSV export instead: filtered 813 Japan
-  rows by review count, cross-checked activity IDs against every post
-  already linking a Klook activity (grep across `src/data/posts/en/`)
-  to rule out duplicates. Shibuya Sky, the first high-review candidate,
-  turned out already covered (`shibuya-sky-tokyo-observation-deck-
-  cost.mdx`) and the Nankai Rapi:t ticket's topic is already fully
-  covered by `haruka-vs-rapit-kansai-airport-train-cost.mdx`, both
-  skipped. Warner Bros. Studio Tour Tokyo had only a passing mention
-  (as a premium add-on example) in `klook-pass-greater-tokyo-worth-it
-  .mdx`, no dedicated post. AL_Vault returned zero results, the family
-  hasn't been. The CSV's stale $39.50/14,060-review figures (dated
-  2026-01-03) were replaced with current research via a web-fetch
-  agent reading the official wbstudiotour.jp pricing notice directly:
-  prices changed July 1, 2026, standard adult now ¥6,600-7,300 (not a
-  flat number, confirmed in the page's own wording), with Package and
-  Afternoon Tea tiers above that; a WebSearch cross-check found Klook's
-  own listing now at 4.9 stars/~16,600 reviews, up from the stale
-  export figure, no confirmable current USD price found so none was
-  asserted, pointed to the live `<AffiliateBox>` link instead of
-  guessing. Format 1 (price-first) fit the material directly given the
-  real angle (the July price change), no reroll needed. Rolled length
-  tier 1 (450-600 words), landed 458, a single-ticket-price post with
-  one real photo and no second cost angle, right where CLAUDE.md says
-  tier 1-2 material belongs rather than stretched. Cover: a web-fetch
-  agent searched Wikimedia Commons directly (own `action=query` call
-  risked another rate-limit, delegated instead) and found a real CC0
-  entrance photo (Asanagi, 2023-08-17), downloaded via its `thumburl`.
-  Topic `en/tokyo` (a standalone city attraction, no existing niche
-  category fits, matching how `pokemon-cafe-tokyo-reservation-worth-
-  it.mdx` was filed rather than forcing it into `museums` or
-  `theme-parks`). Zero "real"/"really" and zero "'s own" in the
-  published body (one of each caught and cut across drafts, "'s own"
-  getting the same hard-fail treatment as "real"/"really" now, no
-  exceptions). `pnpm build`, `pnpm check`, `node scripts/house.mjs`
-  all clean (only the pre-existing, unrelated power-bank-post
-  violations reported). Not on the ADAMANDLINDSKLOOK code's 1%
-  named-activity list, general 10%/3% tiers apply, noted honestly.
-  Affiliate link built with `klookRedirect` from the activity's own
-  Klook URL (not the Drive export's hand-rolled aid/aff_adid pattern,
-  since this pick came from fresh research, not that export's listed
-  Affiliate link cell). Slug: `warner-bros-studio-tour-tokyo-ticket-
-  price`.
-- **Quick Tip Tuesday, 2026-12-08: coin lockers at Japanese train
-  stations, real visit, new topic for this column.** AL_Vault text
-  search for "coin locker" surfaced a real, previously unused photo
-  (family + grandparents + stroller at Hakone-Yumoto station coin
-  lockers, 2023-11-20, already used once as a cover on the unrelated
-  `hakone-free-pass-worth-it-cost-breakdown` post, reuse is fine per
-  AL_Vault's own rule). Checked `get_trip` for that date/location before
-  drafting rather than inventing a storyline: a `notes_for_ai` field on
-  a same-day photo ("Standing Room Only on the Hakone Night Bus")
-  documented an actual mishap, having to ride a packed bus back to
-  retrieve the stored bags, used as the post's real "heads-up" angle
-  rather than a generic locker explainer. Format 9 (heads-up/warning)
-  fit directly, no reroll needed. General locker pricing/size figures
-  sourced via WebSearch (JR East, Kintetsu, Japan Experience, aggregated
-  since no single operator publishes one 2026 table); the Hakone-Yumoto
-  staffed baggage-counter alternative (oversized bags, same-day hotel
-  delivery, ~10am cutoff) confirmed via the official hakonenavi.jp
-  station guide, not just a blog aggregator. No AffiliateBox: nothing
-  Klook/GYG/Expedia-bookable about a station locker itself (the
-  transit-explainer carve-out in CLAUDE.md's Affiliate links section),
-  cross-linked to the existing Hakone Free Pass post instead of forcing
-  one in for the same trip. Rolled length tier 3 (800-1,000 words),
-  landed 864 after one genuine addition (electronic-vs-key-locker
-  tradeoff, the lost-key angle). Cover and one body photo from
-  AL_Vault, `mark_photo_used` called for both. Zero "real"/"really",
-  zero "actually"/"genuinely" (several caught and cut, including from
-  two section headers), zero "'s own". `pnpm build`, `pnpm check`,
-  `node scripts/house.mjs` all clean (only the pre-existing, unrelated
-  power-bank-post violations reported, see 2026-12-07's entry below and
-  the owner flag already raised separately). Slug:
-  `coin-lockers-japan-train-station-quick-tip`. Topic `en/transit`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -367,7 +329,9 @@ for the 2026-11-26 Osaka Castle moat post provenance,
 provenance (plus a note on six stale bookkeeping bullets dropped from
 here), `docs/blog-ideas-archive-20.md` for the 2026-12-02 Ghibli Park post
 provenance, `docs/blog-ideas-archive-21.md` for the 2026-12-02 Glico
-sign post provenance, and `docs/blog-ideas-archive-22.md` for the
+sign post provenance, `docs/blog-ideas-archive-22.md` for the
 2026-12-03 Grand Front Osaka illumination, 2026-12-04 Hep Five,
 2026-12-05 Kawagoe, 2026-12-06 Boya mic, and 2026-12-07 capsule hotel
-post provenance, all moved out to stay under cap.
+post provenance, and `docs/blog-ideas-archive-23.md` for the 2026-12-09
+Warner Bros. Studio Tour Tokyo and 2026-12-08 coin lockers post
+provenance, all moved out to stay under cap.
