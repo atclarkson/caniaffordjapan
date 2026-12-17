@@ -23,8 +23,28 @@ need provenance on a post published before 2026-10-07 (02:00 UTC).
 
 ## Ideas
 
-Nothing standing right now. Both finds from the 2026-12-02 Drive-catalog
-brainstorm pass (Grand Front Osaka, Hep Five) are done, see below. See
+**2026-12-17, Japan Photos Drive-catalog sweep (owner: stop flagging the
+OAuth issue, start actually using the catalog for posts, not just
+AL_Vault).** Cross-referenced all 341 folders in the Drive "Japan Photos"
+index against every existing post topic; two genuine, real-visit, zero-
+overlap finds surfaced:
+- **Tsukishima monjayaki** (Chuo, 2023-11-02 evening, "Koto & Chuo,
+  November 1, 2023" folder): real family dinner at Okoge, walking the
+  Nishi-Nakadori shotengai past Monjamanmaru and other monja storefronts
+  at night. Monjayaki/Tsukishima has zero mentions anywhere on the site.
+  Good Food Friday or standalone Tokyo-food pick.
+- **Yumenoshima Tropical Greenhouse** (Koto, 2022-12-05, "Koto, December
+  5, 2022" folder): real family visit, multiple photos of the girls by
+  the orchid displays and reflecting pool. Zero mentions of Yumenoshima
+  or a tropical greenhouse anywhere on the site, a free/cheap indoor
+  option. Good Day Trip Saturday or general Tokyo pick.
+
+Both confirmed via the index CSV's own EXIF-derived titles, not guessed;
+cover/body images for either come straight from this same Drive folder
+per the "Images" section in `CLAUDE.md` (download, convert to .jpg,
+`public/reference/` or `src/assets/covers/`, no `photoCredits` needed).
+Pick whichever fits the day's column first going forward, same priority
+as AL_Vault, before falling back to a no-visit researched post. See
 `docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
 provenance (resolved) if it's needed again.
 
