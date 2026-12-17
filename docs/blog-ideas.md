@@ -27,28 +27,52 @@ need provenance on a post published before 2026-10-07 (02:00 UTC).
 OAuth issue, start actually using the catalog for posts, not just
 AL_Vault).** Cross-referenced all 341 folders in the Drive "Japan Photos"
 index against every existing post topic; two genuine, real-visit, zero-
-overlap finds surfaced:
+overlap finds surfaced, one used today (see Done), one still open:
 - **Tsukishima monjayaki** (Chuo, 2023-11-02 evening, "Koto & Chuo,
   November 1, 2023" folder): real family dinner at Okoge, walking the
   Nishi-Nakadori shotengai past Monjamanmaru and other monja storefronts
   at night. Monjayaki/Tsukishima has zero mentions anywhere on the site.
   Good Food Friday or standalone Tokyo-food pick.
-- **Yumenoshima Tropical Greenhouse** (Koto, 2022-12-05, "Koto, December
-  5, 2022" folder): real family visit, multiple photos of the girls by
-  the orchid displays and reflecting pool. Zero mentions of Yumenoshima
-  or a tropical greenhouse anywhere on the site, a free/cheap indoor
-  option. Good Day Trip Saturday or general Tokyo pick.
 
-Both confirmed via the index CSV's own EXIF-derived titles, not guessed;
-cover/body images for either come straight from this same Drive folder
-per the "Images" section in `CLAUDE.md` (download, convert to .jpg,
+Confirmed via the index CSV's own EXIF-derived titles, not guessed;
+cover/body images come straight from this same Drive folder per the
+"Images" section in `CLAUDE.md` (download, convert to .jpg,
 `public/reference/` or `src/assets/covers/`, no `photoCredits` needed).
-Pick whichever fits the day's column first going forward, same priority
-as AL_Vault, before falling back to a no-visit researched post. See
-`docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
+Pick this (or another Drive-catalog find) first going forward, same
+priority as AL_Vault, before falling back to a no-visit researched post.
+See `docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
 provenance (resolved) if it's needed again.
 
 ## Done
+- **Throwback Thursday, 2026-12-17: Yumenoshima Tropical Greenhouse,
+  real family visit, first Japan Photos Drive-catalog post.** Sourced
+  from the 2026-12-17 Drive sweep above (Koto, 2022-12-05 folder), the
+  first post to actually pull from this second photo source instead of
+  AL_Vault per the owner's direct instruction to start using it. Two
+  real photos downloaded straight from Drive, converted PNG-to-JPG via
+  ImageMagick (PIL still broken here): a full family selfie under the
+  orchid canopy (cover) and two of the girls sitting by the dome's
+  reflecting pool (one body figure), both visually confirmed via the
+  Read tool, not just trusted from the CSV's own caption. Current
+  pricing/hours verified via a web-fetch agent reading both the
+  official site (yumenoshima.jp) and GO TOKYO directly rather than
+  trusting a single source: 250 yen adult / 120 yen 65+ / 100 yen
+  junior high / free elementary and under, 9:30-17:00, last entry
+  16:00, closed Mondays and Dec 29-Jan 3. The two sources disagreed by
+  a couple minutes on the walk time from Shinkiba Station (13 vs. 15
+  min), split the difference rather than picking one silently. Format
+  15 (plain declarative) rolled and fit directly, no reroll needed.
+  Rolled length tier 1 (450-600 words), landed 491, a single small
+  attraction with two real photos and no second cost angle, exactly
+  where CLAUDE.md says tier 1 material belongs. No affiliate link:
+  checked Klook/GetYourGuide/Expedia, none list a bookable ticket for
+  this specific municipal facility, noted honestly in the post rather
+  than forcing a loosely-related `<AffiliateBox>`. Zero crutch words
+  (real/really, actually/genuinely, 's own all at zero). `house.mjs`,
+  `pnpm check` (0 errors, 2 pre-existing hints), and `pnpm build` (259
+  pages) all clean. Topic `en/tokyo` (standalone attraction, no niche
+  category fits). Slug: `yumenoshima-tropical-greenhouse-tokyo-ticket-
+  price`.
 - **Klook Wednesday, 2026-12-16: Art Aquarium Museum GINZA, goldfish-as-
   living-art installation inside Ginza Mitsukoshi, head-to-head against
   the already-published Kaiyukan post.** AL_Vault returned zero results,
