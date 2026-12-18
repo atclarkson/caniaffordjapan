@@ -33,20 +33,59 @@ overlap finds surfaced:
   Nishi-Nakadori shotengai past Monjamanmaru and other monja storefronts
   at night. Monjayaki/Tsukishima has zero mentions anywhere on the site.
   Good Food Friday or standalone Tokyo-food pick.
-- **Yumenoshima Tropical Greenhouse** (Koto, 2022-12-05, "Koto, December
-  5, 2022" folder): real family visit, multiple photos of the girls by
-  the orchid displays and reflecting pool. Zero mentions of Yumenoshima
-  or a tropical greenhouse anywhere on the site, a free/cheap indoor
-  option. Good Day Trip Saturday or general Tokyo pick.
+- ~~Yumenoshima Tropical Greenhouse~~ **RETRACTED, see 2026-12-18 note
+  below, do not reuse these photos or this topic as a real-visit post.**
 
-Both confirmed via the index CSV's own EXIF-derived titles, not guessed;
-cover/body images for either come straight from this same Drive folder
-per the "Images" section in `CLAUDE.md` (download, convert to .jpg,
+Confirmed via the index CSV's own EXIF-derived titles, not guessed;
+cover/body images come straight from this same Drive folder per the
+"Images" section in `CLAUDE.md` (download, convert to .jpg,
 `public/reference/` or `src/assets/covers/`, no `photoCredits` needed).
-Pick whichever fits the day's column first going forward, same priority
+Pick the monjayaki idea (or another Drive-catalog find, freshly
+cross-checked per the note below) first going forward, same priority
 as AL_Vault, before falling back to a no-visit researched post. See
 `docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
 provenance (resolved) if it's needed again.
+
+**2026-12-18, retraction and Drive-catalog caption warning (owner's
+direct correction).** The 2026-12-17 "Yumenoshima Tropical Greenhouse"
+post was wrong on two counts: the family has never been to Yumenoshima,
+and the photos used (file_ids `1SC7TY7SiC_x0oMyCRCcJbsPcEjORrOOl` and
+`12uGFLncdVTHMAFPBliUSD9JvsyXg_rbW`, "Koto, December 5, 2022" folder) are
+actually from teamLab Planets Tokyo's Floating Flower Garden room (real
+hanging orchids over a mirrored pool, a signature teamLab installation,
+not a literal greenhouse), confirmed by the owner directly. teamLab
+Planets Tokyo is already covered
+(`teamlab-planets-tokyo-ticket-price.mdx`, which doesn't currently
+mention the Floating Flower Garden room by name, a possible future
+enhancement to that existing post using these two now-correctly-
+identified photos, not attempted here pending the owner's go-ahead given
+today's mistake). Reverted the bad post immediately (`git revert`, commit
+37882ec), pushed before this note was written.
+
+Root cause: the Drive index CSV's own `title`/`description` fields for
+that folder describe the photo's visual content accurately enough
+("orchid greenhouse," reflecting pool) but the folder name ("Koto,
+December 5, 2022") and caption don't name the actual venue, and a real
+greenhouse (Yumenoshima, also in Koto ward) and teamLab's digital-art
+flower installation look similar enough in a still photo to be
+genuinely mistaken for each other, which is what happened here. Lesson
+for every future Drive-catalog pick: a caption describing *what's
+visible* in a photo is not the same as confirming *where* it is. Before
+treating any Drive-catalog folder as a real visit to a specific named
+place, cross-check the GPS coordinates against that place's actual
+address/coordinates (not just trust the folder name or caption text),
+and watch for giveaway signs of a teamLab/digital-art installation
+(projected or deliberately staged lighting, mirrored floors, an
+otherwise-generic "garden" or "forest" description) before calling
+something a literal real-world greenhouse, garden, or park. Also
+discovered while attempting to correct the catalog itself: the
+Google_Drive `update_file` tool only updates file metadata (title,
+description, parent folder, etc.), it cannot write new file content, so
+the daily Drive-indexing job's own instruction to "update rows... via
+update_file" can't actually persist new CSV rows or caption fixes the
+way it's written. Flagged to the owner in chat; the CSV content itself
+is unchanged (still says "orchid greenhouse" for this folder) until a
+real fix is worked out.
 
 ## Done
 - **Klook Wednesday, 2026-12-16: Art Aquarium Museum GINZA, goldfish-as-
