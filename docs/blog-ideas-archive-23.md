@@ -84,3 +84,41 @@ active provenance log.
   `docs/blog-ideas-archive-22.md` and the owner flag already raised
   separately). Slug:
   `coin-lockers-japan-train-station-quick-tip`. Topic `en/transit`.
+- **Throwback Thursday, 2026-12-10: Osaka's Little Mermaid statue,
+  Tempozan, a real visit, April 2026.** AL_Vault sweep of the April
+  2026 Osaka trip (newest-first, country filter) found most of that
+  visit already published (Tennoji Zoo, Kaiyukan, USJ, Round1,
+  Capt Line ferry, Sōemon/Dotonbori nightlife, the Bubba Gump and
+  Popcorn Papa stops), but one photo, a never-used bronze Little
+  Mermaid statue find on the Tempozan waterfront, had zero prior
+  use anywhere. Before writing, tried to verify a donation story that
+  shows up repeatedly across travel blogs (Carlsberg donated it to
+  Osaka in June 1995 as a port-to-port cultural exchange with
+  Copenhagen): a web-fetch agent read the English Wikipedia statue
+  page (no Osaka entry in its replica list), the Japanese Wikipedia
+  equivalent (confirms a copy exists at Osaka Port, but cites only a
+  2015 JTB guidebook, no donor or date), and Osaka Bay's own site
+  (404). Couldn't confirm the Carlsberg/1995 claim from any source
+  that would count as credible, so the post states plainly what's
+  confirmed (the statue exists, that's it) rather than repeating the
+  unsourced version, a direct application of the site's own honesty
+  standard to a travel-blog myth rather than to the family's own
+  claims. Real, verified supporting history used instead: the
+  Copenhagen original's actual 1909 commission/1913 unveiling, its
+  multiple real acts of vandalism, and two other Japanese replicas
+  (Oita 1970, Sapporo 1991) that do have a documented reason for
+  existing, unlike Osaka's. Format 13 (history-led) fit once reframed
+  around the confirmed Copenhagen history rather than the unconfirmed
+  Osaka one, no reroll needed. Rolled length tier 2 (600-800 words),
+  landed 622 after two genuine additions (the vandalism/other-replicas
+  section, the Ferris Wheel sightline detail) rather than padded.
+  Cross-linked to the existing `osaka-aquarium-kaiyukan-tempozan-
+  harbor-village-cost.mdx` for both the free/paid framing and its
+  Klook affiliate link, genuinely relevant given the statue sits two
+  minutes from that same aquarium entrance, not forced in. Zero
+  "real"/"really", zero "actually"/"genuinely", zero "'s own" in the
+  published body (caught and cut across drafts). Cover photo from
+  AL_Vault, `mark_photo_used` called. `pnpm build`, `pnpm check`,
+  `node scripts/house.mjs` all clean (only the pre-existing, unrelated
+  power-bank-post violations reported). Slug: `osaka-little-mermaid-
+  statue-tempozan-free`. Topic `en/free-attractions`.

@@ -23,6 +23,17 @@ need provenance on a post published before 2026-10-07 (02:00 UTC).
 
 ## Ideas
 
+**2026-12-18, JAPANKART (owner request).** JAPANKART emailed about their
+Osaka branch closing (Nov 30, 2026), flagging a broken link on a
+different site (adamandlinds.com, not this one). This site has no
+JAPANKART mention at all, only two unrelated Street Kart (formerly
+MariCar) posts. No family visit to JAPANKART in AL_Vault, researched/
+no-visit register. Owner wants an article added in the future, no rush.
+Natural angle: JAPANKART vs. Street Kart, Tokyo tours only now that
+Osaka's closed, current pricing/routes/license requirement from
+japankart.com. Likely Klook Wednesday if they have a Klook listing
+(check first), otherwise Quick Tip Tuesday or a standalone pick.
+
 **2026-12-17, Japan Photos Drive-catalog sweep (owner: stop flagging the
 OAuth issue, start actually using the catalog for posts, not just
 AL_Vault).** Cross-referenced all 341 folders in the Drive "Japan Photos"
@@ -342,44 +353,6 @@ real fix is worked out.
   the pre-existing, unrelated power-bank-post violations reported).
   Slug: `yoshinoya-sukiya-matsuya-gyudon-price-comparison`. Topic
   `en/budget-food`.
-- **Throwback Thursday, 2026-12-10: Osaka's Little Mermaid statue,
-  Tempozan, a real visit, April 2026.** AL_Vault sweep of the April
-  2026 Osaka trip (newest-first, country filter) found most of that
-  visit already published (Tennoji Zoo, Kaiyukan, USJ, Round1,
-  Capt Line ferry, Sōemon/Dotonbori nightlife, the Bubba Gump and
-  Popcorn Papa stops), but one photo, a never-used bronze Little
-  Mermaid statue find on the Tempozan waterfront, had zero prior
-  use anywhere. Before writing, tried to verify a donation story that
-  shows up repeatedly across travel blogs (Carlsberg donated it to
-  Osaka in June 1995 as a port-to-port cultural exchange with
-  Copenhagen): a web-fetch agent read the English Wikipedia statue
-  page (no Osaka entry in its replica list), the Japanese Wikipedia
-  equivalent (confirms a copy exists at Osaka Port, but cites only a
-  2015 JTB guidebook, no donor or date), and Osaka Bay's own site
-  (404). Couldn't confirm the Carlsberg/1995 claim from any source
-  that would count as credible, so the post states plainly what's
-  confirmed (the statue exists, that's it) rather than repeating the
-  unsourced version, a direct application of the site's own honesty
-  standard to a travel-blog myth rather than to the family's own
-  claims. Real, verified supporting history used instead: the
-  Copenhagen original's actual 1909 commission/1913 unveiling, its
-  multiple real acts of vandalism, and two other Japanese replicas
-  (Oita 1970, Sapporo 1991) that do have a documented reason for
-  existing, unlike Osaka's. Format 13 (history-led) fit once reframed
-  around the confirmed Copenhagen history rather than the unconfirmed
-  Osaka one, no reroll needed. Rolled length tier 2 (600-800 words),
-  landed 622 after two genuine additions (the vandalism/other-replicas
-  section, the Ferris Wheel sightline detail) rather than padded.
-  Cross-linked to the existing `osaka-aquarium-kaiyukan-tempozan-
-  harbor-village-cost.mdx` for both the free/paid framing and its
-  Klook affiliate link, genuinely relevant given the statue sits two
-  minutes from that same aquarium entrance, not forced in. Zero
-  "real"/"really", zero "actually"/"genuinely", zero "'s own" in the
-  published body (caught and cut across drafts). Cover photo from
-  AL_Vault, `mark_photo_used` called. `pnpm build`, `pnpm check`,
-  `node scripts/house.mjs` all clean (only the pre-existing, unrelated
-  power-bank-post violations reported). Slug: `osaka-little-mermaid-
-  statue-tempozan-free`. Topic `en/free-attractions`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -392,5 +365,6 @@ sign post provenance, `docs/blog-ideas-archive-22.md` for the
 2026-12-03 Grand Front Osaka illumination, 2026-12-04 Hep Five,
 2026-12-05 Kawagoe, 2026-12-06 Boya mic, and 2026-12-07 capsule hotel
 post provenance, and `docs/blog-ideas-archive-23.md` for the 2026-12-09
-Warner Bros. Studio Tour Tokyo and 2026-12-08 coin lockers post
-provenance, all moved out to stay under cap.
+Warner Bros. Studio Tour Tokyo, 2026-12-08 coin lockers, and 2026-12-10
+Osaka Little Mermaid statue post provenance, all moved out to stay
+under cap.
