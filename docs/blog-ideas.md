@@ -39,21 +39,18 @@ OAuth issue, start actually using the catalog for posts, not just
 AL_Vault).** Cross-referenced all 341 folders in the Drive "Japan Photos"
 index against every existing post topic; two genuine, real-visit, zero-
 overlap finds surfaced:
-- **Tsukishima monjayaki** (Chuo, 2023-11-02 evening, "Koto & Chuo,
-  November 1, 2023" folder): real family dinner at Okoge, walking the
-  Nishi-Nakadori shotengai past Monjamanmaru and other monja storefronts
-  at night. Monjayaki/Tsukishima has zero mentions anywhere on the site.
-  Good Food Friday or standalone Tokyo-food pick.
+- ~~Tsukishima monjayaki~~ **DONE, see 2026-12-18 entry below.**
 - ~~Yumenoshima Tropical Greenhouse~~ **RETRACTED, see 2026-12-18 note
   below, do not reuse these photos or this topic as a real-visit post.**
 
-Confirmed via the index CSV's own EXIF-derived titles, not guessed;
-cover/body images come straight from this same Drive folder per the
-"Images" section in `CLAUDE.md` (download, convert to .jpg,
-`public/reference/` or `src/assets/covers/`, no `photoCredits` needed).
-Pick the monjayaki idea (or another Drive-catalog find, freshly
-cross-checked per the note below) first going forward, same priority
-as AL_Vault, before falling back to a no-visit researched post. See
+Both leads from this sweep are now resolved (one published correctly,
+one retracted). Confirmed via the index CSV's own EXIF-derived titles,
+not guessed; cover/body images come straight from this same Drive
+folder per the "Images" section in `CLAUDE.md` (download, convert to
+.jpg, `public/reference/` or `src/assets/covers/`, no `photoCredits`
+needed). Pick another Drive-catalog find next, freshly cross-checked
+per the 2026-12-18 note below, same priority as AL_Vault, before
+falling back to a no-visit researched post. See
 `docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
 provenance (resolved) if it's needed again.
 
@@ -99,6 +96,39 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Food Friday, 2026-12-18: Tsukishima's Monja Street, real visit,
+  November 2023.** Second post sourced from the Japan Photos Drive
+  catalog, done more carefully this time after the 2026-12-17
+  retraction. Re-verified before writing, not just trusted from my own
+  prior summary or the catalog's caption: cross-checked GPS (file rows
+  for this folder cluster at 35.663, 139.781, matching Tsukishima
+  Station almost exactly) and visually confirmed two photos directly
+  (Okoge and Monjamanmaru storefronts, real readable signage, street-
+  level customers, nothing like a staged installation). Also caught and
+  corrected my own overstatement from the 2026-12-17 blog-ideas.md note:
+  the photo timestamps (20:00-20:05, five minutes) show a walk past the
+  restaurants, not a sit-down meal, no food or interior photos exist, so
+  the post is honest about that (a walk-through, not a dinner) rather
+  than claiming a meal that isn't documented. Format 12 (family-
+  logistics) rolled and fit once reframed around "is this doable with
+  young kids" rather than an unknowable "why we skipped it," no reroll
+  needed. Rolled length tier 2 (600-800 words), landed 632. Real,
+  verified detail: Okoge's name is the actual Japanese word for the
+  crispy crust monjayaki is known for scraping off the griddle,
+  confirmed via WebSearch rather than assumed. Street/shop-count figures
+  (75-85 shops) and pricing (900-1,200 yen street-level, 2,000-2,999 yen
+  sit-down set at Okoge specifically) both sourced via WebSearch,
+  presented as approximate since sources disagree. No affiliate link:
+  checked Klook/GetYourGuide for a Tsukishima-specific tour, found none,
+  noted honestly rather than forcing a generic query box. Caught and
+  fixed one real mistake in my own draft before publishing: a leftover
+  placeholder `<figure>` referencing a nonexistent image file from
+  yesterday's retracted post, copy-pasted by accident, removed before
+  build. Zero crutch words (real/really, actually/genuinely, 's own all
+  at zero, several caught and cut across drafts). `house.mjs`, `pnpm
+  check` (0 errors, 2 pre-existing hints), and `pnpm build` (259 pages)
+  all clean. Topic `en/budget-food`. Slug: `tsukishima-monja-street-
+  kids-family`.
 - **Klook Wednesday, 2026-12-16: Art Aquarium Museum GINZA, goldfish-as-
   living-art installation inside Ginza Mitsukoshi, head-to-head against
   the already-published Kaiyukan post.** AL_Vault returned zero results,
