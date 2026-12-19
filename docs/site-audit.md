@@ -231,6 +231,38 @@ work), moved out 2026-12-12 to stay under cap.
   competing posts on one topic. `pnpm build` (now one fewer page),
   `pnpm check`, and `node scripts/house.mjs` all clean before this
   commit.
+- **Weekly audit, 2026-12-19.** Checked Drive for a newer Search Console
+  export, none since 2026-12-02 (already saved and analyzed). Continued
+  the meta-description paydown flagged as next priority on 2026-12-12:
+  rescanned the corpus (one post, `art-aquarium-museum-ginza-goldfish-
+  closing`, had slipped in over 200 characters since the last scan, a
+  miss from its own publish day that didn't get caught then) and fixed
+  34 posts this firing, 19 that were over 180 characters (clearing that
+  tier completely, 0 remaining) plus 15 more from the 160-180 batch,
+  trimmed to 153-177 characters each by cutting restated detail already
+  in the post body, no fact, price, or date changed (verified via `git
+  diff --stat`, exactly one line per file). 91 posts remain in the
+  160-180 band, next priority, same incremental pace. Full duplicate-
+  topic check (untruncated grep, the standing lesson from the Tokyo
+  Dome incident) on this week's two new posts (Tsukishima monja street,
+  Fushimi Inari day tour): both clean, the only cross-references found
+  were a passing neighborhood mention and an existing Fushimi Inari
+  comparison in `shinjuku-free-godzilla-torii-tunnel.mdx`, the latter
+  turned into a real cross-link to the new post rather than left as
+  plain text. Re-checked the `faqPage()` opportunity: still only 3 posts
+  have even one genuine question-mark `##` heading, none with multiple,
+  no change, same as the last two checks. Ran a full broken-internal-
+  link check over the built `dist/blog/` output: one flagged hit (`/`)
+  traced to a bug in this week's check script itself (a root-path
+  normalization error producing `//` instead of `/`), not a site bug,
+  confirmed `dist/index.html` and `href="/"` both exist and work
+  correctly; zero genuine broken links, consistent with every prior
+  audit. Spot-checked `llms.txt` and `robots.txt`: both current, no
+  stale entries, the Kyoto topic description already fits the new
+  Fushimi Inari post without needing a rewrite. `pnpm build` (260
+  pages), `pnpm check` (0 errors, 2 pre-existing hints), and `node
+  scripts/house.mjs` all clean before this commit (only the
+  pre-existing, unrelated power-bank-post violations reported).
 - **Weekly audit, 2026-12-12.** No new Search Console export since the
   2026-12-02 one saved last firing (checked Drive directly, nothing
   newer). Re-ran the duplicate-topic check against this week's 7 new
