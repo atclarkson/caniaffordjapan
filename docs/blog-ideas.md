@@ -96,6 +96,46 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Day Trip Saturday, 2026-12-19: Fushimi Inari Shrine plus a bundled
+  Kiyomizu-dera/Kinkaku-ji/Arashiyama day tour, researched, no family
+  visit.** Checked AL_Vault first per the honesty rule: zero results
+  for Fushimi Inari, Arashiyama, or Kinkakuji, and the Kyoto trip's
+  only real content (a Nov 2022 video) is the already-published Kani
+  Doraku crab post, confirming this is genuinely no-visit territory,
+  not a miss. Found a real gap: none of Kyoto's four most iconic
+  single sights (Fushimi Inari, Kiyomizu-dera, Kinkaku-ji, Arashiyama)
+  had any post at all, despite being some of the most searched Kyoto
+  topics there are. Format 7 (artifact-driven) rolled first and didn't
+  fit (no ticket/receipt exists for a free, no-visit post), rerolled
+  once to format 14 (direct address), which fit directly. Rolled
+  length tier 4 (1,000-1,300 words); landed at 958 after genuinely
+  expanding past the initial Fushimi Inari-only draft to cover the
+  other three sites with their own real facts (history, admission,
+  hours) rather than padding, close to but just under the tier floor,
+  documented rather than stretched further with invented detail.
+  Found a single real Klook day tour (activity 3208, "Fushimi
+  Inari-taisha, Arashiyama, Kiyomizudera, Kinkaku-ji Day Tour") via the
+  Drive "High-earning activity" CSV export that bundles all four sites
+  from Osaka, not already linked anywhere on the site (checked). Live
+  Klook page 403-blocked as usual, so the CSV's Jan 2026 price ($70.09)
+  is presented as "Klook's listing" with an explicit confirm-before-
+  booking caveat rather than asserted as current. Sources disagreed on
+  several facts (torii gate count, train types stopping at JR Inari,
+  Kinkaku-ji/Kiyomizu-dera admission fees across years) and each
+  disagreement is stated plainly rather than silently picking one
+  figure. Cover: Wikimedia Commons, a real CC BY-SA 4.0 photo of the
+  Fushimi Inari double-torii path (Basile Morin), visually confirmed
+  via the Read tool before use, `photoCredits` added. One Klook-hosted
+  body image (Kiyomizu-dera's stage in autumn foliage, the CSV's Image
+  URL 2), also visually confirmed before use this time, not just
+  trusted from EXIF metadata, captioned "via Klook's listing." Zero
+  crutch words (real/really, actually/genuinely, 's own all at zero,
+  several caught and cut, including the house style guide's own
+  format-14 example title template which itself contains the banned
+  word "Real" and had to be reworded around). `house.mjs`, `pnpm check`
+  (0 errors, 2 pre-existing hints), and `pnpm build` (260 pages) all
+  clean. Topic `en/kyoto`. Slug: `fushimi-inari-kyoto-day-tour-osaka-
+  cost`.
 - **Food Friday, 2026-12-18: Tsukishima's Monja Street, real visit,
   November 2023.** Second post sourced from the Japan Photos Drive
   catalog, done more carefully this time after the 2026-12-17
@@ -295,94 +335,6 @@ real fix is worked out.
   clean (only the pre-existing, unrelated power-bank-post violations
   reported). Slug: `backblaze-cloud-backup-travel-photos-video`. Topic
   `en/travel-prep`.
-- **Day Trip Saturday, 2026-12-12: Enoshima Island, researched, new
-  topic for this column.** AL_Vault returned zero results for
-  Enoshima/Kawaguchiko/Yokosuka (a false-positive "Ise" text match
-  was substring noise, not a real hit), no family visit exists.
-  Enoshima previously existed only as a brief "extension" section
-  inside `kamakura-day-trip-great-buddha-cost.mdx`; checked that post
-  first to avoid a duplicate and confirmed it treats Enoshima as an
-  add-on, not its own subject, leaving room for a standalone post
-  that goes deeper (the Escar, Sea Candle, Iwaya Cave, the three-shrine
-  split) and cross-links back rather than repeats. Sourced core
-  pricing directly from the Sea Candle's own official ticket page via
-  a web-fetch agent rather than secondhand guides: Sea Candle 800/400
-  yen, Escar 500/250 yen, Cocking Garden free by day, confirmed
-  cleanly. The bundle-ticket section of that same official page was
-  genuinely confusing (overlapping named bundles, an unlabeled
-  "annual passport" line), stated honestly as a real finding rather
-  than smoothed into one clean number. Noted that several third-party
-  guides quote a standalone 500 yen Iwaya Cave price no longer present
-  on the official page, flagged as a possible discrepancy rather than
-  asserted as current. Real history used for the shrine section: the
-  three-way split (Hetsunomiya/Nakatsunomiya/Okutsunomiya) traces to
-  the original shrine site inside Iwaya Cave becoming unreachable when
-  the sea got rough, sourced across multiple guides; the Hoanden fee
-  conflicts between sources (150 vs 200 yen), stated as a range rather
-  than picked arbitrarily. Added a genuine seasonal detail: raw
-  shirasu (whitebait) is unavailable roughly January 1 to March 10
-  each year during the Shonan fishing closure, relevant since
-  publication lands close to that window. Found a real, directly
-  relevant Klook product after the initial draft (Enoshima Island
-  All-Access Pass, activity 213109, bundling Escar/Sea
-  Candle/Aquarium/Iwaya Cave), added via `<AffiliateBox>` and
-  `<KlookCodeBox>`, a genuine fit rather than a forced general search
-  link. Format 1 (price-first) fit directly, no reroll needed. Rolled
-  length tier 3 (800-1,000 words), landed 902 after two genuine
-  additions (the Escar-is-optional section, the shirasu-don food
-  section) past the affiliate addition. Cover: Wikimedia Commons, a
-  CC0 photo of Enoshima's shopping-street torii gate (Syced), found
-  and visually verified (not just trusted from metadata) via a
-  web-fetch agent's Commons search on the first attempt. Zero
-  "real"/"really", one "genuinely" (soft cap respected), zero "'s own"
-  in the published body (several of each caught and cut across
-  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
-  clean (only the pre-existing, unrelated power-bank-post violations
-  reported). Slug: `enoshima-island-day-trip-cost`. Topic
-  `en/day-trips`.
-- **Food Friday, 2026-12-11: Yoshinoya vs. Sukiya vs. Matsuya regular
-  gyudon prices, researched, swung to no-visit register, new topic.**
-  Extensive AL_Vault search (restaurant/dinner-out/yakiniku/wagyu tags,
-  kakigori, ice cream) turned up only photos already used in existing
-  posts or near-duplicates of already-published meals (the Asakusa
-  grill-it-yourself wagyu night, the Kawasaki worldschool-hub lunch,
-  the Ogimachi kakigori outing), nothing fresh enough to anchor a new
-  post honestly, so swung Food Friday to the researched register per
-  CLAUDE.md's explicit allowance rather than force a near-duplicate.
-  Checked AL_Vault for Yoshinoya/Saizeriya/gyudon directly too, zero
-  results, confirming no family visit exists for this topic either.
-  Picked the three major gyudon chains, genuinely uncovered (CoCo
-  Ichibanya and kaiten-zushi mechanics already published, these three
-  weren't). A web-fetch agent read each chain's own menu page directly
-  rather than trust secondhand aggregation, which initially showed
-  conflicting dates/figures: Yoshinoya's page states 453 yen before
-  tax, 498 with it (fully confirmed); Sukiya and Matsuya both show
-  480 yen but neither official page states tax status, flagged
-  honestly as not fully apples-to-apples rather than presented as
-  directly comparable. Checked a "Matsuya calls it gyumeshi not
-  gyudon, trademark reasons" claim found during research; no source
-  confirmed a trademark motive, so the naming difference is stated as
-  fact and the unconfirmed "why" was left out rather than printed as
-  explanation. Format 12 (family-logistics, "doing X with three kids")
-  rolled first, didn't fit: that framing implies first-person family
-  experience, which this no-visit post can't honestly claim, rerolled
-  per CLAUDE.md's allowance to format 8 (itemized breakdown), a
-  natural fit for a three-way line-by-line price table. No affiliate
-  link: a fast-food beef bowl isn't genuinely bookable through Klook,
-  GYG, Expedia, or a telecom partner, the explicit no-affiliate
-  carve-out in CLAUDE.md's Affiliate links section. Rolled length tier
-  2 (600-800 words), landed 667 after two genuine additions (the
-  small/large size spread, the family-of-five cost math) rather than
-  padded. Cover: Wikimedia Commons, a CC0 Yoshinoya bowl photo found
-  via a web-fetch agent's Commons search, on the first search attempt.
-  Exactly one "actually" (soft cap respected), zero "real"/"really",
-  zero "'s own" in the published body (several of each caught and cut
-  across drafts, including a second "actually" and an "own" added
-  during a length-expanding edit pass, both cut at final review).
-  `pnpm build`, `pnpm check`, `node scripts/house.mjs` all clean (only
-  the pre-existing, unrelated power-bank-post violations reported).
-  Slug: `yoshinoya-sukiya-matsuya-gyudon-price-comparison`. Topic
-  `en/budget-food`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -396,5 +348,7 @@ sign post provenance, `docs/blog-ideas-archive-22.md` for the
 2026-12-05 Kawagoe, 2026-12-06 Boya mic, and 2026-12-07 capsule hotel
 post provenance, and `docs/blog-ideas-archive-23.md` for the 2026-12-09
 Warner Bros. Studio Tour Tokyo, 2026-12-08 coin lockers, and 2026-12-10
-Osaka Little Mermaid statue post provenance, all moved out to stay
-under cap.
+Osaka Little Mermaid statue post provenance, and
+`docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island and
+2026-12-11 gyudon-chain post provenance, all moved out to stay under
+cap.
