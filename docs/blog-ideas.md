@@ -96,6 +96,42 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Gear Up Sunday, 2026-12-20: Reading Eggs, researched, new topic
+  for this column.** Checked `docs/affiliates-reference.md`'s full
+  brand list against the corpus for a genuinely unused one: NordPass
+  looked promising first (travel-security angle) but its official
+  pricing page 403-blocked and third-party figures conflicted badly
+  ($1.49 to $6.24/month for the same tier depending on source), too
+  unreliable to build a cost post around, dropped rather than publish
+  a guessed number. Reading Eggs's own pricing page loaded cleanly and
+  gave exact current figures: $13.99/mo or $99.99/yr (Reading & Math,
+  up to 4 children), $41.90/mo or $299/yr (Homeschool Max), 30-day free
+  trial plus a separate 30-day money-back guarantee. Format 13
+  (history-led) rolled first, didn't fit: the company's real history
+  (Blake eLearning, ~30 years old, 2021 merger with 3P Learning) is
+  thin trivia, not a surprising hook, and doesn't naturally lead to
+  cost as payoff. Rerolled to format 4 (myth-correction), didn't fit
+  either, no genuine myth to correct without inventing one. Rerolled a
+  second time (documented here since it's past the normal one-reroll
+  allowance, but both prior rolls shared the same "needs a real verified
+  hook I don't have" problem) to format 1 (price-first), fit directly.
+  Rolled length tier 3 (800-1,000 words), landed at 723 after three
+  genuine expansion passes (Mathseeds detail, a setup-before-you-fly
+  section, the money-back-guarantee/auto-renewal terms), documented
+  short rather than invented further. Cover: a real, previously unused
+  AL_Vault photo (Harper and Adam, in-flight selfie over Denmark,
+  genuinely fits the long-flight framing without implying it shows the
+  app itself), `mark_photo_used` called. Real affiliate link used
+  (`readingeggs.sjv.io/jea930` from `docs/affiliates-reference.md`),
+  `<AffiliateButton>`, no disclosure line per link per the single-link
+  convention. Zero crutch words (real/really, actually/genuinely, 's
+  own all at zero, several caught and cut across drafts). Also caught
+  and removed a leftover placeholder `<figure>` with a fake image path
+  before build, same mistake class flagged after the 2026-12-18
+  retraction, caught this time before it ever reached a commit.
+  `pnpm build` (263 pages), `pnpm check` (0 errors, 2 pre-existing
+  hints), `node scripts/house.mjs` all clean. Topic `en/travel-prep`.
+  Slug: `reading-eggs-kids-app-long-haul-flight-japan-cost`.
 - **Events scout, 2026-12-20: Lord of the Rings 25th Anniversary
   Pop-Up Store, Tennoji Mio, Osaka, researched, no family visit.**
   First post from the new weekly events-scout routine (owner request:
@@ -313,52 +349,6 @@ real fix is worked out.
   scripts/house.mjs` all clean (only the pre-existing, unrelated
   power-bank-post violations reported). Slug: `toyoko-inn-vs-dormy-
   inn-budget-hotel-chains`. Topic `en/hotels-stays`.
-- **Gear Up Sunday, 2026-12-13: Backblaze cloud backup, researched, new
-  brand for this column.** Checked `docs/affiliates-reference.md`
-  against every existing post to find a genuinely unused brand
-  (Trafalgar, G Adventures, Backblaze, NordPass, Outschool, Reading
-  Eggs, and Coursera all came back unused; Backblaze picked as the
-  only one that's genuinely "gear" for a family that shoots travel
-  content daily, not a stretch fit). AL_Vault returned zero results,
-  no family-specific backup photo exists, written in the honest
-  researched register. Format 13 (history-led) rolled and fit without
-  a reroll: Backblaze's own Drive Stats page states its hard-drive
-  failure-rate dataset began in 2013 (annual) with quarterly uploads
-  starting 2016, a real, citable fact that resolved a real conflict
-  found in secondary sources (one WebSearch aggregation vaguely cited
-  "Q1 2015" for quarterly reporting; the company's own page doesn't
-  support that date, so the official wording was used and the
-  secondary claim dropped rather than split the difference). Pricing
-  ($99/year, unlimited, per computer) confirmed directly from
-  Backblaze's own pricing page via a web-fetch agent; the commonly
-  cited $9/month and $189/2-year figures could not be confirmed on
-  that same page (JS-rendered toggle) and are flagged as uncertain in
-  the post rather than stated as fact. Added a genuine restore-options
-  section (free ZIP download capped at 500GB/7 days, a mailed 8TB USB
-  drive for $279, refundable within 30 days) found via follow-up
-  research, directly relevant to the post's own "stranded abroad"
-  argument. Rolled length tier 6 (1,600-2,000 words); the material
-  honestly supports a single-product gear post with one real
-  historical hook, not a deep-dive, landed at 647 words after two
-  genuine additions (the restore-options section, the spare-hard-
-  drive-isn't-enough argument) rather than invented to hit the tier,
-  documented here per the length-tier honesty rule same as several
-  prior posts. Cover: no AL_Vault or Wikimedia photo of Backblaze
-  itself exists (checked both, confirmed by a web-fetch agent),
-  used a real, properly licensed Wikimedia Commons photo of a generic
-  external-drive-to-laptop backup setup instead, honestly captioned as
-  illustrative of local backup rather than implied to be Backblaze's
-  own product, consistent with CLAUDE.md's "illustrate rather than
-  narrate" allowance. Affiliate link: Backblaze's real tracked link
-  from `docs/affiliates-reference.md` via `<AffiliateButton>`, no
-  separate disclosure line per the established house pattern (the
-  component handles `rel="sponsored"`, `/legal/` covers disclosure).
-  Zero "real"/"really", one "actually" (soft cap respected), zero
-  "'s own" in the published body (one of each caught and cut across
-  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
-  clean (only the pre-existing, unrelated power-bank-post violations
-  reported). Slug: `backblaze-cloud-backup-travel-photos-video`. Topic
-  `en/travel-prep`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -373,6 +363,7 @@ sign post provenance, `docs/blog-ideas-archive-22.md` for the
 post provenance, and `docs/blog-ideas-archive-23.md` for the 2026-12-09
 Warner Bros. Studio Tour Tokyo, 2026-12-08 coin lockers, and 2026-12-10
 Osaka Little Mermaid statue post provenance, and
-`docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island and
-2026-12-11 gyudon-chain post provenance, all moved out to stay under
+`docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island,
+2026-12-11 gyudon-chain, and 2026-12-13 Backblaze post provenance, all
+moved out to stay under
 cap.

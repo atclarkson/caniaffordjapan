@@ -94,3 +94,49 @@ active provenance log.
   the pre-existing, unrelated power-bank-post violations reported).
   Slug: `yoshinoya-sukiya-matsuya-gyudon-price-comparison`. Topic
   `en/budget-food`.
+- **Gear Up Sunday, 2026-12-13: Backblaze cloud backup, researched, new
+  brand for this column.** Checked `docs/affiliates-reference.md`
+  against every existing post to find a genuinely unused brand
+  (Trafalgar, G Adventures, Backblaze, NordPass, Outschool, Reading
+  Eggs, and Coursera all came back unused; Backblaze picked as the
+  only one that's genuinely "gear" for a family that shoots travel
+  content daily, not a stretch fit). AL_Vault returned zero results,
+  no family-specific backup photo exists, written in the honest
+  researched register. Format 13 (history-led) rolled and fit without
+  a reroll: Backblaze's own Drive Stats page states its hard-drive
+  failure-rate dataset began in 2013 (annual) with quarterly uploads
+  starting 2016, a real, citable fact that resolved a real conflict
+  found in secondary sources (one WebSearch aggregation vaguely cited
+  "Q1 2015" for quarterly reporting; the company's own page doesn't
+  support that date, so the official wording was used and the
+  secondary claim dropped rather than split the difference). Pricing
+  ($99/year, unlimited, per computer) confirmed directly from
+  Backblaze's own pricing page via a web-fetch agent; the commonly
+  cited $9/month and $189/2-year figures could not be confirmed on
+  that same page (JS-rendered toggle) and are flagged as uncertain in
+  the post rather than stated as fact. Added a genuine restore-options
+  section (free ZIP download capped at 500GB/7 days, a mailed 8TB USB
+  drive for $279, refundable within 30 days) found via follow-up
+  research, directly relevant to the post's own "stranded abroad"
+  argument. Rolled length tier 6 (1,600-2,000 words); the material
+  honestly supports a single-product gear post with one real
+  historical hook, not a deep-dive, landed at 647 words after two
+  genuine additions (the restore-options section, the spare-hard-
+  drive-isn't-enough argument) rather than invented to hit the tier,
+  documented here per the length-tier honesty rule same as several
+  prior posts. Cover: no AL_Vault or Wikimedia photo of Backblaze
+  itself exists (checked both, confirmed by a web-fetch agent),
+  used a real, properly licensed Wikimedia Commons photo of a generic
+  external-drive-to-laptop backup setup instead, honestly captioned as
+  illustrative of local backup rather than implied to be Backblaze's
+  own product, consistent with CLAUDE.md's "illustrate rather than
+  narrate" allowance. Affiliate link: Backblaze's real tracked link
+  from `docs/affiliates-reference.md` via `<AffiliateButton>`, no
+  separate disclosure line per the established house pattern (the
+  component handles `rel="sponsored"`, `/legal/` covers disclosure).
+  Zero "real"/"really", one "actually" (soft cap respected), zero
+  "'s own" in the published body (one of each caught and cut across
+  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
+  clean (only the pre-existing, unrelated power-bank-post violations
+  reported). Slug: `backblaze-cloud-backup-travel-photos-video`. Topic
+  `en/travel-prep`.
