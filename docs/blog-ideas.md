@@ -96,6 +96,30 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Events scout, 2026-12-20: Lord of the Rings 25th Anniversary
+  Pop-Up Store, Tennoji Mio, Osaka, researched, no family visit.**
+  First post from the new weekly events-scout routine (owner request:
+  regularly check for upcoming Japan events and write a post when
+  something good turns up). Full search/sourcing detail lives in
+  `docs/events-scout.md`'s own log, not repeated here: verified via
+  the organizer's press release (Shochiku, under a Warner Bros.
+  Consumer Products license), cross-checked a source conflict on
+  which city's dates belonged to which venue rather than picking one
+  silently, visually confirmed both images (the official key visual
+  as cover, a pre-opening store rendering as a body figure, captioned
+  honestly as a rendering not a photo) before using either. Format 2
+  (free-vs-paid split: admission free, merchandise isn't) fit
+  directly, no reroll needed. Rolled length tier 4 (1,000-1,300
+  words), landed at 761 after genuinely exhausting the verifiable
+  material, no confirmed merchandise prices exist in any source, the
+  press materials show the product lineup only as images; documented
+  short rather than padded with speculation. No affiliate link: a
+  free walk-in pop-up store, nothing bookable. Zero crutch words
+  (real/really, actually/genuinely, 's own all at zero, several
+  caught and cut across drafts). `pnpm build` (261 pages), `pnpm
+  check` (0 errors, 2 pre-existing hints), `node scripts/house.mjs`
+  all clean. Topic `en/osaka`. Slug: `lord-of-the-rings-25th-pop-up-
+  store-osaka`.
 - **Day Trip Saturday, 2026-12-19: Fushimi Inari Shrine plus a bundled
   Kiyomizu-dera/Kinkaku-ji/Arashiyama day tour, researched, no family
   visit.** Checked AL_Vault first per the honesty rule: zero results

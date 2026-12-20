@@ -117,5 +117,18 @@ is still useful by the time someone reads it.
   city's dates belonged to which venue (pairing Tennoji Mio's address
   with Shibuya's November 27-December 13 run), the Japanese-language
   original and a second English source agree the Osaka/Tennoji Mio run
-  is December 18-January 4, used that. See `docs/blog-ideas.md` for
-  this post's full provenance entry.
+  is December 18-January 4, used that. Visually confirmed the official
+  key visual image (used as cover) and a pre-opening store-layout
+  rendering (used as a body figure, captioned honestly as a rendering,
+  not a real photo of the finished space) by downloading and viewing
+  both directly, not just trusting the press release's own labels.
+  Published as `lord-of-the-rings-25th-pop-up-store-osaka.mdx`, format
+  2 (free-vs-paid split), topic `en/osaka`. Rolled length tier 4
+  (1,000-1,300 words), landed at 761 after genuinely exhausting the
+  verifiable material (no confirmed merchandise prices exist anywhere,
+  the press materials show the product lineup only as images),
+  documented short rather than padded with speculation. No affiliate
+  link: free walk-in store, nothing bookable. `pnpm build` (261
+  pages), `pnpm check` (0 errors, 2 pre-existing hints), `node
+  scripts/house.mjs` clean. See `docs/blog-ideas.md` for this post's
+  own provenance entry too.
