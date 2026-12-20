@@ -78,12 +78,10 @@ lives in `docs/weekly-calendar.md`, read it before writing today's post. Quick r
 personally stayed, booked, or visited the thing to write about it, and you
 do not need to disclaim that you haven't, but you may never write as if you
 have.** No "we stayed here," "we did this," or an invented personal
-anecdote, that's a lie, not a style choice. Write in the honest
-researched-recommendation register instead, same "never invent a fact"
-standard the site has always held, just without the first-person visit. A
-real family visit always beats a researched one, check `src/data/posts/en/`
-and AL_Vault first and use it when genuinely there. Full rule and examples
-in `docs/weekly-calendar.md`.
+anecdote, that's a lie, not a style choice. A real family visit always
+beats a researched one, check `src/data/posts/en/` and AL_Vault first and
+use it when genuinely there. Full rule and examples in
+`docs/weekly-calendar.md`.
 
 ## Saturday site audit
 
@@ -93,6 +91,17 @@ search by answering traveler questions about Japan honestly; scope and
 process live in `docs/site-audit.md`, read it first. Same autonomy and
 build/check/lint discipline as a daily post, extended to legal/business
 facts only the site owner can confirm.
+
+## Events scout
+
+A third, separate weekly routine (own trigger), alongside the daily
+post and the Saturday audit, not instead of either. Goal: write a post
+when a genuinely interesting upcoming event in a major Japanese city
+turns up, sourced from the event's own promoter/organizer; scope,
+process, and an important access-reality caveat live in
+`docs/events-scout.md`, read it first. Same autonomy and build/check/
+lint discipline as a daily post; skip publishing, plainly, rather than
+force a thin post on a mediocre week.
 
 ## Length
 
@@ -171,20 +180,15 @@ the same "what does X actually cost" template with the city name swapped.
   "actually" to signal surprise. Before drafting a title, skim the last 2
   or 3 published posts, if either word shows up in one of them, don't use
   it in this one's title.
-- **"Real"/"really" do not belong in post copy, full stop** (owner's
-  repeated 2026-11-16 correction after "a real stay," "real pricing"
-  showed up repeatedly). Every post is real by default, the word adds
-  nothing and reads as trying to convince the reader. Say the fact
-  without it ("current pricing," not "real pricing"). No soft version
-  like "actually"/"genuinely" above, any use gets rewritten pre-publish.
-  Same problem, 2026-11-24, wider than sourcing: cut "own" by default
-  everywhere; keep it only when it marks a real switch in whose thing it
-  is ("your trip... our own trips" earns it; a plain mention doesn't).
-  **2026-11-28: a capitalized "Real" in a title slipped past manual
-  review** (case-sensitive `grep`), so `house.mjs` now hard-fails on
-  `real`/`really`/`'s own` in post `.mdx`, case-insensitive (`.mdx`
-  wasn't even scanned before this fix). Backlog grandfathered in
-  `scripts/real-debt-2026-11-28.json`; new posts aren't.
+- **"Real"/"really" do not belong in post copy, full stop.** Every post
+  is real by default, the word adds nothing and reads as trying to
+  convince the reader. Say the fact without it ("current pricing," not
+  "real pricing"). No soft version like "actually"/"genuinely" above,
+  any use gets rewritten pre-publish. Same for "own": cut it by
+  default everywhere, keep it only when it marks a real switch in
+  whose thing it is ("your trip... our own trips" earns it; a plain
+  mention doesn't). `house.mjs` hard-fails on `real`/`really`/`'s own`
+  in post `.mdx`, case-insensitive, true zero tolerance.
 - File: `src/data/posts/en/<kebab-case-slug>.mdx` if the post uses
   `<AffiliateBox>`, otherwise plain `.md` is fine.
 - Frontmatter (see `src/content.config.ts` for the exact schema):
@@ -243,11 +247,9 @@ closest just because it's familiar; pick whatever topic describes the
 post best, the way `teamlab` and `towers-observation-decks` exist
 instead of folding every teamLab or tower post under `tokyo`. A specific
 attraction type, or a place outside Tokyo/Osaka likely to get more
-posts, gets a new topic JSON file (`kyoto` exists for
-`nintendo-museum-uji` rather than folding into `day-trips`). Reuse
-`tokyo`/`osaka` only for posts that are genuinely just "a thing in that
-city." Fields: `name`, `description`, `accent` (`coral`/`reef`/`ink`),
-`order` (fits its rough position, not always appended last).
+posts, gets a new topic JSON file. Reuse `tokyo`/`osaka` only for posts
+that are genuinely just "a thing in that city." Fields: `name`,
+`description`, `accent` (`coral`/`reef`/`ink`), `order`.
 
 ## Affiliate links
 
@@ -322,8 +324,7 @@ partner IDs there without the site owner's say so.
   so they apply on top of a plain `AffiliateBox`/`BookingWidgets` Klook
   link too, not only posts using `klookRedirect` for a specific
   activity. Say plainly when an activity isn't on the 1% list, but
-  still note the general tiers apply once the cart clears $50 (the gap
-  a 2026-09-12 post first got wrong before being corrected).
+  still note the general tiers apply once the cart clears $50.
   This does not extend to posts with no Klook link at all (an eSIM
   comparison, a restaurant bill, an arcade write-up), don't force one
   in where there's nothing to book through Klook in the first place.
@@ -341,22 +342,23 @@ partner IDs there without the site owner's say so.
 
 ## Images
 
-- **Second photo source, now cataloged (2026-11-14, indexed 2026-12-02):**
-  Drive's "Japan Photos" folder (id `1mZj9xudkm5ixBq668t7QlZf_YK3VX3DR`),
-  alongside AL_Vault, 341 real visits/moments, most not in AL_Vault at
-  all (check both before saying a topic has no photo). A daily scheduled
-  task keeps `Japan Photos Index.csv` (in that same folder) current with
-  one row per file: real EXIF-derived title/description, GPS, datetime,
-  `caption_status`. Search that CSV by folder/title instead of
-  re-deriving EXIF by hand. To use one: `download_file_content` the
-  file, `convert <src> -quality 90 <dest>.jpg` (PIL is broken here, use
-  ImageMagick), cover goes in `src/assets/covers/`, body goes in
-  `public/reference/<name>.jpg` referenced as `/reference/<name>.jpg`
-  (Drive view links aren't public-hotlinkable). No `photoCredits` needed,
-  it's a family photo same as AL_Vault; no `mark_photo_used` either,
-  just note the filename/file_id used in blog-ideas.md so a later post
-  doesn't reuse it. Also a real source of untapped story ideas: scan the
-  index's folder names against existing post topics for genuine gaps.
+- **Second photo source:** Drive's "Japan Photos" folder (id
+  `1mZj9xudkm5ixBq668t7QlZf_YK3VX3DR`), alongside AL_Vault, 341 real
+  visits/moments, most not in AL_Vault (check both before saying a
+  topic has no photo). `Japan Photos Index.csv` in that folder holds
+  one row per file with EXIF-derived title/description, GPS, datetime;
+  search it by folder/title instead of re-deriving EXIF by hand. **Its
+  caption describes what's visible, not confirmed to be where it's
+  claimed, verify GPS against the real place before treating a folder
+  as a genuine visit there** (2026-12-18 lesson: a "greenhouse" caption
+  turned out to be a teamLab installation). To use one:
+  `download_file_content`, `convert <src> -quality 90 <dest>.jpg` (PIL
+  is broken here, use ImageMagick), cover in `src/assets/covers/`, body
+  in `public/reference/<name>.jpg` referenced as `/reference/<name>.jpg`
+  (Drive view links aren't public-hotlinkable). No `photoCredits`
+  needed, it's a family photo same as AL_Vault; no `mark_photo_used`
+  either, just note the filename/file_id in blog-ideas.md so a later
+  post doesn't reuse it.
 - Cover (required, must be a local file for Astro's image optimizer):
   ```
   curl -sS -o src/assets/covers/<slug>.jpg "<vault large_url>"
@@ -366,20 +368,18 @@ partner IDs there without the site owner's say so.
 - In body, gallery photos can stay remote (vault CDN, or a booking
   site's own CDN, e.g. Klook's `res.klook.com`), no download needed.
 - For a researched no-visit-required post with no AL_Vault photo (see
-  "Weekly calendar"), prefer Wikimedia Commons first, same process as
-  `ds-lite-mod-workshop-pixel-lab-akihabara.mdx` (Special:FilePath works
-  when `action=query` rate-limits; if both 429, retry on a real delay
+  "Weekly calendar"), prefer Wikimedia Commons first (Special:FilePath
+  works when `action=query` rate-limits; if both 429, retry on a delay
   loop for several minutes rather than giving up after one or two
   tries). A hotel's, operator's, or booking site's own marketing photo
   (a Klook listing's `Image URL` column, see "Affiliate links") is a
   fine fallback when Commons has nothing; download it the same way as
   any other cover. Commons photos go in `photoCredits` (see above); a
   booking-site photo gets a short honest caption.
-- **2026-12-02, owner feedback:** too many posts run cover-plus-one (44
-  of 181 had zero body figures, 55 exactly one). Pull every relevant
-  real photo available before calling a post done: more than one
-  AL_Vault shot per visit, both a Klook row's `Image URL 1` and `2`.
-  Two-plus body images is the new floor when material supports it.
+- Pull every relevant real photo available before calling a post done,
+  don't run cover-plus-one: more than one AL_Vault shot per visit, both
+  a Klook row's `Image URL 1` and `2`. Two-plus body images is the
+  floor when material supports it.
 
 ## Style
 
