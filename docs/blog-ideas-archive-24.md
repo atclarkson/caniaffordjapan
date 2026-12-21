@@ -140,3 +140,43 @@ active provenance log.
   clean (only the pre-existing, unrelated power-bank-post violations
   reported). Slug: `backblaze-cloud-backup-travel-photos-video`. Topic
   `en/travel-prep`.
+- **Stay Spotlight, 2026-12-14: Toyoko Inn vs. Dormy Inn, researched,
+  new topic for this column.** AL_Vault returned zero results for both
+  chains, no family stay exists, written in the honest no-visit
+  register. Checked the 8 existing Stay Spotlight posts first, no
+  budget business-hotel chain covered yet (all prior posts were either
+  boutique/themed hotels or a single ryokan). Format 11 (time/season
+  anchored, implies a specific first-person day) rolled first, didn't
+  fit a no-visit post, rerolled per CLAUDE.md's allowance to format 10
+  (budget-tier framing), a direct fit for comparing two chains.
+  Pricing turned out too unreliable to use as the comparison's spine:
+  WebSearch results for both chains came back in mixed currencies
+  (USD, GBP, SGD) from secondhand booking-site snapshots, no clean
+  yen figure for either confirmed directly from an official source, so
+  the post leans on verified amenity facts instead (Dormy Inn's onsen
+  bath and free "Yonaki Soba" late-night ramen, Toyoko Inn's free
+  breakfast and club-card program: 5% member discount, stay-10-get-1-
+  free) rather than assert a shaky price delta. Checked a secondary
+  claim that some Dormy Inn branches skip the onsen entirely before
+  using it; WebSearch only confirmed that individual room types and
+  bath-mineral-content vary property to property, not that whole
+  branches lack a bath, so the post's wording was scoped to match
+  exactly what was confirmed rather than the broader original claim.
+  Cover and two body photos: no AL_Vault or booking-site photo needed,
+  found three real, on-topic Wikimedia Commons photos on the first
+  search (a Toyoko Inn Kamata storefront, a Dormy Inn Ikebukuro
+  storefront, and an actual photo of Dormy Inn's Yonaki Soba dish),
+  all visually verified before use, not just trusted from metadata.
+  No specific-property affiliate link since this compares two whole
+  chains, not one bookable property; used a general `<AffiliateBox>`
+  query covering both names instead of forcing a single-property link.
+  Rolled length tier 2 (600-800 words), landed 633 after one genuine
+  addition (the bath-variation caveat) past the initial draft. Zero
+  "real"/"really", one "actually" (soft cap respected), zero "'s own"
+  in the published body (several of each caught and cut across
+  drafts, including two "'s own" instances added during the same
+  length-expanding edit that introduced the bath-variation caveat,
+  both cut at final review). `pnpm build`, `pnpm check`, `node
+  scripts/house.mjs` all clean (only the pre-existing, unrelated
+  power-bank-post violations reported). Slug: `toyoko-inn-vs-dormy-
+  inn-budget-hotel-chains`. Topic `en/hotels-stays`.
