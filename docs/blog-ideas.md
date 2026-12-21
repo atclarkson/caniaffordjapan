@@ -96,6 +96,29 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Events scout, 2026-12-21: Sapporo Snow Festival 2027, researched,
+  no family visit, new location for the site.** Full search/sourcing
+  detail lives in `docs/events-scout.md`'s own log, not repeated here:
+  verified directly against the organizer's site (snowfes.com),
+  caught and corrected my own first-pass summary of the 1950 founding
+  (junior AND senior high school students, not just high schoolers),
+  flagged a real source disagreement on Otaru's overlapping festival
+  dates rather than picking one silently. No Hokkaido topic file
+  existed at all, created `src/data/topics/en/hokkaido.json` (order
+  20, reef accent) rather than force this into an unrelated topic.
+  Format 3 (question title) fit directly, no reroll needed. Rolled
+  length tier 4 (1,000-1,300 words), landed at 761 after two genuine
+  expansion passes, documented short rather than padded: a once-a-year
+  free festival has a fairly narrow set of verifiable facts once
+  admission/dates/access are covered. Cover: real CC BY-SA 3.0
+  Wikimedia Commons photo of Odori Park at night, visually confirmed,
+  `photoCredits` added. General `<AffiliateBox>` (Sapporo search),
+  no specific bookable product exists since admission is free. Zero
+  crutch words (real/really, actually/genuinely, 's own all at zero,
+  many caught and cut across drafts, this one needed more fixes than
+  usual). `pnpm build` (265 pages), `pnpm check` (0 errors, 2
+  pre-existing hints), `node scripts/house.mjs` all clean. Topic
+  `en/hokkaido`. Slug: `sapporo-snow-festival-2027-worth-it`.
 - **Gear Up Sunday, 2026-12-20: Reading Eggs, researched, new topic
   for this column.** Checked `docs/affiliates-reference.md`'s full
   brand list against the corpus for a genuinely unused one: NordPass

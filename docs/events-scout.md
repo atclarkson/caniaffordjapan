@@ -132,3 +132,37 @@ is still useful by the time someone reads it.
   pages), `pnpm check` (0 errors, 2 pre-existing hints), `node
   scripts/house.mjs` clean. See `docs/blog-ideas.md` for this post's
   own provenance entry too.
+- **2026-12-21, second firing.** Searched across all nine listed
+  cities; the strongest finds were in Sapporo and Fukuoka. Picked the
+  Sapporo Snow Festival (February 4-11, 2027, Odori/Susukino/Tsudome)
+  over a handful of smaller Tokyo/Osaka pop-up stores (an IYN handmade
+  craft pop-up, a Charles Fazzino 3D art exhibition, an illustrator's
+  solo tour) since it's a major, well-documented, free, family-
+  relevant event with real runway (6+ weeks out) rather than a thin
+  single-city store. Verified directly against the organizer's own
+  site (snowfes.com): dates, free admission at all three venues
+  (confirmed via the FAQ page directly, not assumed), Tsudome hours
+  (10:00-16:00) and access, the 1950 founding story (corrected my own
+  first-pass summary, which said "high school students," the official
+  text says junior AND senior high school students), and the
+  International Snow Sculpture Contest's 1974 start. One real
+  source disagreement found and flagged rather than resolved
+  silently: Otaru's Snow Light Path festival (running alongside it)
+  has two different end dates across sources, stated the safe overlap
+  window instead of picking one. No topic file existed for Hokkaido
+  at all, created `src/data/topics/en/hokkaido.json` (order 20, reef
+  accent) rather than force it into an unrelated existing topic.
+  Format 3 (question title, build to verdict) fit directly, no reroll
+  needed. Rolled length tier 4 (1,000-1,300 words), landed at 761
+  after two genuine expansion passes (the sculpture-contest/tropical-
+  country-teams detail, the Otaru cross-event section), documented
+  short rather than invented further; this is a one-week-a-year event
+  with a fairly narrow set of verifiable facts once admission/dates/
+  access are covered, not a venue with endless angles. Cover: a real
+  CC BY-SA 3.0 Wikimedia Commons photo of Odori Park lit up at night
+  from the Sapporo TV Tower, visually confirmed before use,
+  `photoCredits` added. General `<AffiliateBox query="Sapporo Snow
+  Festival Japan">` since no specific bookable festival product exists
+  (admission is free), a general-city-search fallback rather than a
+  forced unrelated link. See `docs/blog-ideas.md` for this post's own
+  provenance entry too.
