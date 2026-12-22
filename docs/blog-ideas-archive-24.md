@@ -180,3 +180,44 @@ active provenance log.
   scripts/house.mjs` all clean (only the pre-existing, unrelated
   power-bank-post violations reported). Slug: `toyoko-inn-vs-dormy-
   inn-budget-hotel-chains`. Topic `en/hotels-stays`.
+- **Quick Tip Tuesday, 2026-12-15: where to find a trash can in Japan,
+  researched, new topic for this column.** Checked the 7 existing
+  Quick Tip Tuesday posts first (ATM/cash, plug adapters, medication,
+  packing cubes, power bank watt-hours, takkyubin, coin lockers), none
+  touched trash-bin scarcity. AL_Vault returned zero results, no
+  family-specific angle exists, written in the honest no-visit
+  register. Format 8 (itemized breakdown) rolled and fit directly: a
+  ranked numbered list of where bins still reliably exist (vending
+  machines, convenience stores, stations, hotels), no reroll needed.
+  Historical hook (the 1995 Tokyo subway sarin attack leading to
+  station bin removals) checked against two sources that disagree on
+  a specific detail: Metropolis says a nerve-gas canister was hidden
+  inside a trash can, Tokyo Weekender says that's unconfirmed and only
+  the removal-afterward part is solid; stated the disagreement plainly
+  in the post rather than picking the more dramatic version. Added two
+  genuine sections past the initial draft to responsibly approach the
+  rolled tier: real sorting-rule complexity (PET bottles needing caps/
+  labels removed, burnable vs. non-burnable splits varying by
+  municipality, Furano's 14-category system) and a current-events
+  section found via follow-up research: Shibuya's June 2026 on-the-
+  spot littering fines (2,000 yen) and a 2026 policy reversal
+  reinstalling bins near its station after removing them around 2013,
+  plus a cited government survey finding bin scarcity the single
+  most-complained-about inconvenience among ~4,000 surveyed foreign
+  visitors (20%+). Rolled length tier 4 (1,000-1,300 words); landed at
+  884 after those two additions, documented short rather than padded
+  further once the honestly available material was used. Cover:
+  Wikimedia Commons, a real Tokyo station vending machine photo found
+  via its "Vending machines in Japan" category after two broader
+  keyword searches returned no Japan-specific results (one hit a
+  temporary Commons search outage, confirmed as transient and not
+  retried against the same query). No affiliate link: nothing about
+  finding a trash can is genuinely bookable through Klook/GYG/Expedia/
+  telecom, the explicit no-affiliate carve-out in CLAUDE.md's
+  Affiliate links section, same category as the medication and gyudon
+  posts. Zero "real"/"really", zero "actually"/"genuinely", zero
+  "'s own" in the published body (one of each caught and cut across
+  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
+  clean (only the pre-existing, unrelated power-bank-post violations
+  reported). Slug: `japan-trash-can-scarcity-where-to-find-one`. Topic
+  `en/travel-prep`.

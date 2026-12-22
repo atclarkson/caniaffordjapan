@@ -31,8 +31,10 @@ MariCar) posts. No family visit to JAPANKART in AL_Vault, researched/
 no-visit register. Owner wants an article added in the future, no rush.
 Natural angle: JAPANKART vs. Street Kart, Tokyo tours only now that
 Osaka's closed, current pricing/routes/license requirement from
-japankart.com. Likely Klook Wednesday if they have a Klook listing
-(check first), otherwise Quick Tip Tuesday or a standalone pick.
+japankart.com. **Confirmed 2026-12-22: they have a Klook listing**
+(activity 13560, "Official Japan Go-Kart in Tokyo Bay & Ginza/Akihabara
+by JAPANKART"), so this is a Klook Wednesday pick, not Quick Tip
+Tuesday. Still queued, no rush per owner.
 
 **2026-12-17, Japan Photos Drive-catalog sweep (owner: stop flagging the
 OAuth issue, start actually using the catalog for posts, not just
@@ -96,6 +98,39 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Quick Tip Tuesday, 2026-12-22: escalator etiquette, which side to
+  stand, researched, no family visit required.** JAPANKART idea (queued
+  2026-12-18) checked first and set aside for Klook Wednesday instead:
+  it does have a Klook listing (activity 13560, "Official Japan Go-Kart
+  in Tokyo Bay & Ginza/Akihabara by JAPANKART"), which per that entry's
+  own note means it fits Wednesday's column better than today's. Picked
+  escalator stand-side instead, a genuine gap (no post touches it).
+  Regional split confirmed from multiple sources: Tokyo stands left
+  (no official origin, informal habit, loosely linked to left-side
+  vehicle traffic, a samurai-sword theory is unsourced forum folklore
+  only, not repeated as fact), Osaka stands right (traced to a 1967
+  Hankyu Umeda Station announcement, stopped in 1998 but the habit
+  stuck), Kyoto splits by train line (JR/subway lean left, Hankyu/
+  Keihan/Kintetsu lean right). Added international context (London
+  Underground right since 1911, Hong Kong left) to support the length
+  roll honestly rather than padding. Safety-ordinance material (Saitama
+  2021, Nagoya 2023, both no-penalty "stand still" rules, 1,550 Japan-
+  wide escalator injuries 2018-2019 per government count) sourced from
+  Japan Times, SoraNews24, elevatorworld.com, and others, cross-checked
+  across several outlets rather than one. Wikimedia Commons API was
+  rate-limited ("too busy") for over 15 minutes across several retries,
+  genuinely exhausted the retry-on-delay allowance in CLAUDE.md's
+  Images section rather than giving up after one try; used a real
+  AL_Vault Tokyo escalator-panel photo (uuid `6db5707d-...`, already
+  used once in the `suica-pasmo-icoca-ic-card-japan` post, reuse across
+  posts is fine per the tool) as the cover instead, captioned honestly
+  for what it actually shows (a safety-sign closeup with riders visible
+  in the mirror reflection), not oversold as a stand-side illustration.
+  Format 2 (free-vs-paid split) rolled first and didn't fit, no money
+  changes hands on an escalator, rerolled to format 14 (direct
+  address), documented here per the one-reroll allowance. Length tier 4
+  rolled, landed 1,016 words. No affiliate link, nothing on the page is
+  bookable, same bucket as the trash-can and coin-locker posts.
 - **Stay Spotlight, 2026-12-21: Henn na Hotel Tokyo Asakusabashi,
   researched, no family visit, new brand for this column.** AL_Vault
   checked first (hotel room/ryokan text search), only Japan-relevant
@@ -331,47 +366,6 @@ real fix is worked out.
   check` (0 errors, 2 pre-existing hints), and `pnpm build` (258 pages)
   all clean. Cross-links to `osaka-aquarium-kaiyukan-tempozan-harbor-
   village-cost`. Slug: `art-aquarium-museum-ginza-goldfish-closing`.
-- **Quick Tip Tuesday, 2026-12-15: where to find a trash can in Japan,
-  researched, new topic for this column.** Checked the 7 existing
-  Quick Tip Tuesday posts first (ATM/cash, plug adapters, medication,
-  packing cubes, power bank watt-hours, takkyubin, coin lockers), none
-  touched trash-bin scarcity. AL_Vault returned zero results, no
-  family-specific angle exists, written in the honest no-visit
-  register. Format 8 (itemized breakdown) rolled and fit directly: a
-  ranked numbered list of where bins still reliably exist (vending
-  machines, convenience stores, stations, hotels), no reroll needed.
-  Historical hook (the 1995 Tokyo subway sarin attack leading to
-  station bin removals) checked against two sources that disagree on
-  a specific detail: Metropolis says a nerve-gas canister was hidden
-  inside a trash can, Tokyo Weekender says that's unconfirmed and only
-  the removal-afterward part is solid; stated the disagreement plainly
-  in the post rather than picking the more dramatic version. Added two
-  genuine sections past the initial draft to responsibly approach the
-  rolled tier: real sorting-rule complexity (PET bottles needing caps/
-  labels removed, burnable vs. non-burnable splits varying by
-  municipality, Furano's 14-category system) and a current-events
-  section found via follow-up research: Shibuya's June 2026 on-the-
-  spot littering fines (2,000 yen) and a 2026 policy reversal
-  reinstalling bins near its station after removing them around 2013,
-  plus a cited government survey finding bin scarcity the single
-  most-complained-about inconvenience among ~4,000 surveyed foreign
-  visitors (20%+). Rolled length tier 4 (1,000-1,300 words); landed at
-  884 after those two additions, documented short rather than padded
-  further once the honestly available material was used. Cover:
-  Wikimedia Commons, a real Tokyo station vending machine photo found
-  via its "Vending machines in Japan" category after two broader
-  keyword searches returned no Japan-specific results (one hit a
-  temporary Commons search outage, confirmed as transient and not
-  retried against the same query). No affiliate link: nothing about
-  finding a trash can is genuinely bookable through Klook/GYG/Expedia/
-  telecom, the explicit no-affiliate carve-out in CLAUDE.md's
-  Affiliate links section, same category as the medication and gyudon
-  posts. Zero "real"/"really", zero "actually"/"genuinely", zero
-  "'s own" in the published body (one of each caught and cut across
-  drafts). `pnpm build`, `pnpm check`, `node scripts/house.mjs` all
-  clean (only the pre-existing, unrelated power-bank-post violations
-  reported). Slug: `japan-trash-can-scarcity-where-to-find-one`. Topic
-  `en/travel-prep`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -387,6 +381,6 @@ post provenance, and `docs/blog-ideas-archive-23.md` for the 2026-12-09
 Warner Bros. Studio Tour Tokyo, 2026-12-08 coin lockers, and 2026-12-10
 Osaka Little Mermaid statue post provenance, and
 `docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island,
-2026-12-11 gyudon-chain, 2026-12-13 Backblaze, and 2026-12-14 Toyoko
-Inn vs. Dormy Inn post provenance, all moved out to stay under
-cap.
+2026-12-11 gyudon-chain, 2026-12-13 Backblaze, 2026-12-14 Toyoko
+Inn vs. Dormy Inn, and 2026-12-15 trash-can post provenance, all moved
+out to stay under cap.
