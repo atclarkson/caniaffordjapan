@@ -23,19 +23,6 @@ need provenance on a post published before 2026-10-07 (02:00 UTC).
 
 ## Ideas
 
-**2026-12-18, JAPANKART (owner request).** JAPANKART emailed about their
-Osaka branch closing (Nov 30, 2026), flagging a broken link on a
-different site (adamandlinds.com, not this one). This site has no
-JAPANKART mention at all, only two unrelated Street Kart (formerly
-MariCar) posts. No family visit to JAPANKART in AL_Vault, researched/
-no-visit register. Owner wants an article added in the future, no rush.
-Natural angle: JAPANKART vs. Street Kart, Tokyo tours only now that
-Osaka's closed, current pricing/routes/license requirement from
-japankart.com. **Confirmed 2026-12-22: they have a Klook listing**
-(activity 13560, "Official Japan Go-Kart in Tokyo Bay & Ginza/Akihabara
-by JAPANKART"), so this is a Klook Wednesday pick, not Quick Tip
-Tuesday. Still queued, no rush per owner.
-
 **2026-12-17, Japan Photos Drive-catalog sweep (owner: stop flagging the
 OAuth issue, start actually using the catalog for posts, not just
 AL_Vault).** Cross-referenced all 341 folders in the Drive "Japan Photos"
@@ -98,6 +85,41 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Klook Wednesday, 2026-12-23: JAPANKART Tokyo Bay/Ginza/Akihabara
+  go-kart tour, researched, no family visit.** The queued 2026-12-18
+  owner-request idea, confirmed Wednesday-appropriate on 2026-12-22
+  (has a Klook listing, activity 13560). Both JAPANKART's official
+  site (japankart.com, bot-check interstitial) and the Klook listing
+  page itself (403) blocked direct fetch; worked around it with
+  WebSearch plus a LiveJapan mirror of the same Klook listing, which
+  loaded cleanly. **Could not verify the Osaka-branch-closing detail
+  from the owner's original email**: general web search turned up
+  nothing, and Klook/Headout/Rakuten all still list an active
+  JAPANKART Osaka Castle location (activity 119916) as of this check,
+  which contradicts rather than confirms a closure. Left the Osaka
+  closure claim out of the post entirely rather than publish something
+  unverifiable and apparently contradicted; the post covers only the
+  Tokyo route, which is independently confirmed and bookable. Pricing
+  genuinely varies by platform/date (7,000 yen per LiveJapan, ~$55.60
+  per Klook's own snippet, roughly $45-65 overall), stated as a range
+  rather than one invented number, same honest-uncertainty pattern as
+  the Reading Eggs/NordPass call. License requirement (valid Japanese
+  license, 1949 Geneva IDP, or SOFA license, no refund without one)
+  confirmed from two independent listings. Added a short section
+  explicitly distinguishing this from the site's two existing Street
+  Kart posts (different operator, different route, not a duplicate
+  topic). Cover and one body image: real JAPANKART promotional photos
+  found via a LiveJapan page mirroring the Klook listing (hosted on
+  Klook's own res.klook.com CDN), both visually confirmed via the Read
+  tool before use, not trusted from filename/context alone, same
+  discipline as the Commons-verification lesson. No photoCredits block
+  (non-CC booking-site photo, per Images section). Format 2 (free-vs-
+  paid split) rolled first and didn't fit, nothing here is free,
+  rerolled to format 8 (itemized breakdown), fit well. Length tier 1
+  rolled, landed 525 words, genuinely short material (one activity, one
+  operator) rather than padded. Real Klook affiliate link via
+  `klookRedirect` to the specific activity page, `<KlookCodeBox>`
+  included. Topic `en/tokyo`, matching the existing Street Kart posts.
 - **Quick Tip Tuesday, 2026-12-22: escalator etiquette, which side to
   stand, researched, no family visit required.** JAPANKART idea (queued
   2026-12-18) checked first and set aside for Klook Wednesday instead:
@@ -131,6 +153,11 @@ real fix is worked out.
   address), documented here per the one-reroll allowance. Length tier 4
   rolled, landed 1,016 words. No affiliate link, nothing on the page is
   bookable, same bucket as the trash-can and coin-locker posts.
+  **Owner correction, 2026-12-23:** the closing verdict wrongly implied
+  the family blocks the whole escalator with three kids in tow. Owner
+  was understandably upset, they line up single file and follow local
+  custom. Fixed that line and the kids-advice section to say so
+  plainly, rebuilt/checked clean, pushed same day.
 - **Stay Spotlight, 2026-12-21: Henn na Hotel Tokyo Asakusabashi,
   researched, no family visit, new brand for this column.** AL_Vault
   checked first (hotel room/ryokan text search), only Japan-relevant
@@ -327,45 +354,6 @@ real fix is worked out.
   check` (0 errors, 2 pre-existing hints), and `pnpm build` (259 pages)
   all clean. Topic `en/budget-food`. Slug: `tsukishima-monja-street-
   kids-family`.
-- **Klook Wednesday, 2026-12-16: Art Aquarium Museum GINZA, goldfish-as-
-  living-art installation inside Ginza Mitsukoshi, head-to-head against
-  the already-published Kaiyukan post.** AL_Vault returned zero results,
-  no family visit, written in the honest no-visit register. Checked the
-  museum's own official site (artaquarium.jp) directly for pricing (2,500
-  yen web / 2,700 yen same-day adult, 2,200 yen student, two under-
-  elementary children free per paying adult) and hours (10:00-19:00, last
-  entry 18:00). Verified a significant finding while fact-checking: the
-  Ginza location is entering its finale, with a closing exhibition
-  ("Ginza no Kingyo Hyakka-ten") running 2026-10-02 through 2027-01-06 and
-  no confirmed continuation announced anywhere official, put this as the
-  post's opening paragraph rather than burying it, since anyone booking
-  needs to know. Real history included: SKY AQUARIUM I debuted at
-  Roppongi Hills in 2007, first permanent Nihonbashi museum opened 2020,
-  moved to Ginza Mitsukoshi May 2022. Added a genuinely researched Edo-
-  period goldfish section sourced from the National Diet Library (1502
-  arrival via Sakai, the 1748 breeding manual "Kingyo Sodategusa," the
-  1804-1830 ownership boom, and the historical "uwami" top-down bowl-
-  viewing custom that directly explains the museum's bowl-shaped tank
-  design) to responsibly reach toward the rolled tier. Format 6 rolled, no
-  reroll needed, fit the head-to-head-comparison structure directly.
-  Rolled length tier 6 (1,600-2,000 words); landed at 922 after exhausting
-  the honestly available material, documented short rather than padded.
-  Two real photos sourced via the Drive "High-earning activity" CSV export
-  for Klook activity 73977 (Klook's own activity page 403-blocked as
-  usual, same as every prior Klook post); both downloaded and visually
-  confirmed via the Read tool (not just trusted from EXIF metadata) to
-  genuinely show Art Aquarium installations: a neon-backdrop illuminated
-  spherical tank (cover) and a bowl-shaped tank with ornamental goldfish
-  (one body figure). No `photoCredits` frontmatter block, since these are
-  promotional photos with no CC license/source URL to satisfy that
-  schema's required fields (checked `src/content.config.ts`, matched the
-  no-photoCredits precedent already used for Klook/Headout-hosted images
-  elsewhere, e.g. the Ghibli Park and teamLab Fukuoka posts); captioned
-  inline "Photo via Klook's listing" instead. Zero crutch words (real/
-  really, actually/genuinely, 's own all at zero). `house.mjs`, `pnpm
-  check` (0 errors, 2 pre-existing hints), and `pnpm build` (258 pages)
-  all clean. Cross-links to `osaka-aquarium-kaiyukan-tempozan-harbor-
-  village-cost`. Slug: `art-aquarium-museum-ginza-goldfish-closing`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -382,5 +370,5 @@ Warner Bros. Studio Tour Tokyo, 2026-12-08 coin lockers, and 2026-12-10
 Osaka Little Mermaid statue post provenance, and
 `docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island,
 2026-12-11 gyudon-chain, 2026-12-13 Backblaze, 2026-12-14 Toyoko
-Inn vs. Dormy Inn, and 2026-12-15 trash-can post provenance, all moved
-out to stay under cap.
+Inn vs. Dormy Inn, 2026-12-15 trash-can, and 2026-12-16 Art Aquarium
+Museum post provenance, all moved out to stay under cap.
