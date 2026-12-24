@@ -260,3 +260,36 @@ active provenance log.
   check` (0 errors, 2 pre-existing hints), and `pnpm build` (258 pages)
   all clean. Cross-links to `osaka-aquarium-kaiyukan-tempozan-harbor-
   village-cost`. Slug: `art-aquarium-museum-ginza-goldfish-closing`.
+- **Food Friday, 2026-12-18: Tsukishima's Monja Street, real visit,
+  November 2023.** Second post sourced from the Japan Photos Drive
+  catalog, done more carefully this time after the 2026-12-17
+  retraction. Re-verified before writing, not just trusted from my own
+  prior summary or the catalog's caption: cross-checked GPS (file rows
+  for this folder cluster at 35.663, 139.781, matching Tsukishima
+  Station almost exactly) and visually confirmed two photos directly
+  (Okoge and Monjamanmaru storefronts, real readable signage, street-
+  level customers, nothing like a staged installation). Also caught and
+  corrected my own overstatement from the 2026-12-17 blog-ideas.md note:
+  the photo timestamps (20:00-20:05, five minutes) show a walk past the
+  restaurants, not a sit-down meal, no food or interior photos exist, so
+  the post is honest about that (a walk-through, not a dinner) rather
+  than claiming a meal that isn't documented. Format 12 (family-
+  logistics) rolled and fit once reframed around "is this doable with
+  young kids" rather than an unknowable "why we skipped it," no reroll
+  needed. Rolled length tier 2 (600-800 words), landed 632. Real,
+  verified detail: Okoge's name is the actual Japanese word for the
+  crispy crust monjayaki is known for scraping off the griddle,
+  confirmed via WebSearch rather than assumed. Street/shop-count figures
+  (75-85 shops) and pricing (900-1,200 yen street-level, 2,000-2,999 yen
+  sit-down set at Okoge specifically) both sourced via WebSearch,
+  presented as approximate since sources disagree. No affiliate link:
+  checked Klook/GetYourGuide for a Tsukishima-specific tour, found none,
+  noted honestly rather than forcing a generic query box. Caught and
+  fixed one real mistake in my own draft before publishing: a leftover
+  placeholder `<figure>` referencing a nonexistent image file from
+  yesterday's retracted post, copy-pasted by accident, removed before
+  build. Zero crutch words (real/really, actually/genuinely, 's own all
+  at zero, several caught and cut across drafts). `house.mjs`, `pnpm
+  check` (0 errors, 2 pre-existing hints), and `pnpm build` (259 pages)
+  all clean. Topic `en/budget-food`. Slug: `tsukishima-monja-street-
+  kids-family`.
