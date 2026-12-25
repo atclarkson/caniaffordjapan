@@ -85,6 +85,40 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Food Friday, 2026-12-25: KFC's Japan Christmas menu, researched, no
+  family visit, first post written under the new Reader-test rule.**
+  No queued idea for today; picked a timely, well-documented topic
+  (publishing on Christmas Day itself) rather than a generic food
+  comparison. AL_Vault checked first for a real family KFC-in-Japan
+  visit, none exists. Current 2026 pricing confirmed via a Japanese
+  gourmet-news article (gourmet.watch.impress.co.jp), not a tourist
+  blog's possibly-stale figures: Barbecue Chicken Combo 2,890 yen,
+  Pair pack 3,090 yen, Christmas Packs S/A/B/C 3,550-5,790 yen, Party
+  Barrel Original/Variety 5,990 yen (early-bird 5,490 yen by Dec 13,
+  already past by publish date, stated as such rather than presented
+  as current). History (1970 Nagoya store opening, Takeshi Okawara's
+  1974 "Kentucky for Christmas" campaign) cross-checked across several
+  outlets; flagged the specific foreign-customer origin anecdote as
+  company retelling, not independently verified, rather than repeated
+  as settled fact. Format 10 (budget-tier framing) rolled and fit
+  directly, no reroll. Length tier 3 rolled, landed 923 words after
+  one genuine expansion pass (why chicken instead of turkey, the
+  Christmas Eve vs. Christmas Day distinction). Cover: Wikimedia
+  Commons, a real CC0 overhead photo of actual KFC Japan Christmas
+  food boxes (Syced, "Christmas in Japan: KFC"), visually confirmed
+  before use; Commons API itself stayed rate-limited ("too busy") on
+  the search endpoint for a third straight day this week, worked
+  around it by getting a specific candidate filename from the English
+  Wikipedia "KFC in Japan" article first, then verifying that exact
+  file via the non-search `action=query&titles=` endpoint, which
+  wasn't affected by the same limit. `photoCredits` added. No
+  affiliate link: nothing about picking up a fast-food order is
+  bookable through Klook/GYG/Expedia/telecom, same no-affiliate bucket
+  as the trash-can and coin-locker posts. Read the finished draft
+  against the new CLAUDE.md "Reader test" before publishing: does a
+  traveler planning a Japan trip over Christmas get something useful
+  out of this, yes, kept it. Topic `en/budget-food`. Slug:
+  `kfc-christmas-japan-price-tiers-barrel-cost`.
 - **Throwback Thursday, 2026-12-24: the Iriya Minami Park "found it
   twice" post, PUBLISHED THEN RETRACTED same day on the owner's sharp
   correction (2026-12-25).** Wrote and shipped a post whose entire
@@ -309,46 +343,6 @@ real fix is worked out.
   check` (0 errors, 2 pre-existing hints), `node scripts/house.mjs`
   all clean. Topic `en/osaka`. Slug: `lord-of-the-rings-25th-pop-up-
   store-osaka`.
-- **Day Trip Saturday, 2026-12-19: Fushimi Inari Shrine plus a bundled
-  Kiyomizu-dera/Kinkaku-ji/Arashiyama day tour, researched, no family
-  visit.** Checked AL_Vault first per the honesty rule: zero results
-  for Fushimi Inari, Arashiyama, or Kinkakuji, and the Kyoto trip's
-  only real content (a Nov 2022 video) is the already-published Kani
-  Doraku crab post, confirming this is genuinely no-visit territory,
-  not a miss. Found a real gap: none of Kyoto's four most iconic
-  single sights (Fushimi Inari, Kiyomizu-dera, Kinkaku-ji, Arashiyama)
-  had any post at all, despite being some of the most searched Kyoto
-  topics there are. Format 7 (artifact-driven) rolled first and didn't
-  fit (no ticket/receipt exists for a free, no-visit post), rerolled
-  once to format 14 (direct address), which fit directly. Rolled
-  length tier 4 (1,000-1,300 words); landed at 958 after genuinely
-  expanding past the initial Fushimi Inari-only draft to cover the
-  other three sites with their own real facts (history, admission,
-  hours) rather than padding, close to but just under the tier floor,
-  documented rather than stretched further with invented detail.
-  Found a single real Klook day tour (activity 3208, "Fushimi
-  Inari-taisha, Arashiyama, Kiyomizudera, Kinkaku-ji Day Tour") via the
-  Drive "High-earning activity" CSV export that bundles all four sites
-  from Osaka, not already linked anywhere on the site (checked). Live
-  Klook page 403-blocked as usual, so the CSV's Jan 2026 price ($70.09)
-  is presented as "Klook's listing" with an explicit confirm-before-
-  booking caveat rather than asserted as current. Sources disagreed on
-  several facts (torii gate count, train types stopping at JR Inari,
-  Kinkaku-ji/Kiyomizu-dera admission fees across years) and each
-  disagreement is stated plainly rather than silently picking one
-  figure. Cover: Wikimedia Commons, a real CC BY-SA 4.0 photo of the
-  Fushimi Inari double-torii path (Basile Morin), visually confirmed
-  via the Read tool before use, `photoCredits` added. One Klook-hosted
-  body image (Kiyomizu-dera's stage in autumn foliage, the CSV's Image
-  URL 2), also visually confirmed before use this time, not just
-  trusted from EXIF metadata, captioned "via Klook's listing." Zero
-  crutch words (real/really, actually/genuinely, 's own all at zero,
-  several caught and cut, including the house style guide's own
-  format-14 example title template which itself contains the banned
-  word "Real" and had to be reworded around). `house.mjs`, `pnpm check`
-  (0 errors, 2 pre-existing hints), and `pnpm build` (260 pages) all
-  clean. Topic `en/kyoto`. Slug: `fushimi-inari-kyoto-day-tour-osaka-
-  cost`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -366,5 +360,5 @@ Osaka Little Mermaid statue post provenance, and
 `docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island,
 2026-12-11 gyudon-chain, 2026-12-13 Backblaze, 2026-12-14 Toyoko
 Inn vs. Dormy Inn, 2026-12-15 trash-can, 2026-12-16 Art Aquarium
-Museum, and 2026-12-18 Tsukishima Monja Street post provenance, all
-moved out to stay under cap.
+Museum, 2026-12-18 Tsukishima Monja Street, and 2026-12-19 Fushimi
+Inari day tour post provenance, all moved out to stay under cap.

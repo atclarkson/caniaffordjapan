@@ -293,3 +293,43 @@ active provenance log.
   check` (0 errors, 2 pre-existing hints), and `pnpm build` (259 pages)
   all clean. Topic `en/budget-food`. Slug: `tsukishima-monja-street-
   kids-family`.
+- **Day Trip Saturday, 2026-12-19: Fushimi Inari Shrine plus a bundled
+  Kiyomizu-dera/Kinkaku-ji/Arashiyama day tour, researched, no family
+  visit.** Checked AL_Vault first per the honesty rule: zero results
+  for Fushimi Inari, Arashiyama, or Kinkakuji, and the Kyoto trip's
+  only real content (a Nov 2022 video) is the already-published Kani
+  Doraku crab post, confirming this is genuinely no-visit territory,
+  not a miss. Found a real gap: none of Kyoto's four most iconic
+  single sights (Fushimi Inari, Kiyomizu-dera, Kinkaku-ji, Arashiyama)
+  had any post at all, despite being some of the most searched Kyoto
+  topics there are. Format 7 (artifact-driven) rolled first and didn't
+  fit (no ticket/receipt exists for a free, no-visit post), rerolled
+  once to format 14 (direct address), which fit directly. Rolled
+  length tier 4 (1,000-1,300 words); landed at 958 after genuinely
+  expanding past the initial Fushimi Inari-only draft to cover the
+  other three sites with their own real facts (history, admission,
+  hours) rather than padding, close to but just under the tier floor,
+  documented rather than stretched further with invented detail.
+  Found a single real Klook day tour (activity 3208, "Fushimi
+  Inari-taisha, Arashiyama, Kiyomizudera, Kinkaku-ji Day Tour") via the
+  Drive "High-earning activity" CSV export that bundles all four sites
+  from Osaka, not already linked anywhere on the site (checked). Live
+  Klook page 403-blocked as usual, so the CSV's Jan 2026 price ($70.09)
+  is presented as "Klook's listing" with an explicit confirm-before-
+  booking caveat rather than asserted as current. Sources disagreed on
+  several facts (torii gate count, train types stopping at JR Inari,
+  Kinkaku-ji/Kiyomizu-dera admission fees across years) and each
+  disagreement is stated plainly rather than silently picking one
+  figure. Cover: Wikimedia Commons, a real CC BY-SA 4.0 photo of the
+  Fushimi Inari double-torii path (Basile Morin), visually confirmed
+  via the Read tool before use, `photoCredits` added. One Klook-hosted
+  body image (Kiyomizu-dera's stage in autumn foliage, the CSV's Image
+  URL 2), also visually confirmed before use this time, not just
+  trusted from EXIF metadata, captioned "via Klook's listing." Zero
+  crutch words (real/really, actually/genuinely, 's own all at zero,
+  several caught and cut, including the house style guide's own
+  format-14 example title template which itself contains the banned
+  word "Real" and had to be reworded around). `house.mjs`, `pnpm check`
+  (0 errors, 2 pre-existing hints), and `pnpm build` (260 pages) all
+  clean. Topic `en/kyoto`. Slug: `fushimi-inari-kyoto-day-tour-osaka-
+  cost`.
