@@ -85,6 +85,34 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Throwback Thursday, 2026-12-24: the Iriya Minami Park "found it
+  twice" post, PUBLISHED THEN RETRACTED same day on the owner's sharp
+  correction (2026-12-25).** Wrote and shipped a post whose entire
+  subject was this site's own photo-cataloging process: cross-checking
+  one photo's GPS coordinates against an already-published post's
+  photo, narrating a mistake in how a past post was framed. No travel
+  value to a reader at all, pure behind-the-scenes content that had no
+  business being a public post rather than a provenance-log entry.
+  Owner's exact words: "WTF is this article? Why on earth would a
+  reader want to read about YOUR mistake in writing articles... dont
+  give the reader these photo meta details and bullshit." Reverted via
+  `git revert` (commit `85eebf2`, revert `252ddea`), pushed same day,
+  restoring the original `iriya-minami-park-taito-free-playground-
+  worth-it` post to its unmodified wording too (the small cross-link
+  edit made to it was part of the same mistake). **Root cause and
+  fix:** added a new `## Reader test` section to `CLAUDE.md` (right
+  before "Daily article routine," applies to every routine, not just
+  daily posts): before publishing, read the post as a stranger who
+  wants to know what something costs or is worth doing, not as whoever
+  researched it, and if a human reader has no reason to care, it isn't
+  ready. Photo-sourcing notes, corrections, and any other behind-the-
+  scenes process belong only in this file's provenance log, never in
+  a published post. The underlying GPS-match finding itself (the two
+  visits really are the same park, 5.4 meters apart) is still true and
+  still interesting as an internal note, just never should have been
+  the subject of a reader-facing article. No new post published today
+  to replace it; today's Throwback Thursday slot goes unfilled rather
+  than force a second rushed pick after this one.
 - **Klook Wednesday, 2026-12-23: JAPANKART Tokyo Bay/Ginza/Akihabara
   go-kart tour, researched, no family visit.** The queued 2026-12-18
   owner-request idea, confirmed Wednesday-appropriate on 2026-12-22
@@ -321,39 +349,6 @@ real fix is worked out.
   (0 errors, 2 pre-existing hints), and `pnpm build` (260 pages) all
   clean. Topic `en/kyoto`. Slug: `fushimi-inari-kyoto-day-tour-osaka-
   cost`.
-- **Food Friday, 2026-12-18: Tsukishima's Monja Street, real visit,
-  November 2023.** Second post sourced from the Japan Photos Drive
-  catalog, done more carefully this time after the 2026-12-17
-  retraction. Re-verified before writing, not just trusted from my own
-  prior summary or the catalog's caption: cross-checked GPS (file rows
-  for this folder cluster at 35.663, 139.781, matching Tsukishima
-  Station almost exactly) and visually confirmed two photos directly
-  (Okoge and Monjamanmaru storefronts, real readable signage, street-
-  level customers, nothing like a staged installation). Also caught and
-  corrected my own overstatement from the 2026-12-17 blog-ideas.md note:
-  the photo timestamps (20:00-20:05, five minutes) show a walk past the
-  restaurants, not a sit-down meal, no food or interior photos exist, so
-  the post is honest about that (a walk-through, not a dinner) rather
-  than claiming a meal that isn't documented. Format 12 (family-
-  logistics) rolled and fit once reframed around "is this doable with
-  young kids" rather than an unknowable "why we skipped it," no reroll
-  needed. Rolled length tier 2 (600-800 words), landed 632. Real,
-  verified detail: Okoge's name is the actual Japanese word for the
-  crispy crust monjayaki is known for scraping off the griddle,
-  confirmed via WebSearch rather than assumed. Street/shop-count figures
-  (75-85 shops) and pricing (900-1,200 yen street-level, 2,000-2,999 yen
-  sit-down set at Okoge specifically) both sourced via WebSearch,
-  presented as approximate since sources disagree. No affiliate link:
-  checked Klook/GetYourGuide for a Tsukishima-specific tour, found none,
-  noted honestly rather than forcing a generic query box. Caught and
-  fixed one real mistake in my own draft before publishing: a leftover
-  placeholder `<figure>` referencing a nonexistent image file from
-  yesterday's retracted post, copy-pasted by accident, removed before
-  build. Zero crutch words (real/really, actually/genuinely, 's own all
-  at zero, several caught and cut across drafts). `house.mjs`, `pnpm
-  check` (0 errors, 2 pre-existing hints), and `pnpm build` (259 pages)
-  all clean. Topic `en/budget-food`. Slug: `tsukishima-monja-street-
-  kids-family`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -370,5 +365,6 @@ Warner Bros. Studio Tour Tokyo, 2026-12-08 coin lockers, and 2026-12-10
 Osaka Little Mermaid statue post provenance, and
 `docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island,
 2026-12-11 gyudon-chain, 2026-12-13 Backblaze, 2026-12-14 Toyoko
-Inn vs. Dormy Inn, 2026-12-15 trash-can, and 2026-12-16 Art Aquarium
-Museum post provenance, all moved out to stay under cap.
+Inn vs. Dormy Inn, 2026-12-15 trash-can, 2026-12-16 Art Aquarium
+Museum, and 2026-12-18 Tsukishima Monja Street post provenance, all
+moved out to stay under cap.

@@ -6,6 +6,19 @@ Stack: Astro 7, Tailwind 4, MDX, pnpm (pinned via `packageManager` in package.js
 
 `public/og/*.png` (share cards for iMessage/Slack links) come from `pnpm og`, checked in, do NOT regenerate on `pnpm build`. Edit `scripts/og.mjs`'s `PAGES` array/domain text if those change, run `pnpm og`, commit, and open one PNG to confirm ("N images generated" prints stale text too).
 
+## Reader test
+
+Before publishing anything (daily post, audit fix, events-scout post),
+read it as a stranger who wants to know what something costs or
+whether it's worth doing, not as whoever researched it. If a human
+reader would have no reason to care, it isn't ready. This failed once
+(2026-12-25, caught by the owner): a post narrating this site's own
+photo-cataloging mistake, cross-checking GPS metadata against another
+post's photo, zero travel value, retracted same day. Photo-sourcing
+notes, corrections, and any other behind-the-scenes process belong
+only in `docs/blog-ideas.md`'s provenance log, never in a published
+post.
+
 ## Daily article routine
 
 One new post per day (changed 2026-10-26 from the earlier 4x/day cadence,
@@ -130,12 +143,10 @@ with one real photo and no second cost angle belongs at tier 1 or 2, not
 stretched to tier 5. If the roll lands somewhere the real material can't
 reach without inventing detail, restating the same fact, or adding filler
 transitions, say so in the blog-ideas.md entry and land short instead.
-Good ways to earn a longer tier when the material supports it, not just
-stretch it: a "getting there" section with transit times/fares if there
-isn't one yet, a second cost angle (what the whole day cost, not just
-one ticket), more of the story if AL_Vault has journal entries or extra
-photos that didn't make the draft, or a closing "was it worth it"
-section if there isn't one. A shorter, fully honest post beats a longer one that pads.
+Good ways to earn a longer tier honestly: a "getting there" section
+with transit times/fares, a second cost angle (the whole day, not just
+one ticket), more of the story from AL_Vault extras, or a closing "was
+it worth it" section. A shorter, honest post beats a longer padded one.
 
 ## Post format
 
@@ -172,23 +183,17 @@ whichever format was used last time just because it's comfortable. Across
 a run of posts these should visibly differ from each other, not read as
 the same "what does X actually cost" template with the city name swapped.
 
-- "Actually" and "genuinely" are worn out on this site, not banned outright
-  but treat them as crutch words: cut them by default, and if a draft
-  reaches for either more than once, that's a signal to restructure the
-  sentence rather than let it stand. State the number plainly, or frame it
-  as a correction against what other guides say, instead of reaching for
-  "actually" to signal surprise. Before drafting a title, skim the last 2
-  or 3 published posts, if either word shows up in one of them, don't use
-  it in this one's title.
+- "Actually" and "genuinely" are worn-out crutch words here, not banned
+  but cut by default; reaching for either twice in a draft means
+  restructure the sentence instead. Skip either in a title if it showed
+  up in one of the last 2-3 published posts.
 - **"Real"/"really" do not belong in post copy, full stop.** Every post
-  is real by default, the word adds nothing and reads as trying to
-  convince the reader. Say the fact without it ("current pricing," not
-  "real pricing"). No soft version like "actually"/"genuinely" above,
-  any use gets rewritten pre-publish. Same for "own": cut it by
-  default everywhere, keep it only when it marks a real switch in
-  whose thing it is ("your trip... our own trips" earns it; a plain
-  mention doesn't). `house.mjs` hard-fails on `real`/`really`/`'s own`
-  in post `.mdx`, case-insensitive, true zero tolerance.
+  is real by default, the word adds nothing. Say the fact without it
+  ("current pricing," not "real pricing"). Same for "own": cut by
+  default, keep only when it marks a genuine switch in whose thing it
+  is ("your trip... our own trips" earns it). `house.mjs` hard-fails on
+  `real`/`really`/`'s own` in post `.mdx`, case-insensitive, zero
+  tolerance.
 - File: `src/data/posts/en/<kebab-case-slug>.mdx` if the post uses
   `<AffiliateBox>`, otherwise plain `.md` is fine.
 - Frontmatter (see `src/content.config.ts` for the exact schema):
@@ -266,18 +271,17 @@ attraction post can often still carry a relevant `<AffiliateBox>` for a
 nearby paid activity or a general city search if one genuinely fits the
 post's own topic, don't force an unrelated one in just to have a link.
 
-Real affiliate accounts are wired up for Klook, GetYourGuide, Expedia, and
-(added 2026-10-26 for Stay Spotlight Mondays) Hotels.com.
-`src/data/affiliates.ts` holds the real link builders, do not edit the
-partner IDs there without the site owner's say so.
+Real affiliate accounts are wired up for Klook, GetYourGuide, Expedia,
+and Hotels.com. `src/data/affiliates.ts` holds the real link builders,
+do not edit the partner IDs there without the site owner's say so.
 
 - In an `.mdx` post, use `<AffiliateBox heading="..." query="..." />`
   (import from `@components/Post/AffiliateBox.astro`) rather than hand
   rolled links. It builds real Klook and GetYourGuide search links from
   `query` automatically and always shows the affiliate disclosure line.
-- Expedia and Hotels.com (confirmed 2026-10-26 with real working examples)
-  both have a genuine landing-page formula, same role `klookRedirect`
-  plays for Klook: wrap any real expedia.com or hotels.com page you found
+- Expedia and Hotels.com both have a genuine landing-page formula, same
+  role `klookRedirect` plays for Klook: wrap any real expedia.com or
+  hotels.com page you found
   via search (a specific hotel, a specific "things to do" activity, never
   a guessed URL) with `expediaRedirect(url)` / `hotelsRedirect(url)`
   (`src/data/affiliates.ts`) and pass it via `overrides`, e.g.
@@ -289,13 +293,11 @@ partner IDs there without the site owner's say so.
   override), save that for when a post has nothing specific to link to.
   `hotels` isn't in `AffiliateBox`'s default `providers` array, pass it
   explicitly.
-- For a Tokyo focused post, `<BookingWidgets />` (same import path pattern,
-  `@components/Post/BookingWidgets.astro`) embeds the real Klook and
-  GetYourGuide widgets instead of plain buttons. It's currently hardcoded to
-  Tokyo (GYG location id 193), there's no generic version. Don't reuse it
-  for a post about another city without a real widget snippet for that
-  city from the site owner first, a copy paste with the wrong location id
-  would be wrong, not just suboptimal.
+- `<BookingWidgets />` (`@components/Post/BookingWidgets.astro`) embeds
+  real Klook/GetYourGuide widgets for a Tokyo post, hardcoded to Tokyo
+  (GYG location id 193). Don't reuse it for another city without a real
+  widget snippet for it from the owner, a wrong location id is a bug,
+  not just suboptimal.
 - Never fabricate a partner ID, tracking param, or deep link. If a post
   needs an Expedia link more specific than the storefront and no override
   was given, use the storefront fallback and say so in your summary rather
@@ -328,14 +330,13 @@ partner IDs there without the site owner's say so.
   This does not extend to posts with no Klook link at all (an eSIM
   comparison, a restaurant bill, an arcade write-up), don't force one
   in where there's nothing to book through Klook in the first place.
-- Google Drive "Brand Assets" folder (added 2026-10-28, growing): its
-  Klook activities export has ready links with current pricing, use a
-  row's link as-is, not `klookRedirect`. See `docs/klook-priority-activities.md`.
+- Google Drive "Brand Assets" folder: its Klook activities export has
+  ready links with current pricing, use a row's link as-is, not
+  `klookRedirect`. See `docs/klook-priority-activities.md`.
 - Telecom affiliates (Airalo, Airhub, Holafly, Japan Wireless, Nomad,
   Simlocal, amigo eSIM, Sim Options, Ubigi) live in
   `src/data/telecomAffiliates.ts`: no editing codes/links without the
-  owner's say so; quote `.terms`, never invent one (`docs/affiliates-
-  reference.md` has the rest).
+  owner's say so; quote `.terms`, never invent one (`docs/affiliates-reference.md` has the rest).
 - Any single outbound link (telecom `.url`, Amazon, Awin, Expedia...):
   `<AffiliateButton href="..." label="Verb + thing" />` on its own line,
   no disclosure line per link; never a hand-rolled `<Button>` in a `<p>`.
@@ -365,8 +366,7 @@ partner IDs there without the site owner's say so.
   ```
   then reference it in frontmatter as `../../../assets/covers/<slug>.jpg`.
 - Author avatars, if a new author is ever added, go in `src/assets/authors/<slug>.jpg` the same way.
-- In body, gallery photos can stay remote (vault CDN, or a booking
-  site's own CDN, e.g. Klook's `res.klook.com`), no download needed.
+- In body, gallery photos can stay remote (vault CDN, or a booking site's CDN, e.g. Klook's `res.klook.com`), no download needed.
 - For a researched no-visit-required post with no AL_Vault photo (see
   "Weekly calendar"), prefer Wikimedia Commons first (Special:FilePath
   works when `action=query` rate-limits; if both 429, retry on a delay
