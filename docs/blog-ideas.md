@@ -85,44 +85,6 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
-- **Throwback Thursday, 2026-12-24: the Iriya Minami Park "found it
-  twice" story, real visit, genuinely new angle on an already-covered
-  park.** Material was scarce today: a fresh exhaustive AL_Vault sweep
-  (country Japan, sorted oldest and newest, ~160 photos scanned by
-  hand across both ends) turned up almost nothing unused that wasn't
-  either too thin alone (a single untraceable restaurant photo, a
-  single sticker-shop photo already flagged too thin back in the
-  2026-10-24 sweep per `docs/blog-ideas-archive-15.md`) or already
-  mined into an existing post (Tennoji Zoo, Kaiyukan, the Osaka
-  optician, Nintendo Museum Uji, CityWalk Osaka, Kappabashi, Soemon-
-  cho). One real find: two unused photos (uuids `64163622-...` and
-  `61b4bfcb-...`, Oct 13, 2023, "Matsugaya 3-chome, Taito") of a
-  playground slide. Checking the GPS against the already-published
-  `iriya-minami-park-taito-free-playground-worth-it` post's own cover
-  photo coordinates (35.71690833, 139.78620833 vs. this find's
-  35.71695, 139.78617778) showed they're 5.4 meters apart, the same
-  park, confirmed by direct calculation, not assumption. That post's
-  own opening line claims this was "a Taito park neither of us had
-  heard of before" as of May 12, 2024, but these Oct 2023 photos prove
-  the family had already stood on the same slide seven months
-  earlier, just without ever learning the park's name. Wrote the new
-  post as the honest "we found this twice and didn't realize it"
-  story rather than a second review of the same park (which would
-  have been a real duplicate-topic problem), using the two fresh
-  photos. Also made a small, honest fix to the original 2026-10-05
-  post: softened "neither of us had heard of before" to "we didn't
-  know by name" and added one cross-reference sentence (plain text,
-  no markdown link, confirmed there's no site precedent for an inline
-  post-to-post hyperlink in body copy, only plain-text mentions like
-  the Kappabashi knife-shop post's). Format 5 (narrative-first, cost
-  as payoff) rolled and fit directly, no reroll. Length tier 2 rolled,
-  landed 660 words after two genuine expansion passes (why an
-  unnamed neighborhood playground doesn't stick in memory, the GPS-
-  verification habit this ties back to). No affiliate link, nothing
-  to book at a free neighborhood park. Cover: real AL_Vault photo,
-  `mark_photo_used` called for both photos used. Topic
-  `en/free-attractions`, matching the original post. Slug:
-  `iriya-minami-park-second-visit-didnt-know-it`.
 - **Klook Wednesday, 2026-12-23: JAPANKART Tokyo Bay/Ginza/Akihabara
   go-kart tour, researched, no family visit.** The queued 2026-12-18
   owner-request idea, confirmed Wednesday-appropriate on 2026-12-22
@@ -359,6 +321,39 @@ real fix is worked out.
   (0 errors, 2 pre-existing hints), and `pnpm build` (260 pages) all
   clean. Topic `en/kyoto`. Slug: `fushimi-inari-kyoto-day-tour-osaka-
   cost`.
+- **Food Friday, 2026-12-18: Tsukishima's Monja Street, real visit,
+  November 2023.** Second post sourced from the Japan Photos Drive
+  catalog, done more carefully this time after the 2026-12-17
+  retraction. Re-verified before writing, not just trusted from my own
+  prior summary or the catalog's caption: cross-checked GPS (file rows
+  for this folder cluster at 35.663, 139.781, matching Tsukishima
+  Station almost exactly) and visually confirmed two photos directly
+  (Okoge and Monjamanmaru storefronts, real readable signage, street-
+  level customers, nothing like a staged installation). Also caught and
+  corrected my own overstatement from the 2026-12-17 blog-ideas.md note:
+  the photo timestamps (20:00-20:05, five minutes) show a walk past the
+  restaurants, not a sit-down meal, no food or interior photos exist, so
+  the post is honest about that (a walk-through, not a dinner) rather
+  than claiming a meal that isn't documented. Format 12 (family-
+  logistics) rolled and fit once reframed around "is this doable with
+  young kids" rather than an unknowable "why we skipped it," no reroll
+  needed. Rolled length tier 2 (600-800 words), landed 632. Real,
+  verified detail: Okoge's name is the actual Japanese word for the
+  crispy crust monjayaki is known for scraping off the griddle,
+  confirmed via WebSearch rather than assumed. Street/shop-count figures
+  (75-85 shops) and pricing (900-1,200 yen street-level, 2,000-2,999 yen
+  sit-down set at Okoge specifically) both sourced via WebSearch,
+  presented as approximate since sources disagree. No affiliate link:
+  checked Klook/GetYourGuide for a Tsukishima-specific tour, found none,
+  noted honestly rather than forcing a generic query box. Caught and
+  fixed one real mistake in my own draft before publishing: a leftover
+  placeholder `<figure>` referencing a nonexistent image file from
+  yesterday's retracted post, copy-pasted by accident, removed before
+  build. Zero crutch words (real/really, actually/genuinely, 's own all
+  at zero, several caught and cut across drafts). `house.mjs`, `pnpm
+  check` (0 errors, 2 pre-existing hints), and `pnpm build` (259 pages)
+  all clean. Topic `en/budget-food`. Slug: `tsukishima-monja-street-
+  kids-family`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -375,6 +370,5 @@ Warner Bros. Studio Tour Tokyo, 2026-12-08 coin lockers, and 2026-12-10
 Osaka Little Mermaid statue post provenance, and
 `docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island,
 2026-12-11 gyudon-chain, 2026-12-13 Backblaze, 2026-12-14 Toyoko
-Inn vs. Dormy Inn, 2026-12-15 trash-can, 2026-12-16 Art Aquarium
-Museum, and 2026-12-18 Tsukishima Monja Street post provenance, all
-moved out to stay under cap.
+Inn vs. Dormy Inn, 2026-12-15 trash-can, and 2026-12-16 Art Aquarium
+Museum post provenance, all moved out to stay under cap.
