@@ -85,6 +85,49 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Day Trip Saturday, 2026-12-26: Ghibli Museum Mitaka, researched, no
+  family visit, genuine gap found.** AL_Vault checked first, zero
+  results for Kawaguchiko/Ghibli Museum/Mitaka, no family visit exists.
+  The existing Ghibli Park post already name-drops the Mitaka museum as
+  a separate attraction but the museum itself had never been covered,
+  confirmed via grep. Core hook: tickets sell in one monthly window
+  (10am JST, 10th of the preceding month) with no door sales at all,
+  confirmed directly from the museum's own official ticket-information
+  page. Pricing by age tier (1,000/700/400/100 yen, free under 4) also
+  pulled from the official page, not a secondary source. Format 7
+  (artifact-driven) rolled first and didn't fit, no family visit means
+  no receipt/ticket artifact to build around, rerolled once to format
+  14 (direct address), fit well. Length tier 4 rolled, landed 1,127
+  words after two genuine expansion passes (what the ticket actually
+  includes inside, pairing the visit with the adjacent Inokashira Park
+  and zoo). **Caught myself about to repeat the exact mistake flagged
+  earlier this month**: wrote a specific Commons filename and
+  photographer credit from inference before verifying it, same mistake
+  class as the Henn na Hotel near-miss. Self-caught this time before
+  even finishing the draft (not at the pre-publish check), set the
+  post to `draft: true` as a safety net while sorting out the image.
+  Commons' API then stayed rate-limited ("too busy") through multiple
+  long waits (cumulative 10+ minutes across the session, on top of
+  every other day this week), worse than usual, eventually gave up on
+  Commons entirely rather than keep burning time. Fell back to the
+  documented booking-site-photo convention instead: found a genuine,
+  currently-tracked Klook activity (id 619, a Ghibli Museum + Edo-Tokyo
+  Open Air Architectural Museum guided bus tour, $175.25, 4.7/390
+  reviews) via the Drive "Brand Assets" high-earning-activity CSV
+  export, used its Image URL column as the cover (visually confirmed
+  via the Read tool: the actual museum exterior, sign and all), and
+  used that exact CSV row's redirect URL as-is for the affiliate link
+  per CLAUDE.md's own instruction for that export, not a guessed
+  `klookRedirect` URL. Described the tour accurately in the post as a
+  bundled full-day package (lunch, a second museum, round-trip
+  transport, a teacup souvenir) rather than implying it's a plain
+  ticket, since that's genuinely what the row is. No `photoCredits`
+  block, matching the established no-credit convention for Klook-
+  hosted promotional images (same as Art Aquarium Museum, Ghibli Park).
+  Zero crutch words in the published body. `house.mjs`, `pnpm check`
+  (0 errors, 2 pre-existing hints), `pnpm build` (271 pages) all clean.
+  Read against the CLAUDE.md "Reader test" before publishing. Topic
+  `en/day-trips`. Slug: `ghibli-museum-mitaka-ticket-release-day-trip`.
 - **Food Friday, 2026-12-25: KFC's Japan Christmas menu, researched, no
   family visit, first post written under the new Reader-test rule.**
   No queued idea for today; picked a timely, well-documented topic
@@ -319,30 +362,6 @@ real fix is worked out.
   `pnpm build` (263 pages), `pnpm check` (0 errors, 2 pre-existing
   hints), `node scripts/house.mjs` all clean. Topic `en/travel-prep`.
   Slug: `reading-eggs-kids-app-long-haul-flight-japan-cost`.
-- **Events scout, 2026-12-20: Lord of the Rings 25th Anniversary
-  Pop-Up Store, Tennoji Mio, Osaka, researched, no family visit.**
-  First post from the new weekly events-scout routine (owner request:
-  regularly check for upcoming Japan events and write a post when
-  something good turns up). Full search/sourcing detail lives in
-  `docs/events-scout.md`'s own log, not repeated here: verified via
-  the organizer's press release (Shochiku, under a Warner Bros.
-  Consumer Products license), cross-checked a source conflict on
-  which city's dates belonged to which venue rather than picking one
-  silently, visually confirmed both images (the official key visual
-  as cover, a pre-opening store rendering as a body figure, captioned
-  honestly as a rendering not a photo) before using either. Format 2
-  (free-vs-paid split: admission free, merchandise isn't) fit
-  directly, no reroll needed. Rolled length tier 4 (1,000-1,300
-  words), landed at 761 after genuinely exhausting the verifiable
-  material, no confirmed merchandise prices exist in any source, the
-  press materials show the product lineup only as images; documented
-  short rather than padded with speculation. No affiliate link: a
-  free walk-in pop-up store, nothing bookable. Zero crutch words
-  (real/really, actually/genuinely, 's own all at zero, several
-  caught and cut across drafts). `pnpm build` (261 pages), `pnpm
-  check` (0 errors, 2 pre-existing hints), `node scripts/house.mjs`
-  all clean. Topic `en/osaka`. Slug: `lord-of-the-rings-25th-pop-up-
-  store-osaka`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -360,5 +379,6 @@ Osaka Little Mermaid statue post provenance, and
 `docs/blog-ideas-archive-24.md` for the 2026-12-12 Enoshima Island,
 2026-12-11 gyudon-chain, 2026-12-13 Backblaze, 2026-12-14 Toyoko
 Inn vs. Dormy Inn, 2026-12-15 trash-can, 2026-12-16 Art Aquarium
-Museum, 2026-12-18 Tsukishima Monja Street, and 2026-12-19 Fushimi
-Inari day tour post provenance, all moved out to stay under cap.
+Museum, 2026-12-18 Tsukishima Monja Street, 2026-12-19 Fushimi Inari
+day tour, and 2026-12-20 Lord of the Rings pop-up store post
+provenance, all moved out to stay under cap.
