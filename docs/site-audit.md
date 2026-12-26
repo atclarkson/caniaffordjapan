@@ -305,3 +305,35 @@ work), moved out 2026-12-12 to stay under cap.
   before this commit (only the pre-existing, unrelated power-bank-post
   real/really violations reported, a separate, already-flagged matter
   awaiting the owner's decision).
+- **Weekly audit, 2026-12-26.** (Note: this file's two most recent
+  prior entries, 2026-12-19 and 2026-12-12, are out of chronological
+  order above, apparently inserted in the wrong spot in a past
+  firing; left as-is, an internal doc ordering slip with no reader
+  impact, not worth untangling retroactively.) Checked Drive for a
+  newer Search Console export: none since 2026-12-02, already saved
+  and analyzed. Full untruncated duplicate-topic check on all 8 posts
+  published since the 2026-12-19 audit (Lord of the Rings pop-up,
+  Reading Eggs, Henn na Hotel, Sapporo Snow Festival, escalator
+  etiquette, JAPANKART, KFC Christmas, Ghibli Museum Mitaka): all
+  clean, no accidental overlap with any existing post. Re-checked the
+  `faqPage()` opportunity: still only 3 posts have even one genuine
+  question-mark `##` heading, none with multiple, no change from the
+  last several checks. Ran a full broken-internal-link check over the
+  built `dist/blog/` output (every post's `href`s against every
+  actually-generated page): zero broken links. Spot-checked `llms.txt`
+  and `robots.txt`: both are generated from live topic/post data at
+  build time rather than hand-maintained, confirmed the new Hokkaido
+  topic (added 2026-12-21) already appears correctly in the built
+  `dist/llms.txt` with no manual edit needed, nothing stale to fix on
+  either surface. Continued the meta-description paydown flagged as
+  next priority on 2026-12-19: fixed 16 of the 94 posts in the
+  160-180 character band (several needed a second, sharper trim after
+  an initial pass left them still over 160, re-measured after every
+  edit rather than assuming one cut was enough), each confirmed under
+  160 characters with no fact, price, or date changed (`git diff
+  --stat` showed exactly one line per file, 16 files touched). 78
+  posts remain in that band, next priority, same incremental pace.
+  `pnpm build` (271 pages), `pnpm check` (0 errors, 2 pre-existing
+  hints), and `node scripts/house.mjs` all clean before this commit
+  (only the pre-existing, unrelated power-bank-post violations
+  reported).
