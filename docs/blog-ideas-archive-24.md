@@ -357,3 +357,39 @@ active provenance log.
   check` (0 errors, 2 pre-existing hints), `node scripts/house.mjs`
   all clean. Topic `en/osaka`. Slug: `lord-of-the-rings-25th-pop-up-
   store-osaka`.
+- **Gear Up Sunday, 2026-12-20: Reading Eggs, researched, new topic
+  for this column.** Checked `docs/affiliates-reference.md`'s full
+  brand list against the corpus for a genuinely unused one: NordPass
+  looked promising first (travel-security angle) but its official
+  pricing page 403-blocked and third-party figures conflicted badly
+  ($1.49 to $6.24/month for the same tier depending on source), too
+  unreliable to build a cost post around, dropped rather than publish
+  a guessed number. Reading Eggs's own pricing page loaded cleanly and
+  gave exact current figures: $13.99/mo or $99.99/yr (Reading & Math,
+  up to 4 children), $41.90/mo or $299/yr (Homeschool Max), 30-day free
+  trial plus a separate 30-day money-back guarantee. Format 13
+  (history-led) rolled first, didn't fit: the company's real history
+  (Blake eLearning, ~30 years old, 2021 merger with 3P Learning) is
+  thin trivia, not a surprising hook, and doesn't naturally lead to
+  cost as payoff. Rerolled to format 4 (myth-correction), didn't fit
+  either, no genuine myth to correct without inventing one. Rerolled a
+  second time (documented here since it's past the normal one-reroll
+  allowance, but both prior rolls shared the same "needs a real verified
+  hook I don't have" problem) to format 1 (price-first), fit directly.
+  Rolled length tier 3 (800-1,000 words), landed at 723 after three
+  genuine expansion passes (Mathseeds detail, a setup-before-you-fly
+  section, the money-back-guarantee/auto-renewal terms), documented
+  short rather than invented further. Cover: a real, previously unused
+  AL_Vault photo (Harper and Adam, in-flight selfie over Denmark,
+  genuinely fits the long-flight framing without implying it shows the
+  app itself), `mark_photo_used` called. Real affiliate link used
+  (`readingeggs.sjv.io/jea930` from `docs/affiliates-reference.md`),
+  `<AffiliateButton>`, no disclosure line per link per the single-link
+  convention. Zero crutch words (real/really, actually/genuinely, 's
+  own all at zero, several caught and cut across drafts). Also caught
+  and removed a leftover placeholder `<figure>` with a fake image path
+  before build, same mistake class flagged after the 2026-12-18
+  retraction, caught this time before it ever reached a commit.
+  `pnpm build` (263 pages), `pnpm check` (0 errors, 2 pre-existing
+  hints), `node scripts/house.mjs` all clean. Topic `en/travel-prep`.
+  Slug: `reading-eggs-kids-app-long-haul-flight-japan-cost`.

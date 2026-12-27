@@ -85,6 +85,54 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Gear Up Sunday, 2026-12-27: Outschool, researched, no family visit,
+  picked from the affiliates-reference.md Education bucket.** AL_Vault
+  checked first for real Outschool usage, nothing exists, written in
+  the honest no-visit register (caught and fixed a draft sentence that
+  implied a first-hand usage claim before publishing, reworded to the
+  honest "a worldschooling family keeping the kids' education going"
+  framing instead). Core finding, confirmed directly from Outschool's
+  support documentation: membership is no longer required at all to
+  book a class, a genuine change from how the platform used to work
+  (pay-per-class was added later, per family feedback, per that same
+  page), worth correcting since older reviews still describe
+  membership as mandatory. Exact current membership tier prices could
+  not be confirmed: the official pricing page renders through
+  JavaScript this session's fetch tool can't execute, and third-party
+  estimates for the same tiers disagreed badly enough ($15-$40/mo vs.
+  $40-$240/mo for similarly-described entry tiers) that repeating
+  either would have been a guessed number dressed up as fact, same
+  honest-uncertainty pattern as the NordPass drop. Stated the
+  uncertainty plainly and pointed to the live page instead of picking
+  one. Format 7 (artifact-driven) rolled first, didn't fit, no
+  physical artifact for a digital subscription service; rerolled to
+  format 2 (free-vs-paid split), which on closer research also didn't
+  genuinely fit (no free tier independent of paying, the "library" is
+  a membership perk, not a standalone free offering), rerolled a
+  second time per the Reading Eggs precedent for exceeding the normal
+  allowance when the first reroll fails for the same root reason;
+  landed on format 10 (budget-tier: pay-per-class vs. membership),
+  which fit well. Length tier 4 rolled, landed 1,025 words after two
+  genuine expansion passes (pausing/canceling mid-membership, the
+  Concierge-support perk). Cover: a previously unused AL_Vault photo
+  (a child using an iPad on a dark flight, uuid `812a9a4f-...`),
+  captioned honestly for exactly what's visible with no location
+  claimed, since the photo's own GPS was skipped at capture and the
+  site's strict Japan-only framing means an unverified location
+  shouldn't be implied either way; `mark_photo_used` called. Wikimedia
+  Commons was checked first but stayed rate-limited ("too busy") on
+  every attempt, including via two different Wikipedia-article-lookup
+  workarounds that worked earlier this week, this time neither turned
+  up a clean on-topic match anyway. Affiliate terms used as given in
+  `docs/affiliates-reference.md` (code `ADAMANDLINDS30`, $30 to a new
+  family's first class), no invented URL since none was recorded
+  beyond the code itself. Crutch words caught and fixed across drafts:
+  two "'s own" instances and a second "actually" that would have
+  exceeded the actually/genuinely combined soft cap. `pnpm build` (272
+  pages), `pnpm check` (0 errors, 2 pre-existing hints), `node
+  scripts/house.mjs` all clean. Read against the CLAUDE.md "Reader
+  test" before publishing. Topic `en/travel-prep`. Slug:
+  `outschool-worldschool-online-classes-japan-trip-cost`.
 - **Day Trip Saturday, 2026-12-26: Ghibli Museum Mitaka, researched, no
   family visit, genuine gap found.** AL_Vault checked first, zero
   results for Kawaguchiko/Ghibli Museum/Mitaka, no family visit exists.
@@ -326,42 +374,6 @@ real fix is worked out.
   usual). `pnpm build` (265 pages), `pnpm check` (0 errors, 2
   pre-existing hints), `node scripts/house.mjs` all clean. Topic
   `en/hokkaido`. Slug: `sapporo-snow-festival-2027-worth-it`.
-- **Gear Up Sunday, 2026-12-20: Reading Eggs, researched, new topic
-  for this column.** Checked `docs/affiliates-reference.md`'s full
-  brand list against the corpus for a genuinely unused one: NordPass
-  looked promising first (travel-security angle) but its official
-  pricing page 403-blocked and third-party figures conflicted badly
-  ($1.49 to $6.24/month for the same tier depending on source), too
-  unreliable to build a cost post around, dropped rather than publish
-  a guessed number. Reading Eggs's own pricing page loaded cleanly and
-  gave exact current figures: $13.99/mo or $99.99/yr (Reading & Math,
-  up to 4 children), $41.90/mo or $299/yr (Homeschool Max), 30-day free
-  trial plus a separate 30-day money-back guarantee. Format 13
-  (history-led) rolled first, didn't fit: the company's real history
-  (Blake eLearning, ~30 years old, 2021 merger with 3P Learning) is
-  thin trivia, not a surprising hook, and doesn't naturally lead to
-  cost as payoff. Rerolled to format 4 (myth-correction), didn't fit
-  either, no genuine myth to correct without inventing one. Rerolled a
-  second time (documented here since it's past the normal one-reroll
-  allowance, but both prior rolls shared the same "needs a real verified
-  hook I don't have" problem) to format 1 (price-first), fit directly.
-  Rolled length tier 3 (800-1,000 words), landed at 723 after three
-  genuine expansion passes (Mathseeds detail, a setup-before-you-fly
-  section, the money-back-guarantee/auto-renewal terms), documented
-  short rather than invented further. Cover: a real, previously unused
-  AL_Vault photo (Harper and Adam, in-flight selfie over Denmark,
-  genuinely fits the long-flight framing without implying it shows the
-  app itself), `mark_photo_used` called. Real affiliate link used
-  (`readingeggs.sjv.io/jea930` from `docs/affiliates-reference.md`),
-  `<AffiliateButton>`, no disclosure line per link per the single-link
-  convention. Zero crutch words (real/really, actually/genuinely, 's
-  own all at zero, several caught and cut across drafts). Also caught
-  and removed a leftover placeholder `<figure>` with a fake image path
-  before build, same mistake class flagged after the 2026-12-18
-  retraction, caught this time before it ever reached a commit.
-  `pnpm build` (263 pages), `pnpm check` (0 errors, 2 pre-existing
-  hints), `node scripts/house.mjs` all clean. Topic `en/travel-prep`.
-  Slug: `reading-eggs-kids-app-long-haul-flight-japan-cost`.
 See `docs/blog-ideas-archive-17.md` for the 2026-11-27 Goose Island IPA
 post and the 2026-12-02 Tokyo Dome Giants post (retired 2026-12-05,
 duplicate-content retraction) provenance, `docs/blog-ideas-archive-18.md`
@@ -380,5 +392,7 @@ Osaka Little Mermaid statue post provenance, and
 2026-12-11 gyudon-chain, 2026-12-13 Backblaze, 2026-12-14 Toyoko
 Inn vs. Dormy Inn, 2026-12-15 trash-can, 2026-12-16 Art Aquarium
 Museum, 2026-12-18 Tsukishima Monja Street, 2026-12-19 Fushimi Inari
-day tour, and 2026-12-20 Lord of the Rings pop-up store post
-provenance, all moved out to stay under cap.
+day tour, 2026-12-20 Lord of the Rings pop-up store, and 2026-12-20
+Reading Eggs post provenance, all moved out to stay under cap. That
+archive file is now near the cap itself, start
+`docs/blog-ideas-archive-25.md` next time something needs to move out.
