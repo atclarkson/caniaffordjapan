@@ -337,3 +337,25 @@ work), moved out 2026-12-12 to stay under cap.
   hints), and `node scripts/house.mjs` all clean before this commit
   (only the pre-existing, unrelated power-bank-post violations
   reported).
+- **Search Console export, 2026-12-28 (owner upload, unscheduled).** A
+  28-day export, much wider than every prior 7-day one, saved to
+  `docs/search-console/2026-12-28/` with a full `analysis.md`, see that
+  file for the complete findings. Headline points: CTR and position
+  both improved over the 2026-12-02 7-day snapshot (0.89% to 1.08%,
+  position 10.9 to 9.39 on the matching last-7-days slice); the
+  2026-12-20 Lord of the Rings pop-up post, events-scout's first real
+  firing, is already the top page on the site by clicks (15 clicks,
+  position 3.67); `tokyo-disney-celebration-hotel-stay-spotlight` is
+  the new #1 zero-click watch item (541 impressions, position 13.1,
+  checked the post itself first and confirmed this is a position
+  problem, not a missing-content one, the page already covers the
+  flagged shuttle query in detail); the optician post finally
+  converted after two exports flagged as "probably just noise," no
+  rewrite needed; travel-insurance-japan-trip-cost's position improved
+  from the 45-96 range (2026-10-30) to 9.75, and it already has `faq`
+  frontmatter from earlier seed work, confirmed via `grep`, nothing
+  new to wire up there. Folded this export's findings into the
+  standing meta-description paydown: fixed 14 posts this firing
+  (including the Celebration Hotel page this export pointed at), 65
+  remain in the 160-180 band. `pnpm build` (272 pages), `pnpm check`
+  (0 errors, 2 pre-existing hints), `node scripts/house.mjs` all clean.
