@@ -166,3 +166,39 @@ is still useful by the time someone reads it.
   (admission is free), a general-city-search fallback rather than a
   forced unrelated link. See `docs/blog-ideas.md` for this post's own
   provenance entry too.
+- **2026-12-28, third firing.** Checked `src/data/posts/en/` and
+  `docs/blog-ideas.md` first, no duplicate. Searched all nine cities;
+  strongest finds were a Final Fantasy 40th Anniversary Exhibition at
+  the Tokyo National Museum (Jan 8-Apr 4, 2027, paid, skews more
+  teen/adult) and the Sapporo International Art Festival "PLANET SNOW"
+  (Jan 16-Feb 21), but picked the 32nd Kobe Luminarie (Jan 29-Feb 7,
+  2027) instead: free for most of its length, major and well
+  documented, real family appeal, no existing Kobe-event post, and
+  five-plus weeks of runway from the firing date. Verified directly
+  against the organizer's own site (kobe-luminarie.jp) and the City of
+  Kobe's press release: dates, venues (Meriken Park, Higashi Yuenchi,
+  Former Foreign Settlement), the 1995 Great Hanshin-Awaji earthquake
+  origin and "prayer lights, not recovery lights" framing, lighting
+  hours (dusk-21:30), the 2027 theme/producer, and Meriken Park's
+  paid, timed-entry pricing (500/750 yen advance, 1,000/1,500
+  same-day, 400/600 group). The free-vs-paid split itself (official
+  materials flag only Meriken Park as paid) was cross-checked against
+  multiple independent event guides before stating the other two
+  venues are free, per the sourcing rule on corroborating what an
+  official source implies but doesn't say outright. A specific Klook
+  ticket listing for the paid area turned up in search but returned
+  HTTP 403 on fetch, used a generic `<AffiliateBox query="Kobe
+  Luminarie">` instead of inventing pricing or a tracking link for it.
+  Format 10 (budget-tier framing) fit naturally, no reroll needed: the
+  free corridor vs. paid Meriken Park area is a genuine budget-tier
+  split, not a forced one. Rolled length tier 4 (1,000-1,300 words),
+  landed at 877 after adding a "getting there from Osaka"
+  transit/fare section (JR vs. Hanshin cost comparison, verified via
+  search) rather than padding further; the event's verifiable facts
+  run out before 1,000 words without inventing detail. Cover: a real
+  CC BY-SA 4.0 Wikimedia Commons photo of the 30th Kobe Luminarie's
+  light arches, found via the Wikipedia-article workaround (Commons
+  search API was rate-limited again) and visually confirmed before
+  use, `photoCredits` added. Published as
+  `kobe-luminarie-2027-free-vs-paid-area-cost.mdx`, topic `en/kobe`.
+  See `docs/blog-ideas.md` for this post's own provenance entry too.
