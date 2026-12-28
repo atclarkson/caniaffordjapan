@@ -85,6 +85,38 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Stay Spotlight, 2026-12-28: JR Kyushu Hotel Blossom Fukuoka,
+  researched, no family visit, new city for this column.** AL_Vault
+  checked first (hotel/Fukuoka text search), no real family stay to
+  draw on. Picked Fukuoka specifically since the existing weather-
+  emergency post from that city never names a hotel, confirmed via
+  grep before starting, no duplicate risk. Live pricing pulled directly
+  through the Expedia MCP tool itself (not a scrape): $136/night,
+  $899 total for 3 nights, 2 adults + 3 kids ages 9/7/5, Feb 10-13,
+  2027, 8.8 guest rating from 595 reviews, cross-checked against a
+  second listing's 9.1/498 for consistency. Compared against three
+  nearby alternatives from the same live search (Smile Hotel $83/8.6,
+  Richmond Hotel $258/8.8, Hakata Tokyu REI $356/8.8) to frame whether
+  the pick is worth it, not just stating its own numbers in isolation.
+  Found a genuine second family draw nearby (Fukuoka Anpanman
+  Children's Museum in Mall, ~3 min from the station, inside Hakata
+  Riverain Mall, not the station building itself, got that distinction
+  right rather than conflating the two). Format 12 (family-logistics
+  framing) rolled and fit directly, no reroll. Length tier 3 rolled,
+  landed 820 words after two genuine expansion passes (the Anpanman
+  museum detail, the discount/Amu Plaza dining note) rather than
+  padding. Cover: a real hotel exterior photo from the Trip.com
+  listing (ak-d.tripcdn.com), visually confirmed before use via the
+  Read tool; Wikimedia Commons was tried first (both a direct search
+  and the Wikipedia-article-lookup workaround for Hakata Station)
+  but stayed rate-limited through two separate waits, fell back to
+  the documented booking-site-photo convention instead, no credit
+  line added per the established Stay Spotlight precedent for
+  non-Commons covers (Hotel Granvia Kyoto). Zero crutch words. `pnpm
+  build` (275 pages), `pnpm check` (0 errors, 2 pre-existing hints),
+  `node scripts/house.mjs` all clean. Read against the CLAUDE.md
+  "Reader test" before publishing. Topic `en/hotels-stays`. Slug:
+  `jr-kyushu-hotel-blossom-fukuoka-three-kids-stay-spotlight`.
 - **Gear Up Sunday, 2026-12-27: Outschool, researched, no family visit,
   picked from the affiliates-reference.md Education bucket.** AL_Vault
   checked first for real Outschool usage, nothing exists, written in
