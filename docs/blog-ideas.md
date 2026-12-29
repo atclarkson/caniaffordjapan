@@ -270,79 +270,48 @@ real fix is worked out.
   the subject of a reader-facing article. No new post published today
   to replace it; today's Throwback Thursday slot goes unfilled rather
   than force a second rushed pick after this one.
-- **Klook Wednesday, 2026-12-23: JAPANKART Tokyo Bay/Ginza/Akihabara
-  go-kart tour, researched, no family visit.** The queued 2026-12-18
-  owner-request idea, confirmed Wednesday-appropriate on 2026-12-22
-  (has a Klook listing, activity 13560). Both JAPANKART's official
-  site (japankart.com, bot-check interstitial) and the Klook listing
-  page itself (403) blocked direct fetch; worked around it with
-  WebSearch plus a LiveJapan mirror of the same Klook listing, which
-  loaded cleanly. **Could not verify the Osaka-branch-closing detail
-  from the owner's original email**: general web search turned up
-  nothing, and Klook/Headout/Rakuten all still list an active
-  JAPANKART Osaka Castle location (activity 119916) as of this check,
-  which contradicts rather than confirms a closure. Left the Osaka
-  closure claim out of the post entirely rather than publish something
-  unverifiable and apparently contradicted; the post covers only the
-  Tokyo route, which is independently confirmed and bookable. Pricing
-  genuinely varies by platform/date (7,000 yen per LiveJapan, ~$55.60
-  per Klook's own snippet, roughly $45-65 overall), stated as a range
-  rather than one invented number, same honest-uncertainty pattern as
-  the Reading Eggs/NordPass call. License requirement (valid Japanese
-  license, 1949 Geneva IDP, or SOFA license, no refund without one)
-  confirmed from two independent listings. Added a short section
-  explicitly distinguishing this from the site's two existing Street
-  Kart posts (different operator, different route, not a duplicate
-  topic). Cover and one body image: real JAPANKART promotional photos
-  found via a LiveJapan page mirroring the Klook listing (hosted on
-  Klook's own res.klook.com CDN), both visually confirmed via the Read
-  tool before use, not trusted from filename/context alone, same
-  discipline as the Commons-verification lesson. No photoCredits block
-  (non-CC booking-site photo, per Images section). Format 2 (free-vs-
-  paid split) rolled first and didn't fit, nothing here is free,
-  rerolled to format 8 (itemized breakdown), fit well. Length tier 1
-  rolled, landed 525 words, genuinely short material (one activity, one
-  operator) rather than padded. Real Klook affiliate link via
-  `klookRedirect` to the specific activity page, `<KlookCodeBox>`
-  included. Topic `en/tokyo`, matching the existing Street Kart posts.
-- **Quick Tip Tuesday, 2026-12-22: escalator etiquette, which side to
-  stand, researched, no family visit required.** JAPANKART idea (queued
-  2026-12-18) checked first and set aside for Klook Wednesday instead:
-  it does have a Klook listing (activity 13560, "Official Japan Go-Kart
-  in Tokyo Bay & Ginza/Akihabara by JAPANKART"), which per that entry's
-  own note means it fits Wednesday's column better than today's. Picked
-  escalator stand-side instead, a genuine gap (no post touches it).
-  Regional split confirmed from multiple sources: Tokyo stands left
-  (no official origin, informal habit, loosely linked to left-side
-  vehicle traffic, a samurai-sword theory is unsourced forum folklore
-  only, not repeated as fact), Osaka stands right (traced to a 1967
-  Hankyu Umeda Station announcement, stopped in 1998 but the habit
-  stuck), Kyoto splits by train line (JR/subway lean left, Hankyu/
-  Keihan/Kintetsu lean right). Added international context (London
-  Underground right since 1911, Hong Kong left) to support the length
-  roll honestly rather than padding. Safety-ordinance material (Saitama
-  2021, Nagoya 2023, both no-penalty "stand still" rules, 1,550 Japan-
-  wide escalator injuries 2018-2019 per government count) sourced from
-  Japan Times, SoraNews24, elevatorworld.com, and others, cross-checked
-  across several outlets rather than one. Wikimedia Commons API was
-  rate-limited ("too busy") for over 15 minutes across several retries,
-  genuinely exhausted the retry-on-delay allowance in CLAUDE.md's
-  Images section rather than giving up after one try; used a real
-  AL_Vault Tokyo escalator-panel photo (uuid `6db5707d-...`, already
-  used once in the `suica-pasmo-icoca-ic-card-japan` post, reuse across
-  posts is fine per the tool) as the cover instead, captioned honestly
-  for what it actually shows (a safety-sign closeup with riders visible
-  in the mirror reflection), not oversold as a stand-side illustration.
-  Format 2 (free-vs-paid split) rolled first and didn't fit, no money
-  changes hands on an escalator, rerolled to format 14 (direct
-  address), documented here per the one-reroll allowance. Length tier 4
-  rolled, landed 1,016 words. No affiliate link, nothing on the page is
-  bookable, same bucket as the trash-can and coin-locker posts.
-  **Owner correction, 2026-12-23:** the closing verdict wrongly implied
-  the family blocks the whole escalator with three kids in tow. Owner
-  was understandably upset, they line up single file and follow local
-  custom. Fixed that line and the kids-advice section to say so
-  plainly, rebuilt/checked clean, pushed same day.
+- **Quick Tip Tuesday, 2026-12-29: Japan's earthquake early warning,
+  what reaches a visitor's phone.** No queued idea; picked a genuine
+  connectivity/safety gap not yet covered (distinct from the existing
+  eSIM comparison and the Fukuoka weather-emergency post, cross-linked
+  honestly to both rather than repeating their content). Core finding:
+  Apple's own support page is explicitly silent on whether a foreign
+  eSIM counts as a "supported carrier," and a secondary source reports
+  Docomo saying handsets it didn't sell aren't operationally verified,
+  stated as genuinely unresolved rather than guessed either way.
+  Android's situation is a separate, verified fact: Google's own
+  Earthquake Alert System isn't available in Japan at all, confirmed
+  via Google's own Japanese-language safety page. Recommended the
+  official JTA-supervised "Safety tips" app as the data-based backup,
+  Yurekuru Call as a narrower alternative, both with their own stated
+  caveats repeated honestly rather than oversold. Format 8 (itemized
+  breakdown) rolled and fit once reframed as a numbered setup
+  checklist rather than a payment breakdown, no reroll needed. Length
+  tier 6 rolled (1,600-2,000 words); landed at 1,364 after multiple
+  genuine expansion passes (shinkansen UrEDAS braking, the shindo
+  intensity scale, Japan's hotel-room evacuation-map convention) and
+  documented short rather than invented further past that, a safety
+  checklist has a naturally bounded set of verifiable facts once the
+  mechanism, both phones' settings, the backup apps, and physical
+  safety guidance are covered. **Self-caught, again, about to repeat
+  the exact mistake flagged multiple times earlier this month**: wrote
+  a specific Wikimedia filename and photographer credit from
+  imagination before verifying it existed, this time for a "smartphone
+  on a table" stock-style photo that was never checked against the
+  API at all. Caught it immediately after writing the frontmatter
+  block (before any build/check step), set `draft: true` as a safety
+  net, found and verified a real substitute instead (a CC BY-SA 4.0
+  Commons diagram of the actual P-wave/S-wave mechanism, found via the
+  Wikipedia-article-lookup workaround, Commons search itself still
+  rate-limited this session), visually confirmed before use, `draft`
+  set back to `false`. No affiliate link: nothing on the page is
+  bookable, a free-app/free-setting checklist, not a product page,
+  same no-affiliate bucket as the trash-can and coin-locker posts.
+  Zero crutch words. `pnpm build` (276 pages), `pnpm check` (0 errors,
+  2 pre-existing hints), `node scripts/house.mjs` all clean. Read
+  against the CLAUDE.md "Reader test" before publishing. Topic
+  `en/travel-prep`. Slug:
+  `japan-earthquake-early-warning-phone-alert-checklist`.
 - **Events scout, 2026-12-28: Kobe Luminarie 2027, researched, no
   family visit, new Kobe-event post.** Full search/sourcing detail
   lives in `docs/events-scout.md`'s own log, not repeated here:
@@ -381,4 +350,5 @@ Backblaze, 2026-12-14 Toyoko Inn vs. Dormy Inn, 2026-12-15 trash-can,
 2026-12-19 Fushimi Inari day tour, 2026-12-20 Lord of the Rings pop-up
 store, and 2026-12-20 Reading Eggs post provenance, and
 `docs/blog-ideas-archive-25.md` for the 2026-12-21 Henn na Hotel
-Asakusabashi and 2026-12-21 Sapporo Snow Festival post provenance.
+Asakusabashi, 2026-12-21 Sapporo Snow Festival, 2026-12-23 JAPANKART,
+and 2026-12-22 escalator-etiquette post provenance.

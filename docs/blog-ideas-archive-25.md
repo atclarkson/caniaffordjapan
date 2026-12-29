@@ -69,3 +69,76 @@ active provenance log.
   usual). `pnpm build` (265 pages), `pnpm check` (0 errors, 2
   pre-existing hints), `node scripts/house.mjs` all clean. Topic
   `en/hokkaido`. Slug: `sapporo-snow-festival-2027-worth-it`.
+- **Klook Wednesday, 2026-12-23: JAPANKART Tokyo Bay/Ginza/Akihabara
+  go-kart tour, researched, no family visit.** The queued 2026-12-18
+  owner-request idea, confirmed Wednesday-appropriate on 2026-12-22
+  (has a Klook listing, activity 13560). Both JAPANKART's official
+  site (japankart.com, bot-check interstitial) and the Klook listing
+  page itself (403) blocked direct fetch; worked around it with
+  WebSearch plus a LiveJapan mirror of the same Klook listing, which
+  loaded cleanly. **Could not verify the Osaka-branch-closing detail
+  from the owner's original email**: general web search turned up
+  nothing, and Klook/Headout/Rakuten all still list an active
+  JAPANKART Osaka Castle location (activity 119916) as of this check,
+  which contradicts rather than confirms a closure. Left the Osaka
+  closure claim out of the post entirely rather than publish something
+  unverifiable and apparently contradicted; the post covers only the
+  Tokyo route, which is independently confirmed and bookable. Pricing
+  genuinely varies by platform/date (7,000 yen per LiveJapan, ~$55.60
+  per Klook's own snippet, roughly $45-65 overall), stated as a range
+  rather than one invented number, same honest-uncertainty pattern as
+  the Reading Eggs/NordPass call. License requirement (valid Japanese
+  license, 1949 Geneva IDP, or SOFA license, no refund without one)
+  confirmed from two independent listings. Added a short section
+  explicitly distinguishing this from the site's two existing Street
+  Kart posts (different operator, different route, not a duplicate
+  topic). Cover and one body image: real JAPANKART promotional photos
+  found via a LiveJapan page mirroring the Klook listing (hosted on
+  Klook's own res.klook.com CDN), both visually confirmed via the Read
+  tool before use, not trusted from filename/context alone, same
+  discipline as the Commons-verification lesson. No photoCredits block
+  (non-CC booking-site photo, per Images section). Format 2 (free-vs-
+  paid split) rolled first and didn't fit, nothing here is free,
+  rerolled to format 8 (itemized breakdown), fit well. Length tier 1
+  rolled, landed 525 words, genuinely short material (one activity, one
+  operator) rather than padded. Real Klook affiliate link via
+  `klookRedirect` to the specific activity page, `<KlookCodeBox>`
+  included. Topic `en/tokyo`, matching the existing Street Kart posts.
+- **Quick Tip Tuesday, 2026-12-22: escalator etiquette, which side to
+  stand, researched, no family visit required.** JAPANKART idea (queued
+  2026-12-18) checked first and set aside for Klook Wednesday instead:
+  it does have a Klook listing (activity 13560, "Official Japan Go-Kart
+  in Tokyo Bay & Ginza/Akihabara by JAPANKART"), which per that entry's
+  own note means it fits Wednesday's column better than today's. Picked
+  escalator stand-side instead, a genuine gap (no post touches it).
+  Regional split confirmed from multiple sources: Tokyo stands left
+  (no official origin, informal habit, loosely linked to left-side
+  vehicle traffic, a samurai-sword theory is unsourced forum folklore
+  only, not repeated as fact), Osaka stands right (traced to a 1967
+  Hankyu Umeda Station announcement, stopped in 1998 but the habit
+  stuck), Kyoto splits by train line (JR/subway lean left, Hankyu/
+  Keihan/Kintetsu lean right). Added international context (London
+  Underground right since 1911, Hong Kong left) to support the length
+  roll honestly rather than padding. Safety-ordinance material (Saitama
+  2021, Nagoya 2023, both no-penalty "stand still" rules, 1,550 Japan-
+  wide escalator injuries 2018-2019 per government count) sourced from
+  Japan Times, SoraNews24, elevatorworld.com, and others, cross-checked
+  across several outlets rather than one. Wikimedia Commons API was
+  rate-limited ("too busy") for over 15 minutes across several retries,
+  genuinely exhausted the retry-on-delay allowance in CLAUDE.md's
+  Images section rather than giving up after one try; used a real
+  AL_Vault Tokyo escalator-panel photo (uuid `6db5707d-...`, already
+  used once in the `suica-pasmo-icoca-ic-card-japan` post, reuse across
+  posts is fine per the tool) as the cover instead, captioned honestly
+  for what it actually shows (a safety-sign closeup with riders visible
+  in the mirror reflection), not oversold as a stand-side illustration.
+  Format 2 (free-vs-paid split) rolled first and didn't fit, no money
+  changes hands on an escalator, rerolled to format 14 (direct
+  address), documented here per the one-reroll allowance. Length tier 4
+  rolled, landed 1,016 words. No affiliate link, nothing on the page is
+  bookable, same bucket as the trash-can and coin-locker posts.
+  **Owner correction, 2026-12-23:** the closing verdict wrongly implied
+  the family blocks the whole escalator with three kids in tow. Owner
+  was understandably upset, they line up single file and follow local
+  custom. Fixed that line and the kids-advice section to say so
+  plainly, rebuilt/checked clean, pushed same day.
