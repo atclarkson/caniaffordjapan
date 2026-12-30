@@ -92,5 +92,6 @@ export function getSiteRoutes(locale: Locale): SiteRoutes {
     imprint: L("/legal/"),
     privacy: L("/legal/"),
     terms: L("/legal/"),
+    book: L("/book/"),
   };
 }

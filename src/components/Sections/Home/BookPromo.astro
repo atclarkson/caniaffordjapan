@@ -1,0 +1,47 @@
+---
+// src/components/Sections/Home/BookPromo.astro - a banner advertising the
+// Clarksons' own Tokyo worldschool guidebook, with a CTA to /book/.
+//
+// Added 2026-12-30 at the owner's request. The cover image and every figure
+// here come from the book itself (see src/data/bookData.ts and /book/'s own
+// copy); this banner only teases it, the full case lives on that page.
+import { Button } from "@components/ui/button";
+import { Icon } from "@components/svg/icons";
+import { getSiteRoutes } from "@config/navData.json.ts";
+import { getLocale, useTranslations } from "@i18n";
+import { Image } from "astro:assets";
+import cover from "../../../assets/book/cover.jpg";
+
+const locale = getLocale(Astro);
+const t = useTranslations(locale);
+const routes = getSiteRoutes(locale);
+---
+
+<section class="container-page py-10 md:py-14" aria-labelledby="book-promo-title" data-slot="book-promo">
+  <div class="bg-foreground rounded-card relative overflow-hidden">
+    <div class="relative z-10 grid items-center gap-8 p-6 sm:p-10 md:grid-cols-[minmax(0,1fr)_minmax(0,14rem)] md:gap-12 md:p-12">
+      <div class="flex min-w-0 flex-col items-start">
+        <p class="font-display text-sm font-bold tracking-wide text-white/70 uppercase">{t.home.bookPromoEyebrow}</p>
+        <h2 id="book-promo-title" class="font-display text-display-sm md:text-display-md mt-2 text-white">
+          {t.home.bookPromoTitle}
+        </h2>
+        <p class="mt-4 max-w-[36rem] text-lg leading-relaxed text-white/80">{t.home.bookPromoLede}</p>
+        <Button href={routes.book} variant="hero" size="lg" class="mt-6">
+          {t.home.bookPromoCta}
+          <Icon name="arrow-right" size={18} />
+        </Button>
+      </div>
+
+      <figure class="mx-auto w-full max-w-[11rem] rotate-[2deg] md:max-w-none rounded-md bg-white p-1.5 shadow-[0_15px_40px_-10px_rgb(0_0_0/0.5)]">
+        <Image
+          src={cover}
+          alt="Book cover: A One-Week Worldschool Guide to Affordable Family Travel, Tokyo, by Adam and Linds, with Tokyo Tower at dusk and a family photo inset."
+          widths={[200, 320]}
+          sizes="(min-width: 768px) 14rem, 11rem"
+          loading="lazy"
+          class="w-full rounded-sm object-cover"
+        />
+      </figure>
+    </div>
+  </div>
+</section>

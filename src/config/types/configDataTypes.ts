@@ -112,4 +112,6 @@ export interface SiteRoutes {
   privacy: string;
   /** Conditions d'utilisation, servies depuis src/config/legalData.json.ts. */
   terms: string;
+  /** Page du guide Tokyo (livre), ajoutee 2026-12-30. */
+  book: string;
 }

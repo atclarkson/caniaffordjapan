@@ -12,6 +12,7 @@ import { rotationForMonth } from "@data/featuredRotation";
 import Footer from "@components/Sections/Global/Footer.astro";
 import Navbar from "@components/Sections/Global/Navbar.astro";
 import BeforeYouBook from "@components/Sections/Home/BeforeYouBook.astro";
+import BookPromo from "@components/Sections/Home/BookPromo.astro";
 import BrowseTopics from "@components/Sections/Home/BrowseTopics.astro";
 import Destinations from "@components/Sections/Home/Destinations.astro";
 import Hero from "@components/Sections/Home/Hero.astro";
@@ -84,7 +85,9 @@ const schemas = [
     {/* Rebuilt 2026-11-12 from the owner's brief: planning first, archive
         second. Order: before you book, start planning, what we spent,
         destinations, worth the money, latest posts (three, one row), the
-        newest videos, the family, all topics, partners. */}
+        newest videos, the family, all topics, partners. Book promo added
+        2026-12-30, right under the hero, at the owner's request. */}
+    <BookPromo />
     {featured && <BeforeYouBook entry={featured} />}
     <StartPlanning />
     <WhatWeSpent />

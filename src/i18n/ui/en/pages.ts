@@ -46,6 +46,11 @@ export const enPages = {
     aboutLede:
       "Adam, Lindsay, and their three kids, Lily, Cora, and Harper. We travel to Japan a lot, and we're always looking for ways to save money on it.",
     aboutCta: "About us",
+    bookPromoEyebrow: "Our guidebook",
+    bookPromoTitle: "We wrote the Tokyo guide we wish we'd had",
+    bookPromoLede:
+      "A One-Week Worldschool Guide to Affordable Family Travel: Tokyo. A real 7-day itinerary, our full $2,524.74 balance sheet, and how we turned the week into worldschooling for our three girls.",
+    bookPromoCta: "See what's inside",
   },
 
   // --- A propos ------------------------------------------------------------
@@ -224,6 +229,57 @@ export const enPages = {
     searchLabel: "Search the site",
     postsCta: "Or browse all posts",
     imageAlt: "A cartoon calico cat with a suitcase studies a map on a station platform under a 404 sign, Mount Fuji and a bullet train behind.",
+  },
+
+  // --- Le guide Tokyo (livre) ------------------------------------------------
+  // Ajoute 2026-12-30 a la demande du proprietaire : une page dediee au
+  // guide Tokyo qu'Adam et Lindsay ont ecrit eux-memes, avec un lien vers
+  // sa fiche Amazon. Contenu tire directement du PDF fourni par le
+  // proprietaire (introduction, sommaire, chapitre budget), jamais invente.
+  book: {
+    metaTitle: "Our Tokyo Worldschool Guidebook",
+    metaDescription:
+      "A One-Week Worldschool Guide to Affordable Family Travel: Tokyo, our own guidebook. A real day-by-day itinerary, a full cost breakdown, and how we turned the week into worldschooling.",
+    eyebrow: "The book",
+    title: "A One-Week Worldschool Guide to Affordable Family Travel: Tokyo",
+    lede: "Our own guidebook, not a licensed one: a real 7-day Tokyo itinerary, the exact costs from our trip, and how we turned it into a worldschooling week for our three girls.",
+    stats: [
+      { value: "$2,524.74", label: "What our family of five spent, 7 days" },
+      { value: "7", label: "Day-by-day itinerary" },
+      { value: "147", label: "Pages" },
+    ],
+    ctaPrimary: "Get the book on Amazon",
+    ctaNote: "Paperback and ebook, see Amazon for current price and format.",
+    insideTitle: "What's inside",
+    insideLede: "The same chapters we'd want handed to us before our first Tokyo trip.",
+    inside: [
+      "Need to Know: visas, money, connectivity, safety and etiquette, and transit, before you land",
+      "Tokyo neighborhood guides: Shinjuku-Shibuya, Asakusa-Ueno, Sumida-Skytree, Odaiba, Akihabara, and more",
+      "A full 7-day worldschool itinerary, hour by hour, with what we actually paid for each stop",
+      "Our complete budget breakdown: a full balance sheet, category by category, down to the yen",
+      "A worldschooling guide: what it is, what it isn't, and how we actually do it as a family",
+      "Teachable Moments, Journal Prompts, and Did You Know boxes built into every day of the trip",
+    ],
+    quoteTitle: "Why we wrote it",
+    quote:
+      "This guide won't overwhelm you with endless lists of Tokyo attractions and restaurants, and that's by design. What we've created instead is something we wish we'd had before our first visit: a realistic plan for families to experience Tokyo through a worldschooling lens, without getting overwhelmed or breaking the bank.",
+    quoteAttribution: "From the book's introduction",
+    budgetTitle: "The numbers, from our own balance sheet",
+    budgetLede: "Every category from our actual 7-day trip, the same honesty this whole site runs on.",
+    budgetRows: [
+      { label: "Accommodation", value: "$1,230.88", note: "49% of the total" },
+      { label: "Food and drink", value: "$670.28", note: "27% of the total" },
+      { label: "Transportation", value: "$217.25", note: "9%, not counting international flights" },
+      { label: "Activities and attractions", value: "$140.67", note: "6%" },
+      { label: "Shopping and souvenirs", value: "$149.59", note: "6%" },
+      { label: "Miscellaneous", value: "$116.05", note: "5%" },
+    ],
+    budgetTotal: "$2,524.74 total, $315.59 a day, $63.12 per person per day",
+    galleryTitle: "A look inside",
+    galleryLede: "Real pages from the book: the itinerary tables, the journal prompts, the neighborhood guides.",
+    closingTitle: "Planning your own Tokyo trip?",
+    closingLede: "Everything in the guide is also the starting point for the posts on this site, if you'd rather read it a page at a time.",
+    closingCta: "Browse the blog",
   },
 
   // --- Privacy, terms and affiliate links ----------------------------------

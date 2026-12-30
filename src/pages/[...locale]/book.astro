@@ -1,0 +1,218 @@
+---
+// src/pages/[...locale]/book.astro - the Clarksons' own Tokyo worldschool
+// guidebook: what's inside, the real trip numbers it's built from, and a
+// link to buy it on Amazon.
+//
+// Added 2026-12-30 at the owner's request. Every fact and figure here (the
+// chapter list, the introduction quote, the balance-sheet numbers) is
+// copied directly from the book's own PDF the owner uploaded, never
+// invented. The Amazon link and its Associates tag are the owner's own,
+// given directly in the request.
+import Footer from "@components/Sections/Global/Footer.astro";
+import Navbar from "@components/Sections/Global/Navbar.astro";
+import { Breadcrumb } from "@components/ui/breadcrumb";
+import { Button } from "@components/ui/button";
+import { Icon } from "@components/svg/icons";
+import Receipt from "@components/Post/Receipt.astro";
+import { BOOK_AMAZON_URL, BOOK_TRIP_RECEIPT } from "@data/bookData";
+import { getLocale, localePaths, localizePath, useTranslations } from "@i18n";
+import { getSiteRoutes } from "@config/navData.json.ts";
+import { breadcrumbList, organization } from "@js/schema";
+import siteData from "@config/siteData.json";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+import cover from "../../assets/book/cover.jpg";
+import spreadItinerary from "../../assets/book/spread-itinerary.jpg";
+import spreadJournal from "../../assets/book/spread-journal.jpg";
+import spreadNeighborhood from "../../assets/book/spread-neighborhood.jpg";
+import spreadLandmarks from "../../assets/book/spread-landmarks.jpg";
+
+export const getStaticPaths = localePaths;
+
+const locale = getLocale(Astro);
+const t = useTranslations(locale);
+const routes = getSiteRoutes(locale);
+
+const title = t.book.metaTitle;
+const description = t.book.metaDescription;
+
+const base = Astro.site ?? Astro.url;
+const siteUrl = new URL(localizePath("/", locale), base).href;
+const schemas = [
+  organization({
+    name: siteData.name,
+    url: siteUrl,
+    sameAs: siteData.author.twitter ? [`https://x.com/${siteData.author.twitter}`] : undefined,
+  }),
+  breadcrumbList([
+    { name: t.common.home, url: siteUrl },
+    { name: t.book.metaTitle, url: new URL(routes.book, base).href },
+  ]),
+];
+
+const gallery = [
+  { src: spreadItinerary, alt: "A page from the itinerary chapter: Day 3 in Ueno, a table of times, activities, and what we paid for each one." },
+  { src: spreadJournal, alt: "A Journal Prompts page from the book, with questions split out by age group, from young children to adults." },
+  { src: spreadNeighborhood, alt: "The Tokyo Station-Marunouchi neighborhood page, with a map, a why-stay-here section, and major attractions." },
+  { src: spreadLandmarks, alt: "A landmarks page covering Tokyo Tower and Akihabara Electric Town, with a reminder note and a Did You Know box." },
+];
+---
+
+<BaseLayout {title} {description}>
+  <Fragment slot="head">
+    {
+      schemas.map((node) => (
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(node)} />
+      ))
+    }
+  </Fragment>
+
+  <Navbar />
+
+  <main id="content">
+    {/* Opening: words and stats on the left, the cover on the right. */}
+    <section class="container-page pt-28 pb-14 sm:pt-32 md:pt-36 md:pb-20" aria-labelledby="book-title">
+      <Breadcrumb
+        items={[{ label: t.common.home, href: localizePath("/", locale) }, { label: t.book.metaTitle }]}
+        label={t.common.breadcrumbLabel}
+      />
+      <div class="mt-8 grid items-center gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.75fr)] lg:gap-16">
+        <div class="flex min-w-0 flex-col">
+          <p class="text-primary-text font-display text-sm font-bold tracking-wide uppercase">{t.book.eyebrow}</p>
+          <h1 id="book-title" class="font-display text-display-md lg:text-display-lg text-foreground mt-2">
+            {t.book.title}
+          </h1>
+          <p class="text-muted-foreground mt-5 max-w-[36rem] text-lg leading-relaxed md:text-xl">{t.book.lede}</p>
+
+          <dl class="mt-8 grid max-w-[34rem] grid-cols-1 gap-5 sm:grid-cols-3 sm:gap-8">
+            {
+              t.book.stats.map((stat) => (
+                <div class="flex flex-col">
+                  <dt class="text-muted-foreground order-2 text-sm">{stat.label}</dt>
+                  <dd class="font-display text-foreground order-1 text-2xl font-bold sm:text-3xl">{stat.value}</dd>
+                </div>
+              ))
+            }
+          </dl>
+
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <Button href={BOOK_AMAZON_URL} target="_blank" rel="noopener noreferrer sponsored" variant="primary" size="lg">
+              {t.book.ctaPrimary}
+              <Icon name="arrow-up-right" size={18} />
+            </Button>
+            <p class="text-muted-foreground text-sm">{t.book.ctaNote}</p>
+          </div>
+        </div>
+
+        <figure class="mx-auto w-full max-w-[18rem] rotate-[2deg] lg:max-w-[22rem] rounded-md bg-white p-2 shadow-[0_10px_30px_-8px_rgb(0_0_0/0.35)]">
+          <Image
+            src={cover}
+            alt="Book cover: A One-Week Worldschool Guide to Affordable Family Travel, Tokyo, by Adam and Linds, with Tokyo Tower at dusk and a family photo inset."
+            widths={[320, 560]}
+            sizes="(min-width: 1024px) 22rem, 18rem"
+            loading="eager"
+            fetchpriority="high"
+            class="w-full rounded-sm object-cover"
+          />
+        </figure>
+      </div>
+    </section>
+
+    {/* Why we wrote it: a pull-quote straight from the book's own introduction. */}
+    <section class="bg-surface border-border border-y" aria-labelledby="quote-title">
+      <div class="container-page py-16 md:py-20">
+        <div class="mx-auto max-w-[48rem]">
+          <h2 id="quote-title" class="font-display text-display-sm text-foreground">{t.book.quoteTitle}</h2>
+          <blockquote class="mt-6 border-l-4 border-[var(--color-primary)] pl-6">
+            <p class="text-foreground text-xl leading-relaxed italic md:text-2xl">
+              <Icon name="quote" size={28} class="text-primary-text mb-2 inline-block" aria-hidden="true" />
+              {t.book.quote}
+            </p>
+            <footer class="text-muted-foreground mt-4 text-sm not-italic">{t.book.quoteAttribution}</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    {/* What's inside: the book's real table of contents, condensed to six lines. */}
+    <section class="container-page py-16 md:py-24" aria-labelledby="inside-title">
+      <h2 id="inside-title" class="font-display text-display-sm md:text-display-md text-foreground">{t.book.insideTitle}</h2>
+      <p class="text-muted-foreground mt-3 max-w-[40rem] text-lg">{t.book.insideLede}</p>
+      <ul class="mt-10 grid gap-5 sm:grid-cols-2">
+        {
+          t.book.inside.map((line) => (
+            <li class="bg-card border-border rounded-card flex items-start gap-3 border p-5">
+              <span class="bg-primary/10 text-primary-text mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-full" aria-hidden="true">
+                <Icon name="check" size={16} />
+              </span>
+              <span class="text-foreground leading-relaxed">{line}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    {/* The numbers: the whole trip, as one receipt, from the book's own balance sheet. */}
+    <section class="bg-surface border-border border-y" aria-labelledby="budget-title">
+      <div class="container-page py-16 md:py-20">
+        <div class="grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
+          <div>
+            <h2 id="budget-title" class="font-display text-display-sm md:text-display-md text-foreground">{t.book.budgetTitle}</h2>
+            <p class="text-muted-foreground mt-3 max-w-[32rem] text-lg leading-relaxed">{t.book.budgetLede}</p>
+            <p class="text-foreground mt-6 max-w-[32rem] text-lg leading-relaxed">
+              The book's own exchange-rate note: figures were converted at 0.0064 USD to 1 JPY, as of January 29, 2025. Book it today and the yen total is the same, the dollar total will have moved with the rate.
+            </p>
+          </div>
+          <Receipt
+            heading={BOOK_TRIP_RECEIPT.heading}
+            subheading={BOOK_TRIP_RECEIPT.subheading}
+            groups={BOOK_TRIP_RECEIPT.groups}
+            total={BOOK_TRIP_RECEIPT.total}
+            totalLabel={BOOK_TRIP_RECEIPT.totalLabel}
+          />
+        </div>
+      </div>
+    </section>
+
+    {/* A look inside: real page spreads from the book. */}
+    <section class="container-page py-16 md:py-24" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" class="font-display text-display-sm md:text-display-md text-foreground">{t.book.galleryTitle}</h2>
+      <p class="text-muted-foreground mt-3 max-w-[40rem] text-lg">{t.book.galleryLede}</p>
+      <ul class="mt-10 grid grid-cols-2 gap-5 lg:grid-cols-4">
+        {
+          gallery.map((page) => (
+            <li class="border-border overflow-hidden rounded-md border shadow-[0_10px_30px_-8px_rgb(0_0_0/0.25)]">
+              <Image
+                src={page.src}
+                alt={page.alt}
+                widths={[240, 480]}
+                sizes="(min-width: 1024px) 18rem, 45vw"
+                loading="lazy"
+                class="aspect-[3/4] w-full object-cover object-top"
+              />
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    {/* Close: buy it, or keep reading the blog it's built from. */}
+    <section class="bg-surface border-border border-t" aria-labelledby="closing-title">
+      <div class="container-page flex flex-col items-start gap-5 py-16 md:py-20">
+        <h2 id="closing-title" class="font-display text-display-sm md:text-display-md text-foreground">{t.book.closingTitle}</h2>
+        <p class="text-muted-foreground max-w-[36rem] text-lg leading-relaxed">{t.book.closingLede}</p>
+        <div class="flex flex-wrap items-center gap-4">
+          <Button href={BOOK_AMAZON_URL} target="_blank" rel="noopener noreferrer sponsored" variant="primary" size="lg">
+            {t.book.ctaPrimary}
+            <Icon name="arrow-up-right" size={18} />
+          </Button>
+          <Button href={routes.posts} variant="outline" size="lg">
+            {t.book.closingCta}
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>
