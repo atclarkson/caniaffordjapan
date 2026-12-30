@@ -216,6 +216,41 @@ always confirm against the live Klook page before publishing.
   "genuinely", and zero source-citation "own" in the published body.
   `pnpm build`, `pnpm check`, `node scripts/house.mjs` all clean. Not
   on the code's 1% named-activity list, general 10%/3% tiers apply.
+- HARUKAS 300 Observatory Ticket, Osaka, activity id 2424. Published
+  2026-12-30 as `harukas-300-observatory-osaka-ticket-price.mdx`,
+  Klook Wednesday, honestly researched (checked AL_Vault fresh, zero
+  photos). Found fresh by downloading the full Drive export CSV
+  (succeeded this firing, 7.3MB, no size-limit failure this time) and
+  sorting Japan rows by review count; picked the top result with no
+  existing post (Tsutenkaku is covered, HARUKAS 300 wasn't), a clean
+  series-consistency fit for the existing `towers-observation-decks`
+  topic. Real find worth flagging: the venue's own official site
+  disagrees with itself across two live pages on both the adult price
+  (2,200 yen vs. 2,000 yen) and the child-pricing structure, stated
+  plainly rather than picking one as correct. Klook's current listing
+  (4.8 stars, ~9,900 reviews, 400K+ bookings) has grown noticeably
+  past this doc's 2026-01-03 snapshot (4.7/9,113), confirmed via
+  WebSearch since the direct Klook page still 403s as usual. Added a
+  real cross-link both to the existing Tsutenkaku post (height/price
+  contrast) and the teamLab Botanical Garden Osaka post (a genuine
+  official combo-ticket option exists, no current combo price
+  confirmed so left unquantified rather than guessed). Cover: the
+  export's `Image URL 1` was a Sumikkogurashi collab promo graphic,
+  not representative of the venue, skipped it and visually confirmed
+  `Image URL 2` instead (a real photo of the glass-walled deck with
+  the city below), used that. Format 7 (artifact-driven) rolled first
+  and didn't fit, no physical receipt or ticket exists for a no-visit
+  researched post, rerolled once to format 15 (plain declarative) per
+  the standing allowance. Length tier 4 rolled (1,000-1,300 words);
+  landed at 975 after one genuine added section (transit access, what
+  else is in the building) rather than padded further. Zero
+  "real"/"really" and zero "'s own" in the published body (several of
+  each caught and cut across drafts). `pnpm build` (278 pages), `pnpm
+  check` (0 errors, 2 pre-existing hints), `node scripts/house.mjs`
+  all clean. Affiliate link built from the export's own
+  `aid=42202&aff_adid=1184628` cell (not `klookRedirect`, per this
+  doc's standing warning that the two pairings aren't interchangeable).
+  Not on the code's 1% named-activity list, general 10%/3% tiers apply.
 
 Also published, outside this list: `nintendo-museum-uji-ticket-price-lottery.mdx`,
 real photos from an April 2026 family trip. Not a Klook or GYG bookable item

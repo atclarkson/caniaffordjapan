@@ -85,6 +85,25 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Klook Wednesday, 2026-12-30: HARUKAS 300 Observatory, Osaka,
+  researched, no family visit.** Full search/sourcing detail lives in
+  `docs/klook-priority-activities.md`'s own "Covered so far" list, not
+  repeated here: found fresh via the Drive export CSV (downloaded in
+  full this firing, 7.3MB, no size-limit failure), picked for a clean
+  gap in the existing `towers-observation-decks` topic (Tsutenkaku
+  already covered, HARUKAS 300 wasn't). Real find: the venue's own
+  official site disagrees with itself on both adult and child pricing
+  across two live pages, stated plainly rather than resolved to one
+  number. Format 7 rolled first, didn't fit (no physical artifact for
+  a no-visit post), rerolled once to format 15. Length tier 4 rolled,
+  landed 975 words after one genuine expansion (transit access, the
+  rest of the building). Cover: the export's first image was an
+  unrelated character-collab promo graphic, skipped it, visually
+  confirmed the second image instead (a real deck photo) before use.
+  `pnpm build` (278 pages), `pnpm check` (0 errors, 2 pre-existing
+  hints), `node scripts/house.mjs` all clean. Topic
+  `en/towers-observation-decks`. Slug:
+  `harukas-300-observatory-osaka-ticket-price`.
 - **Stay Spotlight, 2026-12-28: JR Kyushu Hotel Blossom Fukuoka,
   researched, no family visit, new city for this column.** AL_Vault
   checked first (hotel/Fukuoka text search), no real family stay to
