@@ -142,3 +142,31 @@ active provenance log.
   was understandably upset, they line up single file and follow local
   custom. Fixed that line and the kids-advice section to say so
   plainly, rebuilt/checked clean, pushed same day.
+- **Throwback Thursday, 2026-12-24: the Iriya Minami Park "found it
+  twice" post, PUBLISHED THEN RETRACTED same day on the owner's sharp
+  correction (2026-12-25).** Wrote and shipped a post whose entire
+  subject was this site's own photo-cataloging process: cross-checking
+  one photo's GPS coordinates against an already-published post's
+  photo, narrating a mistake in how a past post was framed. No travel
+  value to a reader at all, pure behind-the-scenes content that had no
+  business being a public post rather than a provenance-log entry.
+  Owner's exact words: "WTF is this article? Why on earth would a
+  reader want to read about YOUR mistake in writing articles... dont
+  give the reader these photo meta details and bullshit." Reverted via
+  `git revert` (commit `85eebf2`, revert `252ddea`), pushed same day,
+  restoring the original `iriya-minami-park-taito-free-playground-
+  worth-it` post to its unmodified wording too (the small cross-link
+  edit made to it was part of the same mistake). **Root cause and
+  fix:** added a new `## Reader test` section to `CLAUDE.md` (right
+  before "Daily article routine," applies to every routine, not just
+  daily posts): before publishing, read the post as a stranger who
+  wants to know what something costs or is worth doing, not as whoever
+  researched it, and if a human reader has no reason to care, it isn't
+  ready. Photo-sourcing notes, corrections, and any other behind-the-
+  scenes process belong only in this file's provenance log, never in
+  a published post. The underlying GPS-match finding itself (the two
+  visits really are the same park, 5.4 meters apart) is still true and
+  still interesting as an internal note, just never should have been
+  the subject of a reader-facing article. No new post published today
+  to replace it; today's Throwback Thursday slot goes unfilled rather
+  than force a second rushed pick after this one.

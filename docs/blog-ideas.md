@@ -43,6 +43,17 @@ falling back to a no-visit researched post. See
 `docs/blog-ideas-archive-15.md` for the 2026-10-24 AL_Vault sweep
 provenance (resolved) if it's needed again.
 
+**2026-12-31, third Drive-catalog find.** Kansai Airport arrival day
+(Feb 4-5, 2026), see that date's Done entry below for the full
+provenance. Also worth noting here: Hibiya Park's May 2023 photos
+turned out to be the same Tokyo Oktoberfest visit already published
+under `tokyo-oktoberfest-beer-garden-not-october-cost.mdx`, checked
+and ruled out before writing anything. Several other folders checked
+this sweep (Nakano, Odawara/Hakone, Aeon Mall Sakai Teppocho, Shinjuku
+Chuo Park) were either too thin on real photos or overlapped existing
+posts closely enough to skip; still fair picks for a future, thinner
+column (Quick Tip or Gear Up) if a stronger lead runs dry later.
+
 **2026-12-18, retraction and Drive-catalog caption warning (owner's
 direct correction).** The 2026-12-17 "Yumenoshima Tropical Greenhouse"
 post was wrong on two counts: the family has never been to Yumenoshima,
@@ -85,6 +96,39 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Throwback Thursday, 2026-12-31: Landing in Osaka, real arrival day
+  (Feb 4-5, 2026), new Drive-catalog find.** Per the standing 2026-12-17
+  instruction to keep working the Japan Photos Drive catalog, swept all
+  341 folders for an unused, zero-overlap real visit. Checked several
+  candidates before settling: Hibiya Park turned out to already be
+  covered (the May 2023 Oktoberfest visit in those photos is the same
+  trip as `tokyo-oktoberfest-beer-garden-not-october-cost.mdx`, caught
+  before writing anything); Nakano and Odawara/Hakone were too thin or
+  overlapped the existing Hakone posts; no Travel Spend export could be
+  found for this or any day (the mechanism `docs/weekly-calendar.md`
+  describes may not actually exist yet as a confirmed Drive path).
+  Landed on the Kansai Airport arrival day instead: GPS-verified at KIX
+  (34.435, 135.244) before treating it as confirmed, learned from the
+  2026-12-18 Yumenoshima mistake. Real finds: the Kansai Airports
+  mascot Sorayan, and a genuine source disagreement on its own age (a
+  2014 debut vs. a 2024 "30th anniversary" claim placing it at KIX's
+  1994 opening), stated plainly rather than picked. Itemized a real
+  Sushiro receipt in full (23 items, 4,700 yen, table of 5) rather than
+  claiming a full day total this record doesn't support, said so
+  explicitly in its own section. No `mark_photo_used` needed (Drive
+  photos, not AL_Vault); file_ids used, so a later post doesn't reuse
+  them: `1AlApW2PuoLyzHwuVbz2rak6xhgmi2L6N`, `1bnXJ1_lBJDxZFqJrAuL8aImHMKkxhUVr`,
+  `1rd9HDLdOa6ZIuMdVsPKNPY5R1fYeG7SG`, `1lBoHUJmo50loOX7-XofCVovC1fj9B0nX`,
+  `11-ADQbjKMzOllnTPiQx_ftJLzAq55LOG` (all "Osaka"/"Tajiri" folders,
+  Feb 4-5, 2026). Format 8 (itemized) rolled and fit directly. Length
+  tier 5 (1,300-1,600) rolled; landed at 1,236 after two genuine
+  expansion passes (the Sorayan history, the honest "what this doesn't
+  claim" section) rather than invented further, a single real day's
+  photographed record has a naturally bounded set of confirmable facts.
+  Zero crutch words. `pnpm build` (280 pages), `pnpm check` (0 errors,
+  2 pre-existing hints), `node scripts/house.mjs` all clean. Topic
+  `en/transit`, matching the existing Tokyo day-zero post. Slug:
+  `landing-in-osaka-day-zero-sushiro-receipt`.
 - **Klook Wednesday, 2026-12-30: HARUKAS 300 Observatory, Osaka,
   researched, no family visit.** Full search/sourcing detail lives in
   `docs/klook-priority-activities.md`'s own "Covered so far" list, not
@@ -261,34 +305,6 @@ real fix is worked out.
   traveler planning a Japan trip over Christmas get something useful
   out of this, yes, kept it. Topic `en/budget-food`. Slug:
   `kfc-christmas-japan-price-tiers-barrel-cost`.
-- **Throwback Thursday, 2026-12-24: the Iriya Minami Park "found it
-  twice" post, PUBLISHED THEN RETRACTED same day on the owner's sharp
-  correction (2026-12-25).** Wrote and shipped a post whose entire
-  subject was this site's own photo-cataloging process: cross-checking
-  one photo's GPS coordinates against an already-published post's
-  photo, narrating a mistake in how a past post was framed. No travel
-  value to a reader at all, pure behind-the-scenes content that had no
-  business being a public post rather than a provenance-log entry.
-  Owner's exact words: "WTF is this article? Why on earth would a
-  reader want to read about YOUR mistake in writing articles... dont
-  give the reader these photo meta details and bullshit." Reverted via
-  `git revert` (commit `85eebf2`, revert `252ddea`), pushed same day,
-  restoring the original `iriya-minami-park-taito-free-playground-
-  worth-it` post to its unmodified wording too (the small cross-link
-  edit made to it was part of the same mistake). **Root cause and
-  fix:** added a new `## Reader test` section to `CLAUDE.md` (right
-  before "Daily article routine," applies to every routine, not just
-  daily posts): before publishing, read the post as a stranger who
-  wants to know what something costs or is worth doing, not as whoever
-  researched it, and if a human reader has no reason to care, it isn't
-  ready. Photo-sourcing notes, corrections, and any other behind-the-
-  scenes process belong only in this file's provenance log, never in
-  a published post. The underlying GPS-match finding itself (the two
-  visits really are the same park, 5.4 meters apart) is still true and
-  still interesting as an internal note, just never should have been
-  the subject of a reader-facing article. No new post published today
-  to replace it; today's Throwback Thursday slot goes unfilled rather
-  than force a second rushed pick after this one.
 - **Quick Tip Tuesday, 2026-12-29: Japan's earthquake early warning,
   what reaches a visitor's phone.** No queued idea; picked a genuine
   connectivity/safety gap not yet covered (distinct from the existing
@@ -370,4 +386,5 @@ Backblaze, 2026-12-14 Toyoko Inn vs. Dormy Inn, 2026-12-15 trash-can,
 store, and 2026-12-20 Reading Eggs post provenance, and
 `docs/blog-ideas-archive-25.md` for the 2026-12-21 Henn na Hotel
 Asakusabashi, 2026-12-21 Sapporo Snow Festival, 2026-12-23 JAPANKART,
-and 2026-12-22 escalator-etiquette post provenance.
+2026-12-22 escalator-etiquette, and 2026-12-24 Iriya Minami Park
+retraction post provenance.
