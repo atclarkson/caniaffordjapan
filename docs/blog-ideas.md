@@ -96,6 +96,39 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Food Friday, 2027-01-01: New Year's food costs (osechi, ozoni,
+  toshikoshi soba) and what's open Jan 1-3, researched, no family
+  visit.** Covers what's actually closed over the holiday (department
+  stores, supermarkets, independent restaurants, banks; convenience
+  stores and theme parks stay open), osechi ryori pricing at every
+  tier (Teikoku Databank's 2027 average 29,296 yen; a FamilyMart
+  pricing quirk where a smaller 1-tier/2-person set costs more than a
+  larger 3-tier/3-person set, flagged honestly rather than smoothed
+  over; Lawson Store 100's budget 25-item set and new 100-item line),
+  Kanto-vs-Kansai ozoni differences, and a toshikoshi soba correction
+  (it's a Dec 31 food, not a Jan 1 one, a common mix-up). Added a
+  genuine hatsumode food-stalls section after the first draft landed
+  short of the rolled length tier (907 words vs. a 1,000-1,300
+  target): yatai stall foods plus a specific, well-sourced example
+  (free Akafuku mochi at Tokyo Daijingu shrine), honestly caveated
+  that offerings vary by shrine. Caught and removed a forced, unrelated
+  `<AffiliateBox>` for "Japan winter vacation rental" before building
+  (no import, no connection to the post). **Commons safety-rule catch,
+  third time this broader session:** initially wrote a fabricated
+  photoCredits block (a specific filename/photographer credited from
+  memory, never verified) before catching it, setting `draft: true` as
+  a safety net, then properly re-sourcing via the Wikipedia-article
+  workaround (Commons search API still rate-limited) to the real,
+  verified `File:Oseti.jpg`, the uploader's page states the
+  author is merely assumed, not confirmed, reflected honestly in the
+  photoCredits string rather than overclaiming certainty. Format 12
+  (family-logistics framing) fit directly. Length tier 4 rolled,
+  landed 1,025 words after the hatsumode expansion. Zero crutch words
+  (one leftover "real" caught and fixed post-expansion). `pnpm build`
+  (281 pages), `pnpm check` (0 errors, 2 pre-existing hints),
+  `node scripts/house.mjs` clean (only the known power-bank-post
+  violations remain, unrelated). Topic `en/budget-food`. Slug:
+  `japan-new-year-food-cost-osechi-ozoni-toshikoshi-soba`.
 - **Throwback Thursday, 2026-12-31: Landing in Osaka, real arrival day
   (Feb 4-5, 2026), new Drive-catalog find.** Per the standing 2026-12-17
   instruction to keep working the Japan Photos Drive catalog, swept all
@@ -271,40 +304,6 @@ real fix is worked out.
   (0 errors, 2 pre-existing hints), `pnpm build` (271 pages) all clean.
   Read against the CLAUDE.md "Reader test" before publishing. Topic
   `en/day-trips`. Slug: `ghibli-museum-mitaka-ticket-release-day-trip`.
-- **Food Friday, 2026-12-25: KFC's Japan Christmas menu, researched, no
-  family visit, first post written under the new Reader-test rule.**
-  No queued idea for today; picked a timely, well-documented topic
-  (publishing on Christmas Day itself) rather than a generic food
-  comparison. AL_Vault checked first for a real family KFC-in-Japan
-  visit, none exists. Current 2026 pricing confirmed via a Japanese
-  gourmet-news article (gourmet.watch.impress.co.jp), not a tourist
-  blog's possibly-stale figures: Barbecue Chicken Combo 2,890 yen,
-  Pair pack 3,090 yen, Christmas Packs S/A/B/C 3,550-5,790 yen, Party
-  Barrel Original/Variety 5,990 yen (early-bird 5,490 yen by Dec 13,
-  already past by publish date, stated as such rather than presented
-  as current). History (1970 Nagoya store opening, Takeshi Okawara's
-  1974 "Kentucky for Christmas" campaign) cross-checked across several
-  outlets; flagged the specific foreign-customer origin anecdote as
-  company retelling, not independently verified, rather than repeated
-  as settled fact. Format 10 (budget-tier framing) rolled and fit
-  directly, no reroll. Length tier 3 rolled, landed 923 words after
-  one genuine expansion pass (why chicken instead of turkey, the
-  Christmas Eve vs. Christmas Day distinction). Cover: Wikimedia
-  Commons, a real CC0 overhead photo of actual KFC Japan Christmas
-  food boxes (Syced, "Christmas in Japan: KFC"), visually confirmed
-  before use; Commons API itself stayed rate-limited ("too busy") on
-  the search endpoint for a third straight day this week, worked
-  around it by getting a specific candidate filename from the English
-  Wikipedia "KFC in Japan" article first, then verifying that exact
-  file via the non-search `action=query&titles=` endpoint, which
-  wasn't affected by the same limit. `photoCredits` added. No
-  affiliate link: nothing about picking up a fast-food order is
-  bookable through Klook/GYG/Expedia/telecom, same no-affiliate bucket
-  as the trash-can and coin-locker posts. Read the finished draft
-  against the new CLAUDE.md "Reader test" before publishing: does a
-  traveler planning a Japan trip over Christmas get something useful
-  out of this, yes, kept it. Topic `en/budget-food`. Slug:
-  `kfc-christmas-japan-price-tiers-barrel-cost`.
 - **Quick Tip Tuesday, 2026-12-29: Japan's earthquake early warning,
   what reaches a visitor's phone.** No queued idea; picked a genuine
   connectivity/safety gap not yet covered (distinct from the existing
@@ -386,5 +385,5 @@ Backblaze, 2026-12-14 Toyoko Inn vs. Dormy Inn, 2026-12-15 trash-can,
 store, and 2026-12-20 Reading Eggs post provenance, and
 `docs/blog-ideas-archive-25.md` for the 2026-12-21 Henn na Hotel
 Asakusabashi, 2026-12-21 Sapporo Snow Festival, 2026-12-23 JAPANKART,
-2026-12-22 escalator-etiquette, and 2026-12-24 Iriya Minami Park
-retraction post provenance.
+2026-12-22 escalator-etiquette, 2026-12-24 Iriya Minami Park
+retraction, and 2026-12-25 KFC Christmas menu post provenance.
