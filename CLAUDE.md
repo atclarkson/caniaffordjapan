@@ -258,22 +258,9 @@ that are genuinely just "a thing in that city." Fields: `name`,
 
 ## Affiliate links
 
-This is how the site makes money, the site owner has said so directly.
-Default to including a real affiliate link and, if it links to Klook at
-all, `<KlookCodeBox>`. Treat "does an affiliate link genuinely fit this
-post" as a question you actively check for every post, not something you
-skip by default. The only posts that should ship with no affiliate link
-at all are ones where nothing on the page is genuinely bookable through
-Klook, GetYourGuide, Expedia, or a telecom partner (a free shrine with no
-paid add-on, a transit-card explainer, a restaurant bill), and even those
-are worth a second look before assuming there's nothing: a free
-attraction post can often still carry a relevant `<AffiliateBox>` for a
-nearby paid activity or a general city search if one genuinely fits the
-post's own topic, don't force an unrelated one in just to have a link.
+This is how the site makes money, the site owner has said so directly. Default to including a real affiliate link and, if it links to Klook at all, `<KlookCodeBox>`. Treat "does an affiliate link genuinely fit this post" as a question you actively check for every post, not something you skip by default. The only posts that should ship with no affiliate link at all are ones where nothing on the page is genuinely bookable through Klook, GetYourGuide, Expedia, or a telecom partner (a free shrine with no paid add-on, a transit-card explainer, a restaurant bill), and even those are worth a second look before assuming there's nothing: a free attraction post can often still carry a relevant `<AffiliateBox>` for a nearby paid activity or a general city search if one genuinely fits the post's own topic, don't force an unrelated one in just to have a link.
 
-Real affiliate accounts are wired up for Klook, GetYourGuide, Expedia,
-and Hotels.com. `src/data/affiliates.ts` holds the real link builders,
-do not edit the partner IDs there without the site owner's say so.
+Real affiliate accounts are wired up for Klook, GetYourGuide, Expedia, and Hotels.com. `src/data/affiliates.ts` holds the real link builders, do not edit the partner IDs without the owner's say so. No default preference between Klook and GetYourGuide (2027-01-02 call), use whichever has the real matching listing; `docs/gyg-priority-activities.md` is GYG's backlog, same role as the Klook doc.
 
 - In an `.mdx` post, use `<AffiliateBox heading="..." query="..." />`
   (import from `@components/Post/AffiliateBox.astro`) rather than hand

@@ -13,7 +13,7 @@ own lane rather than treating the name as a loose suggestion.
 |---|---|---|---|
 | Mon | Stay Spotlight | A hotel, ryokan, or unique stay in Japan. | Hotels.com, Expedia, or Klook stays; topic `en/hotels-stays` |
 | Tue | Quick Tip Tuesday | One practical tip: packing, connectivity, logistics. | Telecom affiliates, Amazon, real gear |
-| Wed | Klook Wednesday | One bookable Klook activity. | Klook, `<KlookCodeBox>` always |
+| Wed | Klook Wednesday | One bookable Klook or GetYourGuide activity. | Klook or GYG, whichever has a real matching listing; `<KlookCodeBox>` only when the chosen link is Klook |
 | Thu | Throwback Thursday | A real place from the family's own trip archive, OR a real full day's cost with receipt (see below). | AL_Vault (the original model), Travel Spend exports for the cost-day format |
 | Fri | Food Friday | A dish, chain, or food spot. | AL_Vault when it exists, researched otherwise |
 | Sat | Day Trip Saturday | A day trip from Tokyo, Osaka, or Kyoto. | Viator, GetYourGuide, Klook |
@@ -122,10 +122,15 @@ in `docs/blog-ideas.md`.
   `src/data/affiliates.ts` for a specific real hotel page, or Klook if the
   stay is Klook-bookable (some ryokan/unique-stay experiences are). See
   `CLAUDE.md` "Affiliate links" for the exact usage pattern.
-- **Klook Wednesday (Wed):** `klookRedirect()` for a real activity page,
-  `<KlookCodeBox>` always. `docs/klook-priority-activities.md` has a
-  standing backlog, including items unblocked specifically by this column
-  (see that doc's 2026-10-26 note).
+- **Klook Wednesday (Wed):** No default preference between Klook and
+  GetYourGuide as of 2027-01-02, use whichever has a real matching
+  listing. For Klook, `klookRedirect()` for a real activity page,
+  `<KlookCodeBox>` always. For GetYourGuide, use a real activity page's
+  own URL as-is (it already carries `?partner_id=AJE5L0O`, no wrapper
+  function needed). `docs/klook-priority-activities.md` and
+  `docs/gyg-priority-activities.md` are the two standing backlogs,
+  check both (the Klook doc's 2026-10-26 note also unblocks a few
+  items specifically for this column).
 - **Day Trip Saturday (Sat):** Viator (`docs/affiliates-reference.md` has
   real destination-specific links for Kobe, Yokohama, and Sanrio Puroland,
   worth checking before the generic city page), GetYourGuide, or Klook.
