@@ -305,18 +305,19 @@ Real affiliate accounts are wired up for Klook, GetYourGuide, Expedia, and Hotel
   confirmed from the dashboard, drop one once its "redeem before" date
   has passed.
 - ALWAYS include `<KlookCodeBox>` on every post that links to Klook at
-  all, not just posts about an activity on the 1% "selected things to
-  do" tier. The site owner's own words: people search for
+  all. The site owner's own words: people search for
   "ADAMANDLINDSKLOOK" by name, so the code needs to show up everywhere
-  Klook does. The two general tiers (10% off a new user, 3% off an
-  existing one) have no activity restriction, only a $50 cart minimum,
-  so they apply on top of a plain `AffiliateBox`/`BookingWidgets` Klook
-  link too, not only posts using `klookRedirect` for a specific
-  activity. Say plainly when an activity isn't on the 1% list, but
-  still note the general tiers apply once the cart clears $50.
-  This does not extend to posts with no Klook link at all (an eSIM
-  comparison, a restaurant bill, an arcade write-up), don't force one
-  in where there's nothing to book through Klook in the first place.
+  Klook does. As of the 2027-01-02 terms refresh (see `klookCode.ts`),
+  both remaining tiers are new-customer-only (5% off a first Klook
+  booking, 15% off a first hotel booking specifically, each one time
+  use), no activity restriction but no existing-customer tier anymore
+  either, say so plainly rather than implying a discount applies to a
+  reader who's already booked with Klook. They apply on top of a plain
+  `AffiliateBox`/`BookingWidgets` Klook link too, not only posts using
+  `klookRedirect` for a specific activity. This does not extend to
+  posts with no Klook link at all (an eSIM comparison, a restaurant
+  bill, an arcade write-up), don't force one in where there's nothing
+  to book through Klook in the first place.
 - Google Drive "Brand Assets" folder: its Klook activities export has
   ready links with current pricing, use a row's link as-is, not
   `klookRedirect`. See `docs/klook-priority-activities.md`.

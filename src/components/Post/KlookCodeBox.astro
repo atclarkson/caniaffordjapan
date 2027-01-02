@@ -36,7 +36,7 @@ const { href, heading = `Klook code: ${KLOOK_CODE}` } = Astro.props;
               {offer.discount}, {offer.label}
             </p>
             <p class="text-muted-foreground mt-1">
-              {offer.terms} Valid through {offer.redeemBefore}.
+              {offer.terms} {offer.redeemBefore && `Valid through ${offer.redeemBefore}.`}
             </p>
           </li>
         ))
