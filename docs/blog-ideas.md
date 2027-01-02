@@ -96,6 +96,38 @@ is unchanged (still says "orchid greenhouse" for this folder) until a
 real fix is worked out.
 
 ## Done
+- **Day Trip Saturday, 2027-01-02: Mount Fuji day trip, budget (GYG)
+  vs. splurge (existing Expedia post), researched, no family visit.**
+  First post sourced from the new `docs/gyg-priority-activities.md`
+  backlog (top priority item: Mt. Fuji day tours, 8,279 and 7,576
+  reviews, no existing dedicated post). AL_Vault checked first, zero
+  Fuji Five Lakes/Kawaguchiko content, confirmed no family visit.
+  Real, sourced history lead: Fujisan Hongu Sengen Taisha shrine owns
+  the land above Mt. Fuji's 8th (some sources say 8.5th) climbing
+  station, a genuine boundary disagreement stated plainly; ownership
+  donated by the Tokugawa shogunate (1606 vs. 1779 across sources),
+  nationalized 1871, shrine won it back in court 1974, land returned
+  2004. UNESCO's 2013 cultural-not-natural listing tied in honestly
+  (Japan's original natural-heritage bid failed over litter/dumping
+  concerns, verified via WebSearch, not assumed). Format 13 (history-
+  led) rolled and fit well, cost as the payoff in the second half.
+  Both direct GetYourGuide activity pages 403'd on fetch (same known
+  issue as Klook), used the partner-dashboard CSV figures instead,
+  flagged honestly in the post. Cross-linked to the existing
+  `mt-fuji-hakone-guided-day-tour-bullet-train-cost.mdx` as the
+  splurge option rather than re-describing it. Added a genuine Chureito
+  Pagoda/Arakurayama Sengen Park section (shrine founded 705, pagoda
+  built 1959-1962/63 depending on source, observation deck added 2015)
+  after the first draft landed short of the rolled length tier.
+  Length tier 4 rolled, landed 1,059 words. Zero crutch words (4
+  "real"/"really", 1 "'s own", and 4 "actually"/"genuinely" caught and
+  cut during editing). Cover: verified CC0 Commons photo of Mt. Fuji
+  over Lake Kawaguchi (`File:Fuji_Kawaguchi_357.JPG`, Marion & Christoph
+  Aistleitner), found via the Wikipedia-article workaround (Commons API
+  still rate-limited), visually confirmed before use. `pnpm build`
+  (282 pages), `pnpm check` (0 errors, 2 pre-existing hints),
+  `node scripts/house.mjs` all clean. Topic `en/day-trips`. Slug:
+  `mt-fuji-kawaguchiko-day-tour-budget-vs-splurge-cost`.
 - **Food Friday, 2027-01-01: New Year's food costs (osechi, ozoni,
   toshikoshi soba) and what's open Jan 1-3, researched, no family
   visit.** Covers what's actually closed over the holiday (department
@@ -261,49 +293,6 @@ real fix is worked out.
   scripts/house.mjs` all clean. Read against the CLAUDE.md "Reader
   test" before publishing. Topic `en/travel-prep`. Slug:
   `outschool-worldschool-online-classes-japan-trip-cost`.
-- **Day Trip Saturday, 2026-12-26: Ghibli Museum Mitaka, researched, no
-  family visit, genuine gap found.** AL_Vault checked first, zero
-  results for Kawaguchiko/Ghibli Museum/Mitaka, no family visit exists.
-  The existing Ghibli Park post already name-drops the Mitaka museum as
-  a separate attraction but the museum itself had never been covered,
-  confirmed via grep. Core hook: tickets sell in one monthly window
-  (10am JST, 10th of the preceding month) with no door sales at all,
-  confirmed directly from the museum's own official ticket-information
-  page. Pricing by age tier (1,000/700/400/100 yen, free under 4) also
-  pulled from the official page, not a secondary source. Format 7
-  (artifact-driven) rolled first and didn't fit, no family visit means
-  no receipt/ticket artifact to build around, rerolled once to format
-  14 (direct address), fit well. Length tier 4 rolled, landed 1,127
-  words after two genuine expansion passes (what the ticket actually
-  includes inside, pairing the visit with the adjacent Inokashira Park
-  and zoo). **Caught myself about to repeat the exact mistake flagged
-  earlier this month**: wrote a specific Commons filename and
-  photographer credit from inference before verifying it, same mistake
-  class as the Henn na Hotel near-miss. Self-caught this time before
-  even finishing the draft (not at the pre-publish check), set the
-  post to `draft: true` as a safety net while sorting out the image.
-  Commons' API then stayed rate-limited ("too busy") through multiple
-  long waits (cumulative 10+ minutes across the session, on top of
-  every other day this week), worse than usual, eventually gave up on
-  Commons entirely rather than keep burning time. Fell back to the
-  documented booking-site-photo convention instead: found a genuine,
-  currently-tracked Klook activity (id 619, a Ghibli Museum + Edo-Tokyo
-  Open Air Architectural Museum guided bus tour, $175.25, 4.7/390
-  reviews) via the Drive "Brand Assets" high-earning-activity CSV
-  export, used its Image URL column as the cover (visually confirmed
-  via the Read tool: the actual museum exterior, sign and all), and
-  used that exact CSV row's redirect URL as-is for the affiliate link
-  per CLAUDE.md's own instruction for that export, not a guessed
-  `klookRedirect` URL. Described the tour accurately in the post as a
-  bundled full-day package (lunch, a second museum, round-trip
-  transport, a teacup souvenir) rather than implying it's a plain
-  ticket, since that's genuinely what the row is. No `photoCredits`
-  block, matching the established no-credit convention for Klook-
-  hosted promotional images (same as Art Aquarium Museum, Ghibli Park).
-  Zero crutch words in the published body. `house.mjs`, `pnpm check`
-  (0 errors, 2 pre-existing hints), `pnpm build` (271 pages) all clean.
-  Read against the CLAUDE.md "Reader test" before publishing. Topic
-  `en/day-trips`. Slug: `ghibli-museum-mitaka-ticket-release-day-trip`.
 - **Quick Tip Tuesday, 2026-12-29: Japan's earthquake early warning,
   what reaches a visitor's phone.** No queued idea; picked a genuine
   connectivity/safety gap not yet covered (distinct from the existing
@@ -386,4 +375,5 @@ store, and 2026-12-20 Reading Eggs post provenance, and
 `docs/blog-ideas-archive-25.md` for the 2026-12-21 Henn na Hotel
 Asakusabashi, 2026-12-21 Sapporo Snow Festival, 2026-12-23 JAPANKART,
 2026-12-22 escalator-etiquette, 2026-12-24 Iriya Minami Park
-retraction, and 2026-12-25 KFC Christmas menu post provenance.
+retraction, 2026-12-25 KFC Christmas menu, and 2026-12-26 Ghibli
+Museum Mitaka post provenance.

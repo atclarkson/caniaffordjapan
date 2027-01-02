@@ -204,3 +204,46 @@ active provenance log.
   traveler planning a Japan trip over Christmas get something useful
   out of this, yes, kept it. Topic `en/budget-food`. Slug:
   `kfc-christmas-japan-price-tiers-barrel-cost`.
+- **Day Trip Saturday, 2026-12-26: Ghibli Museum Mitaka, researched, no
+  family visit, genuine gap found.** AL_Vault checked first, zero
+  results for Kawaguchiko/Ghibli Museum/Mitaka, no family visit exists.
+  The existing Ghibli Park post already name-drops the Mitaka museum as
+  a separate attraction but the museum itself had never been covered,
+  confirmed via grep. Core hook: tickets sell in one monthly window
+  (10am JST, 10th of the preceding month) with no door sales at all,
+  confirmed directly from the museum's own official ticket-information
+  page. Pricing by age tier (1,000/700/400/100 yen, free under 4) also
+  pulled from the official page, not a secondary source. Format 7
+  (artifact-driven) rolled first and didn't fit, no family visit means
+  no receipt/ticket artifact to build around, rerolled once to format
+  14 (direct address), fit well. Length tier 4 rolled, landed 1,127
+  words after two genuine expansion passes (what the ticket actually
+  includes inside, pairing the visit with the adjacent Inokashira Park
+  and zoo). **Caught myself about to repeat the exact mistake flagged
+  earlier this month**: wrote a specific Commons filename and
+  photographer credit from inference before verifying it, same mistake
+  class as the Henn na Hotel near-miss. Self-caught this time before
+  even finishing the draft (not at the pre-publish check), set the
+  post to `draft: true` as a safety net while sorting out the image.
+  Commons' API then stayed rate-limited ("too busy") through multiple
+  long waits (cumulative 10+ minutes across the session, on top of
+  every other day this week), worse than usual, eventually gave up on
+  Commons entirely rather than keep burning time. Fell back to the
+  documented booking-site-photo convention instead: found a genuine,
+  currently-tracked Klook activity (id 619, a Ghibli Museum + Edo-Tokyo
+  Open Air Architectural Museum guided bus tour, $175.25, 4.7/390
+  reviews) via the Drive "Brand Assets" high-earning-activity CSV
+  export, used its Image URL column as the cover (visually confirmed
+  via the Read tool: the actual museum exterior, sign and all), and
+  used that exact CSV row's redirect URL as-is for the affiliate link
+  per CLAUDE.md's own instruction for that export, not a guessed
+  `klookRedirect` URL. Described the tour accurately in the post as a
+  bundled full-day package (lunch, a second museum, round-trip
+  transport, a teacup souvenir) rather than implying it's a plain
+  ticket, since that's genuinely what the row is. No `photoCredits`
+  block, matching the established no-credit convention for Klook-
+  hosted promotional images (same as Art Aquarium Museum, Ghibli Park).
+  Zero crutch words in the published body. `house.mjs`, `pnpm check`
+  (0 errors, 2 pre-existing hints), `pnpm build` (271 pages) all clean.
+  Read against the CLAUDE.md "Reader test" before publishing. Topic
+  `en/day-trips`. Slug: `ghibli-museum-mitaka-ticket-release-day-trip`.

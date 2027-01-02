@@ -30,57 +30,65 @@ from the 2027-01-02 export, always re-check the live GYG page before
 publishing, exactly the same standard already applied to the Klook
 export.
 
+## Covered so far
+
+- **Mt. Fuji day tours from Tokyo (Lake Kawaguchi/Oishi Park/Oshino
+  Hakkai circuit).** Published 2027-01-02 as
+  `mt-fuji-kawaguchiko-day-tour-budget-vs-splurge-cost.mdx`, Day Trip
+  Saturday, honestly researched (no family visit, AL_Vault checked
+  fresh). Used both listings, activity 792363 (8,279 reviews, 4.8
+  stars, 40% off through Jan 31, €38.39) and activity 989591 (7,576
+  reviews, 4.8 stars, 50% off through Jan 31, €28.80), as the budget
+  option against the existing Expedia-booked Fifth Station/Hakone
+  splurge post, cross-linked rather than re-described. Both direct GYG
+  pages 403'd on fetch, used the dashboard CSV figures instead, flagged
+  honestly in the post. Real history lead (Fujisan Hongu Sengen Taisha
+  shrine's ownership of the land above the 8th/8.5th station, the 2013
+  UNESCO cultural-not-natural listing), format 13 (history-led). Length
+  tier 4, landed 1,059 words.
+
 ## Not yet covered, in priority order
 
 Checked each of these against `src/data/posts/en/` before listing; still
 worth a second check at write time in case something published since.
 
-1. **Mt. Fuji day tours from Tokyo (Lake Kawaguchi/Oishi Park/Oshino
-   Hakkai circuit).** By far the strongest demand signal in either
-   export: activity 792363 (8,279 reviews, 4.8 stars, 40% off through
-   Jan 31, €38.39) and activity 989591 (7,576 reviews, 4.8 stars, 50%
-   off through Jan 31, €28.80) are both bus-tour day trips covering the
-   same general loop via different operators/stops. No dedicated Mt.
-   Fuji day-tour post exists yet (`mt-fuji-hakone-guided-day-tour-bullet-train-cost`
-   is an Expedia/Hakone-ropeway combo, a different product). A clean
-   gap given the review volume.
-2. **Gion Geisha District walking tour, Kyoto.** Activity 803480 (4,875
+1. **Gion Geisha District walking tour, Kyoto.** Activity 803480 (4,875
    reviews, 4.7 stars, 10% off, €20.94). No existing geisha/Gion post at
    all, genuinely new topic for the site.
-3. **Hungry Osaka Street Food Tour, Shinsekai (15 tastings).** Activity
+2. **Hungry Osaka Street Food Tour, Shinsekai (15 tastings).** Activity
    513983 (2,355 reviews, 4.9 stars, 17% off through Jan 31, €62.77).
    Existing Shinsekai-area posts (Tsutenkaku, Kao Hame, Osaka Castle vs.
    Tsutenkaku) are about the neighborhood itself, not a guided food
    tour, a distinct angle.
-4. **Tokyo Drift / Daikoku PA car-meet experiences.** Three separate
+3. **Tokyo Drift / Daikoku PA car-meet experiences.** Three separate
    listings (activity 1149175, 1,731 reviews, 25% off; activity 839540,
    "Fast and Furious Tokyo Drift Experience," 1,173 reviews, 28% off;
    activity 1161562, 432 reviews, 27% off), all variations on visiting
    the real Daikoku Parking Area JDM car-meet culture. Zero existing
    content on this, a genuinely novel topic for the site (may suit Quick
    Tip Tuesday or Day Trip Saturday better than a straight price post).
-5. **Toyosu Tuna Auction & Tsukiji Market Gourmet Adventure.** Activity
+4. **Toyosu Tuna Auction & Tsukiji Market Gourmet Adventure.** Activity
    1010286 (542 reviews, 4.9 stars, 9% off, €105.88). Distinct from the
    existing `tsukiji-outer-market-tokyo-food-stall-prices` post, which
    covers the outer market's food stalls, not the tuna auction viewing
    plus guided tasting tour.
-6. **Amanohashidate & Ine Funaya Bay day tour, Kyoto Prefecture.**
+5. **Amanohashidate & Ine Funaya Bay day tour, Kyoto Prefecture.**
    Activity 1169216 (1,062 reviews, 4.8 stars, 40% off, €47.12). One of
    Japan's traditional "three scenic views," zero existing coverage of
    this region, a genuinely new destination for the site.
-7. **Takachiho Gorge tours from Fukuoka.** Two listings (activity
+6. **Takachiho Gorge tours from Fukuoka.** Two listings (activity
    989860, 959 reviews, 30% off; activity 909714, "with Amaterasu
    Railway," 856 reviews, 14% off). Pairs naturally with existing
    Fukuoka content (`paypay-dome-fukuoka-vs-tokyo-dome-baseball-cost`,
    `jr-kyushu-hotel-blossom-fukuoka-three-kids-stay-spotlight`), zero
    existing Takachiho coverage.
-8. **Snow Monkey Park (Jigokudani), Nagano.** Several listings in
+7. **Snow Monkey Park (Jigokudani), Nagano.** Several listings in
    `new_activities.csv` (low review counts, genuinely new GYG listings,
    not yet proven demand, e.g. activity 1608997, activity 1600577).
    Zero existing Nagano or snow-monkey content on the site at all, an
    entirely new destination worth a researched post regardless of the
    low review counts on these specific new listings.
-9. **Shirakawa-go & Takayama day tour from Nagoya.** Activity 1607428
+8. **Shirakawa-go & Takayama day tour from Nagoya.** Activity 1607428
    (new listing, 4 reviews, 5.0 stars, €45.38). UNESCO-listed
    gassho-zukuri village, zero existing coverage, another clean
    destination gap.
